@@ -76,7 +76,7 @@
 
     - `True`: smallest number first, or A to Z.
     - `False`: largest number first, or Z to A.
-    - A list with one value for each name, if `sort_by` is a list: `sort_by=["Placebo", "High Dose"],
+    - A list with one value for each name, if `sort_by` is a list: `sort_by=["Placebo", "Xanomeline High Dose"],
       ascending=[False, True]`.
 
 `at_risk`
@@ -109,7 +109,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline High Dose"]},
     labels={"AEDECOD": "Adverse event", "AESEV": "Severity"},
 )
 ```
@@ -292,13 +292,18 @@ The figure has two sides. With three groups, combine two of them in `levels`. Th
 name, and the value the groups in the data:
 
 ```python
-combined = {"TRT01A": {"Placebo": "Placebo", "Any dose": ["Low Dose", "High Dose"]}}
+combined = {
+    "TRT01A": {
+        "Placebo": "Placebo",
+        "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
+    }
+}
 safety.plot.butterfly(
     adae, "AEDECOD", where={"TRTEMFL": "Y"}, levels=combined, at_least="10%"
 )
 ```
 
-To compare two of the three groups, name only these: `levels={"TRT01A": ["Placebo", "High Dose"]}`.
+To compare two of the three groups, name only these: `levels={"TRT01A": ["Placebo", "Xanomeline High Dose"]}`.
 `total` adds a group, so it is not possible here.
 
 ### Data with one row for each subject
@@ -318,7 +323,9 @@ there is `stack`. [`x_axis`](../figure.md) changes the axes of both sides togeth
 
 ```python
 plot = safety.plot.butterfly(adae, "AEDECOD", where=began, at_least="10%")
-plot = plot.group("Placebo", color="#BFC5CC").group("High Dose", color="#C0392B")
+plot = plot.group("Placebo", color="#BFC5CC").group(
+    "Xanomeline High Dose", color="#C0392B"
+)
 plot.x_axis(limits=(0, 40), ticks="every 10", label="Percent of subjects")
 ```
 
@@ -340,7 +347,7 @@ plot.layout(width="89mm").font(fontsize=7)
 The figure has two sides, so it requires exactly two groups:
 
 ```{.python .error}
-three = {"TRT01A": ["Placebo", "Low Dose", "High Dose"]}
+three = {"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]}
 safety.plot.butterfly(adae, "AEDECOD", levels=three)
 ```
 

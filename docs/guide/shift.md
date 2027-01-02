@@ -24,7 +24,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"PARAM": "Test", "AVISIT": "Visit", "BNRIND": "Baseline", "TRT01A": "Treatment"},
 )
 order = {"Low": "LOW", "Normal": "NORMAL", "High": "HIGH"}

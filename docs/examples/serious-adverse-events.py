@@ -11,7 +11,7 @@ import tabsummary as ts
 
 adsl = pd.read_csv("data/cancer_adsl.csv")
 adae = pd.read_csv("data/cancer_adae.csv")
-safety = ts.subject_data(adsl, id="USUBJID", by="TRT01P")
+safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
 
 # the rows with the number of events
 events = {

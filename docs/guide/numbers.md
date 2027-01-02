@@ -131,10 +131,10 @@ another one, write both: `"Drug > Grade 1"`.
 
 ## Get the printed table as a data frame
 
-`tr.Report(table).frame` has the rows and columns as they are printed, all as text:
+`.frame` has the rows and columns as they are printed, all as text:
 
 ```python
-tr.Report(table).frame.head(4)
+table.frame.head(4)
 ```
 
 To write it to a file, use `data=True` when you save: [Save the numbers beside the

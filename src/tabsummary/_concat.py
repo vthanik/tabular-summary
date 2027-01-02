@@ -53,7 +53,7 @@ def concat(tables: Mapping[str, Table] | Sequence[Table]) -> Table:
         ...     "Adverse events": study.table(events).add_count("term", label=False),
         ... })
         ──────────────────────
-                       (N=2)
+                        N=2
         ──────────────────────
         Baseline
           age, mean  65.5

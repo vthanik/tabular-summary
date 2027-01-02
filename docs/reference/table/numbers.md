@@ -28,6 +28,7 @@ name have the same text in `row`, so give them labels.
 
 | | |
 |---|---|
+| [`Table.frame`](frame.md) | The finished table as a data frame of text |
 | [`Table.explain`](explain.md) | Where one cell comes from, with its records |
 | [`Table.precision`](precision.md) | Decimals of the printed table |
 | [Get the numbers](../../guide/numbers.md) | User guide |
@@ -43,14 +44,14 @@ safety = ts.subject_data(
     adsl,
     id="USUBJID",
     by="TRT01A",
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AGE": "Age (years)", "SEX": "Sex"},
 )
 table = (
     safety.table()
     .add_summary("AGE", stats="mean (sd)")
     .add_count("SEX")
-    .add_comparison("difference (ci)", "p-value", reference="Placebo", groups="High Dose")
+    .add_comparison("difference (ci)", "p-value", reference="Placebo", groups="Xanomeline High Dose")
 )
 table
 ```

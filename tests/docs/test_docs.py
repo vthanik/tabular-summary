@@ -26,6 +26,7 @@ ROOT = Path(__file__).parents[2]
 DOCS = ROOT / "docs"
 PAGES = sorted(path.relative_to(DOCS) for path in DOCS.rglob("*.md"))
 EXAMPLES = sorted(path.stem for path in (DOCS / "examples").glob("*.py"))
+FDA = {path.stem for path in (DOCS / "examples/fda").glob("*.py")}
 SIMPLE = sorted(path.stem for path in (DOCS / "examples/simple").glob("*.py"))
 
 
@@ -56,11 +57,22 @@ def test_every_block_of_a_page_runs(site: Any, path: Path) -> None:
 
 @pytest.mark.parametrize("name", EXAMPLES)
 def test_every_example_makes_its_files(site: Any, name: str) -> None:
-    title, first, told, _ = site.example(name)
+    title, first, told, made = site.example(name)
     assert title and first
     assert told == "", "an example must not warn"
     for kind in ("pdf", "docx", "rtf", "xlsx"):
         assert (site.OUT / f"examples/{name}.{kind}").stat().st_size > 1000
+        if name in FDA:
+            assert (site.OUT / f"examples/{name}-fda.{kind}").stat().st_size > 1000
+    page = (site.OUT / f"examples/{name}.md").read_text("utf-8")
+    assert page.count(site.FDA) == page.count(f"MADE-fda-{name}-") == (name in FDA)
+    if name in FDA:  # the second result is that of the second program
+        code = (DOCS / f"examples/fda/{name}.py").read_text("utf-8")
+        number = re.match(r'"""(Table|Figure)s? (\d+)', code)
+        (key,) = (one for one in made if "fda-" + name in one and "files" not in one)
+        assert number and [*made.values()].count(made[key]) == 1
+        if number[1] == "Table":  # a figure is a picture without words
+            assert f"Table {number[2]}" in re.sub("<[^>]*>", "", made[key])
 
 
 def test_a_page_with_different_data_in_turn_says_which_you_see(site: Any) -> None:

@@ -4,32 +4,32 @@
 ────────────────────────────────────────────────────────────────────
 Treatment  Subject, age, sex  Visit     QTcF (ms)  Change (ms)  Flag
 ────────────────────────────────────────────────────────────────────
-High Dose  01-701-1239, 56M   Baseline     433
-                              Week 8       453          20      A
-                              Week 16      437           4
-                              Week 24      466          33      AD
+Placebo    01-701-1118, 52M   Baseline     387
+                              Week 8       406          19
+                              Week 16      396           9
+                              Week 24      420          33      D
 
-           01-703-1258, 78F   Baseline     403
-                              Week 8       434          31      D
-                              Week 16      406           3
-                              Week 24      418          15
+           01-701-1153, 79F   Baseline     435
+                              Week 8       422         -13
+                              Week 16      467          32      AD
+                              Week 24      431          -4
 
-           01-703-1295, 88F   Baseline     440
-                              Week 8       473          33      AD
-                              Week 16      458          18      A
+           01-713-1256, 71M   Baseline     429
+                              Week 8       430           1
+                              Week 16      444          15
+                              Week 24      483          54      ABD
 
-           01-704-1241, 86M   Baseline     419
-                              Week 8       452          33      AD
+           01-716-1024, 87F   Baseline     398
+                              Week 8       433          35      D
+                              Week 16      415          17
+                              Week 24      412          14
 
-           01-708-1347, 61F   Baseline     421
-                              Week 8       458          37      AD
-
-           01-709-1029, 82M   Baseline     416
-                              Week 8       423           7
-                              Week 16      427          11
-                              Week 24      450          34      D
+           01-716-1177, 72M   Baseline     422
+                              Week 8       428           6
+                              Week 16      461          39      AD
+                              Week 24      440          18
 
 ────────────────────────────────────────────────────────────────────
-… and 58 more rows. A file from .save() holds all of them.
+… and 57 more rows. A file from .save() holds all of them.
 Flags: A, B, C = QTcF above 450, 480, 500 ms. D, E = increase above
 30, 60 ms.

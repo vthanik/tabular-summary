@@ -1,53 +1,53 @@
-                            Table 14.3.1.10
-                        Frequent adverse events
-                           Safety population
-───────────────────────────────────────────────────────────────────────
-                                         Placebo   Low Dose   High Dose
-System organ class                       (N=86)     (N=96)     (N=72)
-  Preferred term                          n (%)      n (%)      n (%)
-───────────────────────────────────────────────────────────────────────
-Any adverse event                       65 (75.6)  84 (87.5)  68 (94.4)
+                                      Table 14.3.1.10
+                                  Frequent adverse events
+                                     Safety population
+────────────────────────────────────────────────────────────────────────────────────────────
+                                         Placebo   Xanomeline Low Dose  Xanomeline High Dose
+System organ class                        N=86            N=96                  N=72
+  Preferred term                          n (%)           n (%)                n (%)
+────────────────────────────────────────────────────────────────────────────────────────────
+Any adverse event                       65 (75.6)       84 (87.5)            68 (94.4)
 
-General disorders and administration    21 (24.4)  51 (53.1)  36 (50.0)
+General disorders and administration    21 (24.4)       51 (53.1)            36 (50.0)
 site conditions
-  Application site pruritus              6 ( 7.0)  23 (24.0)  21 (29.2)
-  Application site erythema              3 ( 3.5)  13 (13.5)  14 (19.4)
-  Application site dermatitis            5 ( 5.8)   9 ( 9.4)   7 ( 9.7)
-  Application site irritation            3 ( 3.5)   9 ( 9.4)   9 (12.5)
-  Application site vesicles              1 ( 1.2)   5 ( 5.2)   5 ( 6.9)
-  Fatigue                                1 ( 1.2)   5 ( 5.2)   5 ( 6.9)
+  Application site pruritus              6 ( 7.0)       23 (24.0)            21 (29.2)
+  Application site erythema              3 ( 3.5)       13 (13.5)            14 (19.4)
+  Application site dermatitis            5 ( 5.8)        9 ( 9.4)             7 ( 9.7)
+  Application site irritation            3 ( 3.5)        9 ( 9.4)             9 (12.5)
+  Application site vesicles              1 ( 1.2)        5 ( 5.2)             5 ( 6.9)
+  Fatigue                                1 ( 1.2)        5 ( 5.2)             5 ( 6.9)
 
-Skin and subcutaneous tissue disorders  20 (23.3)  39 (40.6)  39 (54.2)
-  Pruritus                               8 ( 9.3)  21 (21.9)  25 (34.7)
-  Erythema                               8 ( 9.3)  14 (14.6)  14 (19.4)
-  Rash                                   5 ( 5.8)  13 (13.5)   8 (11.1)
-  Hyperhidrosis                          2 ( 2.3)   4 ( 4.2)   8 (11.1)
-  Skin irritation                        3 ( 3.5)   6 ( 6.3)   5 ( 6.9)
-  Blister                                0          5 ( 5.2)   1 ( 1.4)
+Skin and subcutaneous tissue disorders  20 (23.3)       39 (40.6)            39 (54.2)
+  Pruritus                               8 ( 9.3)       21 (21.9)            25 (34.7)
+  Erythema                               8 ( 9.3)       14 (14.6)            14 (19.4)
+  Rash                                   5 ( 5.8)       13 (13.5)             8 (11.1)
+  Hyperhidrosis                          2 ( 2.3)        4 ( 4.2)             8 (11.1)
+  Skin irritation                        3 ( 3.5)        6 ( 6.3)             5 ( 6.9)
+  Blister                                0               5 ( 5.2)             1 ( 1.4)
 
-Nervous system disorders                 8 ( 9.3)  22 (22.9)  23 (31.9)
-  Dizziness                              2 ( 2.3)   9 ( 9.4)  10 (13.9)
-  Headache                               3 ( 3.5)   3 ( 3.1)   5 ( 6.9)
-  Syncope                                0          5 ( 5.2)   2 ( 2.8)
+Nervous system disorders                 8 ( 9.3)       22 (22.9)            23 (31.9)
+  Dizziness                              2 ( 2.3)        9 ( 9.4)            10 (13.9)
+  Headache                               3 ( 3.5)        3 ( 3.1)             5 ( 6.9)
+  Syncope                                0               5 ( 5.2)             2 ( 2.8)
 
-Gastrointestinal disorders              17 (19.8)  15 (15.6)  19 (26.4)
-  Diarrhoea                              9 (10.5)   5 ( 5.2)   3 ( 4.2)
-  Vomiting                               3 ( 3.5)   4 ( 4.2)   6 ( 8.3)
-  Nausea                                 3 ( 3.5)   3 ( 3.1)   6 ( 8.3)
-  Salivary hypersecretion                0          0          4 ( 5.6)
+Gastrointestinal disorders              17 (19.8)       15 (15.6)            19 (26.4)
+  Diarrhoea                              9 (10.5)        5 ( 5.2)             3 ( 4.2)
+  Vomiting                               3 ( 3.5)        4 ( 4.2)             6 ( 8.3)
+  Nausea                                 3 ( 3.5)        3 ( 3.1)             6 ( 8.3)
+  Salivary hypersecretion                0               0                    4 ( 5.6)
 
-Cardiac disorders                       12 (14.0)  14 (14.6)  14 (19.4)
-  Sinus bradycardia                      2 ( 2.3)   7 ( 7.3)   8 (11.1)
-  Myocardial infarction                  4 ( 4.7)   2 ( 2.1)   4 ( 5.6)
+Cardiac disorders                       12 (14.0)       14 (14.6)            14 (19.4)
+  Sinus bradycardia                      2 ( 2.3)        7 ( 7.3)             8 (11.1)
+  Myocardial infarction                  4 ( 4.7)        2 ( 2.1)             4 ( 5.6)
 
-Infections and infestations             16 (18.6)   9 ( 9.4)  13 (18.1)
-  Nasopharyngitis                        2 ( 2.3)   4 ( 4.2)   6 ( 8.3)
-  Upper respiratory tract infection      6 ( 7.0)   1 ( 1.0)   3 ( 4.2)
+Infections and infestations             16 (18.6)        9 ( 9.4)            13 (18.1)
+  Nasopharyngitis                        2 ( 2.3)        4 ( 4.2)             6 ( 8.3)
+  Upper respiratory tract infection      6 ( 7.0)        1 ( 1.0)             3 ( 4.2)
 
-Respiratory, thoracic and mediastinal    8 ( 9.3)   9 ( 9.4)  10 (13.9)
+Respiratory, thoracic and mediastinal    8 ( 9.3)        9 ( 9.4)            10 (13.9)
 disorders
-  Cough                                  1 ( 1.2)   5 ( 5.2)   5 ( 6.9)
-───────────────────────────────────────────────────────────────────────
+  Cough                                  1 ( 1.2)        5 ( 5.2)             5 ( 6.9)
+────────────────────────────────────────────────────────────────────────────────────────────
 Preferred term: rows with at least 5% in any group are shown.
-Each subject is counted once in each row and can be in more than one
-row.
+System organ class: not shown without such a row.
+Each subject is counted once in each row and can be in more than one row.

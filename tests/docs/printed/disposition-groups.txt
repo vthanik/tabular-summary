@@ -1,25 +1,25 @@
-                                    Table 14.1.2.7
-                         Disposition, reasons in three groups
-                                  Safety population
-──────────────────────────────────────────────────────────────────────────────────────
-                                Placebo   Low Dose   High Dose   Any dose     Total
-Reason for discontinuation      (N=86)     (N=96)     (N=72)     (N=168)     (N=254)
-  Detail                         n (%)      n (%)      n (%)      n (%)       n (%)
-──────────────────────────────────────────────────────────────────────────────────────
-Completed the study            58 (67.4)  25 (26.0)  27 (37.5)   52 (31.0)  110 (43.3)
-Discontinued the study         28 (32.6)  71 (74.0)  45 (62.5)  116 (69.0)  144 (56.7)
+                                              Table 14.1.2.7
+                                   Disposition, reasons in three groups
+                                             Safety population
+───────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                Placebo   Xanomeline Low Dose  Xanomeline High Dose   Any dose     Total
+Reason for discontinuation       N=86            N=96                  N=72            N=168       N=254
+  Detail                         n (%)           n (%)                n (%)            n (%)       n (%)
+───────────────────────────────────────────────────────────────────────────────────────────────────────────
+Completed the study            58 (67.4)       25 (26.0)            27 (37.5)         52 (31.0)  110 (43.3)
+Discontinued the study         28 (32.6)       71 (74.0)            45 (62.5)        116 (69.0)  144 (56.7)
 
-Death or adverse event         10 (11.6)  50 (52.1)  35 (48.6)   85 (50.6)   95 (37.4)
-  Adverse event                 8 ( 9.3)  49 (51.0)  35 (48.6)   84 (50.0)   92 (36.2)
-  Death                         2 ( 2.3)   1 ( 1.0)   0           1 ( 0.6)    3 ( 1.2)
+Death or adverse event         10 (11.6)       50 (52.1)            35 (48.6)         85 (50.6)   95 (37.4)
+  Adverse event                 8 ( 9.3)       49 (51.0)            35 (48.6)         84 (50.0)   92 (36.2)
+  Death                         2 ( 2.3)        1 ( 1.0)             0                 1 ( 0.6)    3 ( 1.2)
 
-Related to efficacy             3 ( 3.5)   0          1 ( 1.4)    1 ( 0.6)    4 ( 1.6)
-  Lack of efficacy              3 ( 3.5)   0          1 ( 1.4)    1 ( 0.6)    4 ( 1.6)
+Related to efficacy             3 ( 3.5)        0                    1 ( 1.4)          1 ( 0.6)    4 ( 1.6)
+  Lack of efficacy              3 ( 3.5)        0                    1 ( 1.4)          1 ( 0.6)    4 ( 1.6)
 
-Other reasons                  15 (17.4)  21 (21.9)   9 (12.5)   30 (17.9)   45 (17.7)
-  Withdrawal by subject         9 (10.5)  13 (13.5)   5 ( 6.9)   18 (10.7)   27 (10.6)
-  Study terminated by sponsor   2 ( 2.3)   3 ( 3.1)   2 ( 2.8)    5 ( 3.0)    7 ( 2.8)
-  Protocol violation            2 ( 2.3)   3 ( 3.1)   1 ( 1.4)    4 ( 2.4)    6 ( 2.4)
-  Physician decision            1 ( 1.2)   1 ( 1.0)   1 ( 1.4)    2 ( 1.2)    3 ( 1.2)
-  Lost to follow-up             1 ( 1.2)   1 ( 1.0)   0           1 ( 0.6)    2 ( 0.8)
-──────────────────────────────────────────────────────────────────────────────────────
+Other reasons                  15 (17.4)       21 (21.9)             9 (12.5)         30 (17.9)   45 (17.7)
+  Withdrawal by subject         9 (10.5)       13 (13.5)             5 ( 6.9)         18 (10.7)   27 (10.6)
+  Study terminated by sponsor   2 ( 2.3)        3 ( 3.1)             2 ( 2.8)          5 ( 3.0)    7 ( 2.8)
+  Protocol violation            2 ( 2.3)        3 ( 3.1)             1 ( 1.4)          4 ( 2.4)    6 ( 2.4)
+  Physician decision            1 ( 1.2)        1 ( 1.0)             1 ( 1.4)          2 ( 1.2)    3 ( 1.2)
+  Lost to follow-up             1 ( 1.2)        1 ( 1.0)             0                 1 ( 0.6)    2 ( 0.8)
+───────────────────────────────────────────────────────────────────────────────────────────────────────────

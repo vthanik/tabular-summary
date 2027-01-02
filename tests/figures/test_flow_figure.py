@@ -525,7 +525,7 @@ def test_the_trial_with_three_arms(tmp_path: Path) -> None:
     subjects = pd.read_csv(DATA / "adsl.csv")
     plot = flow(
         subjects, id="USUBJID", by="TRT01P", assessed=306,
-        levels={"TRT01P": ["Placebo", "Low Dose", "High Dose"]},
+        levels={"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
         excluded={"Screening failure": 52}, received={"SAFFL": "Y"},
         stopped="DCSREAS", analyzed={"SAFFL": "Y"},
     )  # fmt: skip
@@ -536,7 +536,7 @@ def test_the_trial_with_three_arms(tmp_path: Path) -> None:
     stopped = subjects[subjects["DCSREAS"].notna()].groupby("TRT01P").size()
     assert [b[0] for b in boxes[6:9]] == [
         f"Stopped treatment (n = {stopped[a]})"
-        for a in ("Placebo", "Low Dose", "High Dose")
+        for a in ("Placebo", "Xanomeline Low Dose", "Xanomeline High Dose")
     ]
     for kind in ("png", "svg", "pdf"):
         plot.save(path := tmp_path / f"flow.{kind}")

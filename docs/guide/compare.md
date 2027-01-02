@@ -53,7 +53,7 @@ percentage points higher than with placebo.
 To compare only some of the treatments, name them in `groups`. Several results stand beside each other:
 
 ```python
-events.add_comparison("difference (ci)", "risk ratio (ci)", reference="Placebo", groups="High Dose")
+events.add_comparison("difference (ci)", "risk ratio (ci)", reference="Placebo", groups="Xanomeline High Dose")
 ```
 
 One step holds for all rows of the table, also for rows that you add later. The note below the table names each method.
@@ -292,7 +292,7 @@ efficacy = ts.subject_data(
     id="USUBJID",
     by="TRT01P",
     where={"EFFFL": "Y"},
-    levels={"TRT01P": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 change = efficacy.table(
     adqs,
@@ -311,8 +311,8 @@ classes then.
 To show the plain and the adjusted comparison side by side, write two steps:
 
 ```python
-change.add_comparison("difference (ci)", reference="Placebo", groups="High Dose").add_comparison(
-    "difference (ci)", reference="Placebo", groups="High Dose", covariates=["BASE"]
+change.add_comparison("difference (ci)", reference="Placebo", groups="Xanomeline High Dose").add_comparison(
+    "difference (ci)", reference="Placebo", groups="Xanomeline High Dose", covariates=["BASE"]
 )
 ```
 
@@ -346,7 +346,7 @@ whether the effect differs between the subgroups:
 (
     safety.table(adae, where={"TRTEMFL": "Y"}, subgroups=["SEX", "AGEGR1"])
     .add_count(rows="Pruritus", where={"AEDECOD": "Pruritus"})
-    .add_comparison("difference (ci)", "interaction p-value", reference="Placebo", groups="High Dose")
+    .add_comparison("difference (ci)", "interaction p-value", reference="Placebo", groups="Xanomeline High Dose")
 )
 ```
 
@@ -390,14 +390,14 @@ Every method is also a function in `ts.stat`. It takes the values and returns th
 === "pandas"
 
     ```python
-    high = adsl.query("TRT01A == 'High Dose'")["WEIGHTBL"]
+    high = adsl.query("TRT01A == 'Xanomeline High Dose'")["WEIGHTBL"]
     placebo = adsl.query("TRT01A == 'Placebo'")["WEIGHTBL"]
     ```
 
 === "Polars"
 
     ```python
-    high = adsl.filter(TRT01A="High Dose")["WEIGHTBL"]
+    high = adsl.filter(TRT01A="Xanomeline High Dose")["WEIGHTBL"]
     placebo = adsl.filter(TRT01A="Placebo")["WEIGHTBL"]
     ```
 

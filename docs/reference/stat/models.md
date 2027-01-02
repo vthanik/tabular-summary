@@ -89,7 +89,7 @@ Both doses together against placebo, as `ESTIMATE` in SAS:
 
 ```python
 fit.contrast(
-    {"High Dose": 0.5, "Low Dose": 0.5, "Placebo": -1},
+    {"Xanomeline High Dose": 0.5, "Xanomeline Low Dose": 0.5, "Placebo": -1},
     of="TRT01P",
     label="Both doses minus placebo",
 )
@@ -98,7 +98,7 @@ fit.contrast(
 `levels` gives the order. The first level is then the reference, if you do not write `reference`:
 
 ```python
-order = {"TRT01P": ["Placebo", "Low Dose", "High Dose"]}
+order = {"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]}
 ts.stat.linear(week_24["CHG"], week_24, ["TRT01P", "BASE"], levels=order).estimates
 ```
 

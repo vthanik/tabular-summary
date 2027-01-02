@@ -218,7 +218,7 @@ They are common for drug concentrations and are calculated from the logarithms o
 
 ```python
 adpp = pd.read_csv("data/adpp.csv")
-high = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"TRT01A": "High Dose"})
+high = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"TRT01A": "Xanomeline High Dose"})
 (
     high.table(adpp, row_groups="PARAM", where={"PARAMCD": ["CMAX", "AUCLST"]})
     .add_summary("AVAL", stats=["n", "geometric mean (geometric cv)", "geometric mean (ci)"])

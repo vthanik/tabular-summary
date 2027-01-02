@@ -91,7 +91,7 @@ drug = safety.plot.concentration(
     adpc,
     "AVAL",
     x="HOUR",
-    levels={"TRT01A": ["Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
     lloq=0.01,
     below_lloq="half",
     below_lloq_where={"AVALC": "<BLQ"},

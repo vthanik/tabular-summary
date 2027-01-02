@@ -12,7 +12,7 @@ adae = adae.filter(pl.col("ASTDY") <= pl.col("DAYS")).drop("DAYS")
 safety = ts.subject_data(
     adsl,
     id="USUBJID",
-    where={"TRT01P": "New drug"},
+    where={"SAFFL": "Y", "TRT01A": "New drug"},
 )
 rate = {
     "count": "subjects",

@@ -3,7 +3,7 @@
            All screened patients
 ───────────────────────────────────────────
 Status                            Screened
-  End of study                    (N=306)
+  End of study                     N=306
     Reason                         n (%)
 ───────────────────────────────────────────
 Not randomized                    52 (17.0)

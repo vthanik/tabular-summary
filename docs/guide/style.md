@@ -15,7 +15,7 @@ safety = ts.subject_data(
     by="TRT01A",
     where={"SAFFL": "Y"},
     levels={
-        "TRT01A": ["Placebo", "Low Dose", "High Dose"],
+        "TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
         "SEX": {"Women": "F", "Men": "M"},
     },
     labels={"AGE": "Age (years)", "BMIBL": "BMI", "SEX": "Sex"},
@@ -74,7 +74,7 @@ Name the row as it is printed, here `BMI`.
 ```python
 (
     table
-    .column_headers({"High Dose": "Drug\n81 mg", "Low Dose": "Drug\n54 mg"})
+    .column_headers({"Xanomeline High Dose": "Drug\n81 mg", "Xanomeline Low Dose": "Drug\n54 mg"})
     .row_labels(header="Characteristic")
 )
 ```
@@ -164,7 +164,7 @@ reactions({"DOSE": "tabular"}).row_labels(header="Highest grade")
 ```python
 (
     table
-    .cells(columns="High Dose", background="#F2F2F2")
+    .cells(columns="Xanomeline High Dose", background="#F2F2F2")
     .cells(rows="Sex", bold=True)
     .cells(when={"percent": ">=60"}, color="firebrick")
 )
@@ -197,7 +197,7 @@ Hide a second number too, so that nobody can subtract. Here it is the other row:
 ```python
 hidden.cells(
     rows="Not Hispanic or Latino",
-    columns=["Placebo", "Low Dose", "High Dose"],
+    columns=["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
     text="not shown",
 )
 ```
@@ -226,15 +226,17 @@ In a table with row groups, `blank_lines(after="AVISIT")` puts an empty line aft
 
 ## Choose a theme
 
-A theme sets the whole look. There are two:
+A theme sets the whole look. There are three:
 
-| | `"clinical"`, the default | `"journal"` |
-|---|---|---|
-| Font | Courier New, 9 points | Times New Roman, 10 points |
-| Paper | Landscape | Portrait |
-| Lines | Three | Three |
-| Empty lines between blocks | Yes | No |
-| P-values | Three decimals: `0.235` | Two decimals: `0.23`. Three below 0.10: `0.049` |
+| | `"clinical"`, the default | `"fda"` | `"journal"` |
+|---|---|---|---|
+| Use it for | Study reports | The layout of the [FDA safety guide](fda-tables.md) | Articles |
+| Font | Courier New, 9 points | Arial, 9 points | Times New Roman, 10 points |
+| Paper | Landscape | Landscape | Portrait |
+| Lines | Three | The same, and one between two blocks of rows | Three |
+| Empty lines between blocks | Yes | No | No |
+| N in the column header | `N=86` | `N=86` | `(N=86)` |
+| P-values | Three decimals: `0.235` | Three decimals: `0.235` | Two decimals: `0.23`. Three below 0.10: `0.049` |
 
 ```{.python .pages}
 table.add_comparison("p-value").theme("journal")
@@ -261,7 +263,7 @@ This is what journals often ask for:
 ```{.python .pages}
 article = (
     table
-    .add_comparison("standardized difference", reference="Placebo", groups="High Dose")
+    .add_comparison("standardized difference", reference="Placebo", groups="Xanomeline High Dose")
     .add_footnote({"BMI": "body mass index", "SD": "standard deviation"})
     .theme("journal")
 )
@@ -295,7 +297,7 @@ safety = safety.theme(ours)
 
 [All about it](../reference/subject_data.md#theme-one-look-for-the-whole-study).
 
-`tr.Theme("journal")` starts from the theme for a journal. The words of a title and the names of rows belong to
+`tr.Theme("journal")` starts from the theme for a journal, and `tr.Theme("fda")` from that of the FDA guide. The words of a title and the names of rows belong to
 one table, so they cannot stand in a theme.
 
 ## Use one function for the whole study

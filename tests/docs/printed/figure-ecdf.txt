@@ -3,7 +3,7 @@
   ADAS-Cog (11): change from baseline at week 24
   Efficacy population
 
-Cumulative distribution of Change from baseline in ADAS-Cog (11), 234 subjects, by group: Placebo, Low Dose, High Dose, 7.2 x 4.35 inches
+Cumulative distribution of Change from baseline in ADAS-Cog (11), 234 subjects, by group: Placebo, Xanomeline Low Dose, Xanomeline High Dose, 7.2 x 4.35 inches
 panel | group | value | count | n | percent
  | Placebo | -11 | 1 | 79 | 1.2658
  | Placebo | -10 | 2 | 79 | 2.5316
@@ -32,51 +32,51 @@ panel | group | value | count | n | percent
  | Placebo | 15 | 76 | 79 | 96.203
  | Placebo | 15.69 | 77 | 79 | 97.468
  | Placebo | 16 | 79 | 79 | 100
- | Low Dose | -11 | 1 | 81 | 1.2346
- | Low Dose | -9 | 3 | 81 | 3.7037
- | Low Dose | -8 | 4 | 81 | 4.9383
- | Low Dose | -7 | 5 | 81 | 6.1728
- | Low Dose | -6 | 7 | 81 | 8.642
- | Low Dose | -5.7241 | 8 | 81 | 9.8765
- | Low Dose | -5 | 10 | 81 | 12.346
- | Low Dose | -4 | 12 | 81 | 14.815
- | Low Dose | -3 | 13 | 81 | 16.049
- | Low Dose | -2 | 19 | 81 | 23.457
- | Low Dose | -1 | 26 | 81 | 32.099
- | Low Dose | 0 | 31 | 81 | 38.272
- | Low Dose | 1 | 37 | 81 | 45.679
- | Low Dose | 1.2069 | 38 | 81 | 46.914
- | Low Dose | 2 | 45 | 81 | 55.556
- | Low Dose | 2.4138 | 46 | 81 | 56.79
- | Low Dose | 3 | 54 | 81 | 66.667
- | Low Dose | 4 | 58 | 81 | 71.605
- | Low Dose | 5 | 63 | 81 | 77.778
- | Low Dose | 6 | 65 | 81 | 80.247
- | Low Dose | 7 | 69 | 81 | 85.185
- | Low Dose | 8 | 71 | 81 | 87.654
- | Low Dose | 8.7241 | 72 | 81 | 88.889
- | Low Dose | 9 | 74 | 81 | 91.358
- | Low Dose | 12 | 78 | 81 | 96.296
- | Low Dose | 13 | 79 | 81 | 97.531
- | Low Dose | 14 | 80 | 81 | 98.765
- | Low Dose | 17 | 81 | 81 | 100
- | High Dose | -7 | 1 | 74 | 1.3514
- | High Dose | -6.7586 | 2 | 74 | 2.7027
- | High Dose | -6 | 4 | 74 | 5.4054
- | High Dose | -4.6667 | 5 | 74 | 6.7568
- | High Dose | -4 | 8 | 74 | 10.811
- | High Dose | -3 | 11 | 74 | 14.865
- | High Dose | -2 | 17 | 74 | 22.973
- | High Dose | -1 | 24 | 74 | 32.432
- | High Dose | -0.31034 | 25 | 74 | 33.784
- | High Dose | 0 | 32 | 74 | 43.243
- | High Dose | 1 | 41 | 74 | 55.405
- | High Dose | 2 | 46 | 74 | 62.162
- | High Dose | 3 | 53 | 74 | 71.622
- | High Dose | 4 | 57 | 74 | 77.027
- | High Dose | 4.5517 | 58 | 74 | 78.378
- | High Dose | 5 | 62 | 74 | 83.784
- | High Dose | 6 | 67 | 74 | 90.541
- | High Dose | 7 | 70 | 74 | 94.595
- | High Dose | 9 | 71 | 74 | 95.946
- | High Dose | 13 | 74 | 74 | 100
+ | Xanomeline Low Dose | -11 | 1 | 81 | 1.2346
+ | Xanomeline Low Dose | -9 | 3 | 81 | 3.7037
+ | Xanomeline Low Dose | -8 | 4 | 81 | 4.9383
+ | Xanomeline Low Dose | -7 | 5 | 81 | 6.1728
+ | Xanomeline Low Dose | -6 | 7 | 81 | 8.642
+ | Xanomeline Low Dose | -5.7241 | 8 | 81 | 9.8765
+ | Xanomeline Low Dose | -5 | 10 | 81 | 12.346
+ | Xanomeline Low Dose | -4 | 12 | 81 | 14.815
+ | Xanomeline Low Dose | -3 | 13 | 81 | 16.049
+ | Xanomeline Low Dose | -2 | 19 | 81 | 23.457
+ | Xanomeline Low Dose | -1 | 26 | 81 | 32.099
+ | Xanomeline Low Dose | 0 | 31 | 81 | 38.272
+ | Xanomeline Low Dose | 1 | 37 | 81 | 45.679
+ | Xanomeline Low Dose | 1.2069 | 38 | 81 | 46.914
+ | Xanomeline Low Dose | 2 | 45 | 81 | 55.556
+ | Xanomeline Low Dose | 2.4138 | 46 | 81 | 56.79
+ | Xanomeline Low Dose | 3 | 54 | 81 | 66.667
+ | Xanomeline Low Dose | 4 | 58 | 81 | 71.605
+ | Xanomeline Low Dose | 5 | 63 | 81 | 77.778
+ | Xanomeline Low Dose | 6 | 65 | 81 | 80.247
+ | Xanomeline Low Dose | 7 | 69 | 81 | 85.185
+ | Xanomeline Low Dose | 8 | 71 | 81 | 87.654
+ | Xanomeline Low Dose | 8.7241 | 72 | 81 | 88.889
+ | Xanomeline Low Dose | 9 | 74 | 81 | 91.358
+ | Xanomeline Low Dose | 12 | 78 | 81 | 96.296
+ | Xanomeline Low Dose | 13 | 79 | 81 | 97.531
+ | Xanomeline Low Dose | 14 | 80 | 81 | 98.765
+ | Xanomeline Low Dose | 17 | 81 | 81 | 100
+ | Xanomeline High Dose | -7 | 1 | 74 | 1.3514
+ | Xanomeline High Dose | -6.7586 | 2 | 74 | 2.7027
+ | Xanomeline High Dose | -6 | 4 | 74 | 5.4054
+ | Xanomeline High Dose | -4.6667 | 5 | 74 | 6.7568
+ | Xanomeline High Dose | -4 | 8 | 74 | 10.811
+ | Xanomeline High Dose | -3 | 11 | 74 | 14.865
+ | Xanomeline High Dose | -2 | 17 | 74 | 22.973
+ | Xanomeline High Dose | -1 | 24 | 74 | 32.432
+ | Xanomeline High Dose | -0.31034 | 25 | 74 | 33.784
+ | Xanomeline High Dose | 0 | 32 | 74 | 43.243
+ | Xanomeline High Dose | 1 | 41 | 74 | 55.405
+ | Xanomeline High Dose | 2 | 46 | 74 | 62.162
+ | Xanomeline High Dose | 3 | 53 | 74 | 71.622
+ | Xanomeline High Dose | 4 | 57 | 74 | 77.027
+ | Xanomeline High Dose | 4.5517 | 58 | 74 | 78.378
+ | Xanomeline High Dose | 5 | 62 | 74 | 83.784
+ | Xanomeline High Dose | 6 | 67 | 74 | 90.541
+ | Xanomeline High Dose | 7 | 70 | 74 | 94.595
+ | Xanomeline High Dose | 9 | 71 | 74 | 95.946
+ | Xanomeline High Dose | 13 | 74 | 74 | 100

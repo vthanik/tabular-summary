@@ -2,8 +2,8 @@
                                              Adverse events by time on treatment
                                                       Safety population
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                         Placebo                         Low Dose                         High Dose
-                                         (N=86)                           (N=96)                           (N=72)
+                                         Placebo                    Xanomeline Low Dose             Xanomeline High Dose
+                                          N=86                             N=96                             N=72
                              ───────────────────────────────  ───────────────────────────────  ───────────────────────────────
                               4 weeks   12 weeks   Any time    4 weeks   12 weeks   Any time    4 weeks   12 weeks   Any time
 Preferred term                 n (%)      n (%)      n (%)      n (%)      n (%)      n (%)      n (%)      n (%)      n (%)

@@ -1,0 +1,12 @@
+Table 54. Listing of subjects with a laboratory value beyond level 2, safety
+population
+─────────────────────────────────────────────────────────────────────────────────────
+Unique subject                                      Baseline  Value beyond  Study day
+identifier      Treatment arm  Parameter           lab value       level 2   of onset
+─────────────────────────────────────────────────────────────────────────────────────
+01-708-1286     Placebo        Potassium (mmol/L)        3.6           3.2        111
+01-716-1026     Placebo        Potassium (mmol/L)        3.6           3.3        121
+─────────────────────────────────────────────────────────────────────────────────────
+Level 2: potassium below 3.4 mmol/L, ALT above 5x ULN.
+Source: ADSL and ADLB.
+Abbreviation: ULN, upper limit of normal.

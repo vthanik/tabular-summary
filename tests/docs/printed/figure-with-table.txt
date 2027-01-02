@@ -1,51 +1,50 @@
-                        Figure 14.3.4.9
-               Alanine aminotransferase by visit
-                       Safety population
+                               Figure 14.3.4.9
+                      Alanine aminotransferase by visit
+                              Safety population
 ─────────
 [picture]
 ─────────
 
-────────────────────────────────────────────────────────────────
-Visit                   Placebo       Low Dose      High Dose
-  ALT (U/L)             (N=86)         (N=96)         (N=72)
-────────────────────────────────────────────────────────────────
+─────────────────────────────────────────────────────────────────────────────
+Visit                   Placebo     Xanomeline Low Dose  Xanomeline High Dose
+  ALT (U/L)              N=86              N=96                  N=72
+─────────────────────────────────────────────────────────────────────────────
 Baseline
-  n                  86             94            72
-  Mean (SD)          17.6 (9.22)    18.1 (8.74)   19.2 (10.25)
-  Median (Min, Max)  15.0 (7, 69)   16.5 (5, 70)  16.5 (6, 64)
+  n                  86                94                   72
+  Mean (SD)          17.6 (9.22)       18.1 (8.74)          19.2 (10.25)
+  Median (Min, Max)  15.0 (7, 69)      16.5 (5, 70)         16.5 (6, 64)
 
 Week 8
-  n                  72             60            56
-  Mean (SD)          16.7 (9.34)    17.6 (7.86)   22.8 (17.49)
-  Median (Min, Max)  15.0 (7, 63)   17.0 (4, 54)  18.0 (10, 129)
+  n                  72                60                   56
+  Mean (SD)          16.7 (9.34)       17.6 (7.86)          22.8 (17.49)
+  Median (Min, Max)  15.0 (7, 63)      17.0 (4, 54)         18.0 (10, 129)
 
 Week 16
-  n                  68             42            37
-  Mean (SD)          17.1 (7.39)    17.3 (7.51)   19.6 (7.61)
-  Median (Min, Max)  15.0 (5, 48)   16.0 (6, 43)  19.0 (7, 38)
+  n                  68                42                   37
+  Mean (SD)          17.1 (7.39)       17.3 (7.51)          19.6 (7.61)
+  Median (Min, Max)  15.0 (5, 48)      16.0 (6, 43)         19.0 (7, 38)
 
 Week 24
-  n                  57             26            30
-  Mean (SD)          17.9 (15.61)   18.2 (9.17)   21.0 (8.70)
-  Median (Min, Max)  14.0 (5, 124)  16.0 (7, 48)  18.5 (9, 43)
-────────────────────────────────────────────────────────────────
-Box = first quartile, median and third quartile (empirical
-distribution function with averaging). Whiskers = most extreme values
-within 1.5 times the interquartile range of the box. Circles = values
-beyond the whiskers.
+  n                  57                26                   30
+  Mean (SD)          17.9 (15.61)      18.2 (9.17)          21.0 (8.70)
+  Median (Min, Max)  14.0 (5, 124)     16.0 (7, 48)         18.5 (9, 43)
+─────────────────────────────────────────────────────────────────────────────
+Box = first quartile, median and third quartile (empirical distribution
+function with averaging). Whiskers = most extreme values within 1.5 times the
+interquartile range of the box. Circles = values beyond the whiskers.
 
-ALT (U/L), box plot by Visit, 254 subjects, by group: Placebo, Low Dose, High Dose, 7.2 x 4.12 inches
+ALT (U/L), box plot by Visit, 254 subjects, by group: Placebo, Xanomeline Low Dose, Xanomeline High Dose, 7.2 x 4.12 inches
 Box = first quartile, median and third quartile (empirical distribution function with averaging). Whiskers = most extreme values within 1.5 times the interquartile range of the box. Circles = values beyond the whiskers.
 panel | group | x | n | mean | q1 | median | q3 | low | high | beyond
  | Placebo | Baseline | 86 | 17.57 | 12 | 15 | 21 | 7 | 34 | 4
  | Placebo | Week 8 | 72 | 16.722 | 11 | 15 | 19 | 7 | 31 | 4
  | Placebo | Week 16 | 68 | 17.059 | 12.5 | 15 | 20 | 5 | 31 | 3
  | Placebo | Week 24 | 57 | 17.86 | 12 | 14 | 18 | 5 | 27 | 5
- | Low Dose | Baseline | 94 | 18.149 | 14 | 16.5 | 19 | 9 | 24 | 8
- | Low Dose | Week 8 | 60 | 17.633 | 13 | 17 | 19.5 | 4 | 29 | 2
- | Low Dose | Week 16 | 42 | 17.31 | 13 | 16 | 19 | 6 | 25 | 3
- | Low Dose | Week 24 | 26 | 18.192 | 14 | 16 | 20 | 7 | 21 | 3
- | High Dose | Baseline | 72 | 19.167 | 14 | 16.5 | 22 | 6 | 34 | 5
- | High Dose | Week 8 | 56 | 22.786 | 15 | 18 | 25.5 | 10 | 37 | 2
- | High Dose | Week 16 | 37 | 19.568 | 15 | 19 | 23 | 7 | 35 | 2
- | High Dose | Week 24 | 30 | 20.967 | 14 | 18.5 | 25 | 9 | 37 | 1
+ | Xanomeline Low Dose | Baseline | 94 | 18.149 | 14 | 16.5 | 19 | 9 | 24 | 8
+ | Xanomeline Low Dose | Week 8 | 60 | 17.633 | 13 | 17 | 19.5 | 4 | 29 | 2
+ | Xanomeline Low Dose | Week 16 | 42 | 17.31 | 13 | 16 | 19 | 6 | 25 | 3
+ | Xanomeline Low Dose | Week 24 | 26 | 18.192 | 14 | 16 | 20 | 7 | 21 | 3
+ | Xanomeline High Dose | Baseline | 72 | 19.167 | 14 | 16.5 | 22 | 6 | 34 | 5
+ | Xanomeline High Dose | Week 8 | 56 | 22.786 | 15 | 18 | 25.5 | 10 | 37 | 2
+ | Xanomeline High Dose | Week 16 | 37 | 19.568 | 15 | 19 | 23 | 7 | 35 | 2
+ | Xanomeline High Dose | Week 24 | 30 | 20.967 | 14 | 18.5 | 25 | 9 | 37 | 1

@@ -1,38 +1,38 @@
-                             Table 14.1.6
-                           Medical history
-                          Safety population
-──────────────────────────────────────────────────────────────────────
-                                        Placebo   Low Dose   High Dose
-Class                                   (N=86)     (N=96)     (N=72)
-  Condition                              n (%)      n (%)      n (%)
-──────────────────────────────────────────────────────────────────────
-Any condition                          80 (93.0)  92 (95.8)  71 (98.6)
+                                       Table 14.1.6
+                                      Medical history
+                                     Safety population
+───────────────────────────────────────────────────────────────────────────────────────────
+                                        Placebo   Xanomeline Low Dose  Xanomeline High Dose
+Class                                    N=86            N=96                  N=72
+  Condition                              n (%)           n (%)                n (%)
+───────────────────────────────────────────────────────────────────────────────────────────
+Any condition                          80 (93.0)       92 (95.8)            71 (98.6)
 
-Surgical and medical procedures        45 (52.3)  68 (70.8)  46 (63.9)
-  Hysterectomy                          9 (10.5)  16 (16.7)   9 (12.5)
-  Appendicectomy                        8 ( 9.3)   5 ( 5.2)  10 (13.9)
-  Tonsillectomy                         7 ( 8.1)  10 (10.4)   4 ( 5.6)
-  Cataract operation                   10 (11.6)   6 ( 6.3)   4 ( 5.6)
+Surgical and medical procedures        45 (52.3)       68 (70.8)            46 (63.9)
+  Hysterectomy                          9 (10.5)       16 (16.7)             9 (12.5)
+  Appendicectomy                        8 ( 9.3)        5 ( 5.2)            10 (13.9)
+  Tonsillectomy                         7 ( 8.1)       10 (10.4)             4 ( 5.6)
+  Cataract operation                   10 (11.6)        6 ( 6.3)             4 ( 5.6)
 
-Musculoskeletal and connective tissue  37 (43.0)  46 (47.9)  35 (48.6)
+Musculoskeletal and connective tissue  37 (43.0)       46 (47.9)            35 (48.6)
 disorders
-  Arthritis                            14 (16.3)  20 (20.8)  13 (18.1)
+  Arthritis                            14 (16.3)       20 (20.8)            13 (18.1)
 
-Gastrointestinal disorders             29 (33.7)  35 (36.5)  22 (30.6)
-  Dyspepsia                            10 (11.6)   2 ( 2.1)   5 ( 6.9)
+Gastrointestinal disorders             29 (33.7)       35 (36.5)            22 (30.6)
+  Dyspepsia                            10 (11.6)        2 ( 2.1)             5 ( 6.9)
 
-Eye disorders                          26 (30.2)  30 (31.3)  24 (33.3)
-  Cataract                              6 ( 7.0)  10 (10.4)   2 ( 2.8)
+Eye disorders                          26 (30.2)       30 (31.3)            24 (33.3)
+  Cataract                              6 ( 7.0)       10 (10.4)             2 ( 2.8)
 
-Vascular disorders                     22 (25.6)  25 (26.0)  22 (30.6)
-  Hypertension                         21 (24.4)  21 (21.9)  20 (27.8)
+Vascular disorders                     22 (25.6)       25 (26.0)            22 (30.6)
+  Hypertension                         21 (24.4)       21 (21.9)            20 (27.8)
 
-Nervous system disorders               20 (23.3)  20 (20.8)  21 (29.2)
-  Headache                              9 (10.5)  11 (11.5)   9 (12.5)
+Nervous system disorders               20 (23.3)       20 (20.8)            21 (29.2)
+  Headache                              9 (10.5)       11 (11.5)             9 (12.5)
 
-Cardiac disorders                      17 (19.8)  25 (26.0)  15 (20.8)
-  Myocardial infarction                 7 ( 8.1)  10 (10.4)   5 ( 6.9)
-──────────────────────────────────────────────────────────────────────
+Cardiac disorders                      17 (19.8)       25 (26.0)            15 (20.8)
+  Myocardial infarction                 7 ( 8.1)       10 (10.4)             5 ( 6.9)
+───────────────────────────────────────────────────────────────────────────────────────────
 Condition: rows with at least 10% in any group are shown.
-Each subject is counted once in each row and can be in more than one
-row.
+Class: not shown without such a row.
+Each subject is counted once in each row and can be in more than one row.

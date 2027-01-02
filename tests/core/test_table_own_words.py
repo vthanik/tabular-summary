@@ -191,7 +191,7 @@ def test_a_step_that_counts_events_has_their_number_beside_its_label() -> None:
         ("Event", ["2 (66.7)", "2 (50.0)"]),
         ("Visit", ["1 (33.3)", "2 (50.0)"]),
     ]
-    assert page.columns == [("Placebo\n(N=4)",), ("Drug\n(N=5)",)]
+    assert page.columns == [("Placebo\nN=4",), ("Drug\nN=5",)]
 
 
 def test_where_chooses_the_events_that_are_100_percent() -> None:

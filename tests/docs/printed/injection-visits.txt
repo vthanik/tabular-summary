@@ -3,7 +3,7 @@
                                 Safety population
 ──────────────────────────────────────────────────────────────────────────────────
                                             Drug        Placebo         Total
-Visit    Highest grade                     (N=75)        (N=75)        (N=150)
+Visit    Highest grade                      N=75          N=75          N=150
 ──────────────────────────────────────────────────────────────────────────────────
 Month 1  Subjects with an injection, n  75            75            150
          Any event, n/N (%)             42/75 (56.0)  10/75 (13.3)   52/150 (34.7)

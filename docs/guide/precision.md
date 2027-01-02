@@ -67,7 +67,7 @@ A difference between two percentages gets the same number of decimal places as t
 (
     safety.table()
     .add_count("SEX")
-    .add_comparison("difference", reference="Placebo", groups=["High Dose"])
+    .add_comparison("difference", reference="Placebo", groups=["Xanomeline High Dose"])
     .precision(percent=".0%")
 )
 ```

@@ -1,0 +1,196 @@
+<Report: 1 figure>
+  Figure 15
+  Baseline vs. maximum postbaseline ALT by treatment arm, safety population
+
+Highest ALT (U/L) after baseline versus baseline, 187 subjects, 4.8 x 6 inches
+67 of 254 subjects are not shown: 2 with no baseline value, 65 with no later value.
+Became high = highest value after baseline above the upper limit, among subjects not above it at baseline.
+Thin line = no change. Shaded = upper limit of normal (32 to 43). Each subject is compared with its own limit. Larger symbols = 2 points at the same position.
+panel | group | subject | baseline | later | lln | uln | lowest | highest
+ | Placebo | 01-701-1015 | 27 | 23 | nan | 34 | 17 | 23
+ | Xanomeline High Dose | 01-701-1028 | 26 | 33 | nan | 35 | 24 | 33
+ | Xanomeline High Dose | 01-701-1034 | 15 | 24 | nan | 32 | 15 | 24
+ | Xanomeline Low Dose | 01-701-1097 | 16 | 18 | nan | 43 | 15 | 18
+ | Xanomeline Low Dose | 01-701-1115 | 18 | 16 | nan | 35 | 16 | 16
+ | Placebo | 01-701-1118 | 15 | 15 | nan | 43 | 13 | 15
+ | Placebo | 01-701-1130 | 15 | 13 | nan | 35 | 10 | 13
+ | Xanomeline High Dose | 01-701-1133 | 23 | 18 | nan | 32 | 15 | 18
+ | Xanomeline High Dose | 01-701-1148 | 34 | 37 | nan | 43 | 31 | 37
+ | Placebo | 01-701-1153 | 13 | 17 | nan | 32 | 11 | 17
+ | Xanomeline Low Dose | 01-701-1192 | 17 | 19 | nan | 32 | 13 | 19
+ | Placebo | 01-701-1203 | 13 | 11 | nan | 32 | 10 | 11
+ | Xanomeline Low Dose | 01-701-1211 | 19 | 21 | nan | 32 | 21 | 21
+ | Placebo | 01-701-1234 | 18 | 25 | nan | 35 | 22 | 25
+ | Xanomeline High Dose | 01-701-1239 | 64 | 71 | nan | 43 | 35 | 71
+ | Xanomeline High Dose | 01-701-1275 | 19 | 21 | nan | 43 | 19 | 21
+ | Xanomeline High Dose | 01-701-1287 | 21 | 24 | nan | 34 | 21 | 24
+ | Xanomeline Low Dose | 01-701-1294 | 20 | 28 | nan | 43 | 28 | 28
+ | Xanomeline High Dose | 01-701-1302 | 62 | 33 | nan | 43 | 33 | 33
+ | Xanomeline Low Dose | 01-701-1317 | 9 | 11 | nan | 43 | 10 | 11
+ | Xanomeline Low Dose | 01-701-1324 | 11 | 15 | nan | 35 | 7 | 15
+ | Placebo | 01-701-1345 | 13 | 25 | nan | 34 | 7 | 25
+ | Placebo | 01-701-1363 | 9 | 14 | nan | 32 | 8 | 14
+ | Xanomeline High Dose | 01-701-1383 | 17 | 19 | nan | 32 | 15 | 19
+ | Placebo | 01-701-1392 | 23 | 22 | nan | 35 | 13 | 22
+ | Placebo | 01-701-1415 | 13 | 16 | nan | 35 | 10 | 16
+ | Placebo | 01-701-1440 | 21 | 22 | nan | 35 | 18 | 22
+ | Xanomeline Low Dose | 01-701-1442 | 23 | 33 | nan | 34 | 16 | 33
+ | Xanomeline Low Dose | 01-702-1082 | 20 | 24 | nan | 32 | 24 | 24
+ | Placebo | 01-703-1042 | 14 | 19 | nan | 43 | 17 | 19
+ | Xanomeline High Dose | 01-703-1076 | 19 | 26 | nan | 35 | 26 | 26
+ | Xanomeline Low Dose | 01-703-1086 | 20 | 25 | nan | 35 | 16 | 25
+ | Placebo | 01-703-1100 | 11 | 12 | nan | 32 | 11 | 12
+ | Xanomeline Low Dose | 01-703-1182 | 16 | 15 | nan | 35 | 15 | 15
+ | Placebo | 01-703-1210 | 16 | 15 | nan | 32 | 13 | 15
+ | Xanomeline High Dose | 01-703-1258 | 43 | 27 | nan | 32 | 19 | 27
+ | Xanomeline High Dose | 01-703-1295 | 12 | 19 | nan | 32 | 13 | 19
+ | Placebo | 01-703-1299 | 9 | 11 | nan | 32 | 10 | 11
+ | Xanomeline Low Dose | 01-703-1379 | 9 | 20 | nan | 32 | 6 | 20
+ | Xanomeline High Dose | 01-703-1439 | 23 | 24 | nan | 32 | 18 | 24
+ | Placebo | 01-704-1010 | 9 | 8 | nan | 35 | 7 | 8
+ | Xanomeline High Dose | 01-704-1065 | 16 | 16 | nan | 35 | 16 | 16
+ | Xanomeline High Dose | 01-704-1074 | 14 | 11 | nan | 32 | 11 | 11
+ | Xanomeline High Dose | 01-704-1093 | 22 | 17 | nan | 35 | 16 | 17
+ | Xanomeline Low Dose | 01-704-1114 | 17 | 17 | nan | 35 | 12 | 17
+ | Xanomeline Low Dose | 01-704-1120 | 17 | 24 | nan | 32 | 24 | 24
+ | Placebo | 01-704-1127 | 21 | 26 | nan | 32 | 18 | 26
+ | Xanomeline Low Dose | 01-704-1135 | 16 | 19 | nan | 32 | 14 | 19
+ | Placebo | 01-704-1164 | 7 | 9 | nan | 34 | 7 | 9
+ | Xanomeline Low Dose | 01-704-1218 | 19 | 21 | nan | 32 | 19 | 21
+ | Placebo | 01-704-1233 | 13 | 15 | nan | 32 | 10 | 15
+ | Xanomeline High Dose | 01-704-1241 | 15 | 17 | nan | 35 | 17 | 17
+ | Placebo | 01-704-1260 | 20 | 22 | nan | 32 | 22 | 22
+ | Xanomeline High Dose | 01-704-1266 | 12 | 19 | nan | 35 | 19 | 19
+ | Xanomeline Low Dose | 01-704-1325 | 17 | 12 | nan | 35 | 12 | 12
+ | Xanomeline High Dose | 01-704-1332 | 15 | 12 | nan | 35 | 12 | 12
+ | Placebo | 01-704-1351 | 14 | 17 | nan | 35 | 14 | 17
+ | Placebo | 01-704-1388 | 36 | 25 | nan | 35 | 19 | 25
+ | Placebo | 01-704-1435 | 13 | 9 | nan | 35 | 9 | 9
+ | Placebo | 01-704-1445 | 34 | 48 | nan | 35 | 48 | 48
+ | Xanomeline Low Dose | 01-705-1031 | 18 | 18 | nan | 34 | 14 | 18
+ | Placebo | 01-705-1059 | 20 | 32 | nan | 34 | 24 | 32
+ | Xanomeline High Dose | 01-705-1280 | 12 | 16 | nan | 34 | 14 | 16
+ | Xanomeline High Dose | 01-705-1281 | 14 | 12 | nan | 32 | 12 | 12
+ | Placebo | 01-705-1282 | 29 | 31 | nan | 32 | 26 | 31
+ | Xanomeline Low Dose | 01-705-1292 | 33 | 48 | nan | 34 | 25 | 48
+ | Xanomeline High Dose | 01-705-1303 | 17 | 17 | nan | 35 | 15 | 17
+ | Xanomeline High Dose | 01-705-1310 | 10 | 129 | nan | 32 | 129 | 129
+ | Placebo | 01-705-1349 | 29 | 33 | nan | 32 | 25 | 33
+ | Xanomeline Low Dose | 01-705-1393 | 12 | 10 | nan | 32 | 4 | 10
+ | Xanomeline Low Dose | 01-705-1431 | 16 | 21 | nan | 34 | 13 | 21
+ | Placebo | 01-706-1041 | 15 | 19 | nan | 34 | 11 | 19
+ | Placebo | 01-707-1206 | 18 | 28 | nan | 43 | 15 | 28
+ | Xanomeline Low Dose | 01-708-1084 | 12 | 10 | nan | 32 | 8 | 10
+ | Placebo | 01-708-1087 | 9 | 13 | nan | 32 | 10 | 13
+ | Placebo | 01-708-1171 | 13 | 17 | nan | 32 | 11 | 17
+ | Xanomeline High Dose | 01-708-1178 | 8 | 11 | nan | 32 | 11 | 11
+ | Placebo | 01-708-1253 | 21 | 25 | nan | 43 | 13 | 25
+ | Xanomeline Low Dose | 01-708-1272 | 16 | 11 | nan | 35 | 11 | 11
+ | Placebo | 01-708-1286 | 13 | 124 | nan | 32 | 12 | 124
+ | Placebo | 01-708-1296 | 16 | 19 | nan | 43 | 18 | 19
+ | Xanomeline Low Dose | 01-708-1297 | 19 | 18 | nan | 43 | 17 | 18
+ | Placebo | 01-708-1316 | 11 | 15 | nan | 32 | 13 | 15
+ | Xanomeline High Dose | 01-708-1336 | 16 | 16 | nan | 35 | 12 | 16
+ | Placebo | 01-708-1342 | 13 | 19 | nan | 34 | 12 | 19
+ | Xanomeline High Dose | 01-708-1347 | 21 | 20 | nan | 34 | 20 | 20
+ | Xanomeline Low Dose | 01-708-1353 | 10 | 6 | nan | 32 | 6 | 6
+ | Placebo | 01-708-1378 | 18 | 15 | nan | 43 | 8 | 15
+ | Xanomeline High Dose | 01-708-1406 | 13 | 15 | nan | 32 | 11 | 15
+ | Xanomeline Low Dose | 01-708-1428 | 11 | 14 | nan | 32 | 14 | 14
+ | Placebo | 01-709-1001 | 22 | 20 | nan | 32 | 13 | 20
+ | Xanomeline Low Dose | 01-709-1020 | 10 | 13 | nan | 32 | 8 | 13
+ | Xanomeline High Dose | 01-709-1029 | 17 | 17 | nan | 35 | 13 | 17
+ | Xanomeline Low Dose | 01-709-1081 | 14 | 17 | nan | 32 | 12 | 17
+ | Placebo | 01-709-1088 | 15 | 20 | nan | 35 | 11 | 20
+ | Xanomeline High Dose | 01-709-1099 | 20 | 29 | nan | 32 | 21 | 29
+ | Xanomeline Low Dose | 01-709-1102 | 70 | 54 | nan | 32 | 54 | 54
+ | Xanomeline High Dose | 01-709-1168 | 14 | 15 | nan | 32 | 15 | 15
+ | Xanomeline Low Dose | 01-709-1217 | 19 | 19 | nan | 35 | 16 | 19
+ | Xanomeline High Dose | 01-709-1238 | 19 | 26 | nan | 35 | 26 | 26
+ | Placebo | 01-709-1259 | 13 | 14 | nan | 35 | 13 | 14
+ | Xanomeline Low Dose | 01-709-1285 | 14 | 14 | nan | 35 | 14 | 14
+ | Placebo | 01-709-1301 | 69 | 63 | nan | 34 | 21 | 63
+ | Placebo | 01-709-1306 | 13 | 10 | nan | 34 | 10 | 10
+ | Xanomeline High Dose | 01-709-1309 | 38 | 37 | nan | 43 | 28 | 37
+ | Placebo | 01-709-1312 | 16 | 15 | nan | 32 | 14 | 15
+ | Xanomeline Low Dose | 01-709-1326 | 16 | 20 | nan | 32 | 16 | 20
+ | Placebo | 01-709-1339 | 25 | 27 | nan | 35 | 17 | 27
+ | Xanomeline High Dose | 01-710-1006 | 14 | 18 | nan | 35 | 13 | 18
+ | Placebo | 01-710-1027 | 16 | 16 | nan | 35 | 14 | 16
+ | Xanomeline Low Dose | 01-710-1045 | 15 | 9 | nan | 32 | 9 | 9
+ | Xanomeline Low Dose | 01-710-1053 | 13 | 21 | nan | 32 | 21 | 21
+ | Placebo | 01-710-1060 | 27 | 32 | nan | 35 | 15 | 32
+ | Xanomeline High Dose | 01-710-1070 | 8 | 12 | nan | 32 | 12 | 12
+ | Placebo | 01-710-1077 | 12 | 13 | nan | 32 | 9 | 13
+ | Placebo | 01-710-1078 | 22 | 19 | nan | 32 | 12 | 19
+ | Xanomeline Low Dose | 01-710-1166 | 19 | 22 | nan | 32 | 19 | 22
+ | Placebo | 01-710-1183 | 7 | 7 | nan | 32 | 5 | 7
+ | Xanomeline High Dose | 01-710-1187 | 11 | 16 | nan | 32 | 12 | 16
+ | Xanomeline Low Dose | 01-710-1235 | 19 | 18 | nan | 34 | 12 | 18
+ | Xanomeline High Dose | 01-710-1249 | 14 | 10 | nan | 35 | 7 | 10
+ | Placebo | 01-710-1264 | 14 | 14 | nan | 35 | 13 | 14
+ | Xanomeline High Dose | 01-710-1278 | 16 | 20 | nan | 35 | 20 | 20
+ | Xanomeline Low Dose | 01-710-1300 | 14 | 15 | nan | 32 | 15 | 15
+ | Placebo | 01-710-1315 | 13 | 15 | nan | 32 | 10 | 15
+ | Xanomeline High Dose | 01-710-1354 | 34 | 38 | nan | 35 | 34 | 38
+ | Xanomeline Low Dose | 01-710-1358 | 14 | 16 | nan | 35 | 15 | 16
+ | Placebo | 01-710-1368 | 23 | 10 | nan | 32 | 6 | 10
+ | Xanomeline Low Dose | 01-710-1385 | 15 | 43 | nan | 35 | 25 | 43
+ | Xanomeline High Dose | 01-710-1408 | 23 | 22 | nan | 35 | 18 | 22
+ | Placebo | 01-711-1036 | 22 | 25 | nan | 35 | 16 | 25
+ | Xanomeline Low Dose | 01-711-1143 | 19 | 16 | nan | 32 | 16 | 16
+ | Xanomeline Low Dose | 01-713-1043 | 16 | 18 | nan | 32 | 16 | 18
+ | Xanomeline Low Dose | 01-713-1073 | 10 | 15 | nan | 32 | 11 | 15
+ | Xanomeline High Dose | 01-713-1106 | 20 | 37 | nan | 35 | 17 | 37
+ | Placebo | 01-713-1179 | 21 | 26 | nan | 34 | 16 | 26
+ | Xanomeline High Dose | 01-713-1209 | 13 | 20 | nan | 32 | 16 | 20
+ | Placebo | 01-713-1256 | 11 | 15 | nan | 35 | 12 | 15
+ | Placebo | 01-713-1269 | 17 | 19 | nan | 35 | 14 | 19
+ | Xanomeline Low Dose | 01-713-1448 | 14 | 22 | nan | 32 | 18 | 22
+ | Placebo | 01-714-1035 | 37 | 36 | nan | 32 | 28 | 36
+ | Xanomeline Low Dose | 01-714-1068 | 12 | 18 | nan | 32 | 18 | 18
+ | Xanomeline Low Dose | 01-714-1195 | 28 | 39 | nan | 35 | 29 | 39
+ | Xanomeline High Dose | 01-714-1288 | 14 | 24 | nan | 35 | 13 | 24
+ | Placebo | 01-714-1375 | 18 | 17 | nan | 32 | 17 | 17
+ | Xanomeline Low Dose | 01-715-1085 | 12 | 19 | nan | 32 | 16 | 19
+ | Xanomeline Low Dose | 01-715-1107 | 23 | 28 | nan | 43 | 28 | 28
+ | Placebo | 01-715-1207 | 10 | 13 | nan | 32 | 7 | 13
+ | Xanomeline High Dose | 01-715-1321 | 14 | 23 | nan | 32 | 23 | 23
+ | Placebo | 01-715-1397 | 12 | 16 | nan | 32 | 14 | 16
+ | Placebo | 01-716-1024 | 17 | 12 | nan | 32 | 11 | 12
+ | Placebo | 01-716-1026 | 21 | 20 | nan | 32 | 14 | 20
+ | Placebo | 01-716-1044 | 12 | 18 | nan | 35 | 11 | 18
+ | Xanomeline Low Dose | 01-716-1063 | 22 | 22 | nan | 35 | 16 | 22
+ | Xanomeline High Dose | 01-716-1071 | 16 | 18 | nan | 32 | 18 | 18
+ | Xanomeline Low Dose | 01-716-1103 | 14 | 13 | nan | 35 | 8 | 13
+ | Placebo | 01-716-1108 | 16 | 12 | nan | 32 | 10 | 12
+ | Xanomeline Low Dose | 01-716-1151 | 18 | 40 | nan | 32 | 22 | 40
+ | Xanomeline Low Dose | 01-716-1157 | 17 | 16 | nan | 35 | 15 | 16
+ | Placebo | 01-716-1160 | 13 | 20 | nan | 32 | 14 | 20
+ | Xanomeline Low Dose | 01-716-1167 | 17 | 16 | nan | 43 | 13 | 16
+ | Placebo | 01-716-1177 | 17 | 14 | nan | 35 | 11 | 14
+ | Xanomeline High Dose | 01-716-1189 | 18 | 28 | nan | 35 | 14 | 28
+ | Xanomeline Low Dose | 01-716-1298 | 14 | 12 | nan | 32 | 12 | 12
+ | Xanomeline Low Dose | 01-716-1311 | 19 | 20 | nan | 35 | 12 | 20
+ | Xanomeline High Dose | 01-716-1364 | 16 | 30 | nan | 32 | 17 | 30
+ | Xanomeline High Dose | 01-716-1373 | 38 | 30 | nan | 35 | 30 | 30
+ | Xanomeline High Dose | 01-716-1418 | 10 | 13 | nan | 32 | 10 | 13
+ | Placebo | 01-716-1441 | 15 | 20 | nan | 35 | 16 | 20
+ | Xanomeline High Dose | 01-716-1447 | 18 | 21 | nan | 32 | 16 | 21
+ | Xanomeline Low Dose | 01-717-1004 | 24 | 21 | nan | 32 | 17 | 21
+ | Xanomeline High Dose | 01-717-1109 | 16 | 30 | nan | 35 | 25 | 30
+ | Xanomeline High Dose | 01-717-1174 | 22 | 37 | nan | 35 | 19 | 37
+ | Placebo | 01-717-1201 | 23 | 7 | nan | 32 | 7 | 7
+ | Placebo | 01-717-1344 | 12 | 11 | nan | 34 | 11 | 11
+ | Xanomeline High Dose | 01-717-1357 | 11 | 22 | nan | 35 | 18 | 22
+ | Xanomeline Low Dose | 01-717-1446 | 20 | 20 | nan | 32 | 18 | 20
+ | Xanomeline High Dose | 01-718-1101 | 6 | 16 | nan | 35 | 7 | 16
+ | Placebo | 01-718-1139 | 17 | 20 | nan | 35 | 17 | 20
+ | Placebo | 01-718-1150 | 30 | 44 | nan | 32 | 27 | 44
+ | Placebo | 01-718-1172 | 13 | 13 | nan | 35 | 13 | 13
+ | Xanomeline Low Dose | 01-718-1250 | 15 | 19 | nan | 32 | 17 | 19
+ | Xanomeline Low Dose | 01-718-1254 | 14 | 17 | nan | 35 | 12 | 17
+ | Xanomeline High Dose | 01-718-1328 | 18 | 14 | nan | 35 | 14 | 14
+ | Placebo | 01-718-1355 | 12 | 12 | nan | 35 | 9 | 12
+ | Xanomeline High Dose | 01-718-1371 | 23 | 29 | nan | 32 | 29 | 29
+ | Xanomeline High Dose | 01-718-1427 | 14 | 12 | nan | 32 | 12 | 12

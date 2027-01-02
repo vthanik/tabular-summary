@@ -1,37 +1,37 @@
-                          Table 14.3.4.21
-                      Liver biopsy and imaging
-                         Safety population
-────────────────────────────────────────────────────────────────────
-                                            Low Dose     High Dose
-                                             (N=96)        (N=72)
-────────────────────────────────────────────────────────────────────
+                                  Table 14.3.4.21
+                             Liver biopsy and imaging
+                                 Safety population
+───────────────────────────────────────────────────────────────────────────────────
+                                          Xanomeline Low Dose  Xanomeline High Dose
+                                                 N=96                  N=72
+───────────────────────────────────────────────────────────────────────────────────
 Biopsy
-  Subjects with a liver biopsy, n/N (%)   13/96 (13.5)   7/72 ( 9.7)
+  Subjects with a liver biopsy, n/N (%)      13/96 (13.5)           7/72 ( 9.7)
 
 Of the subjects with a biopsy
   Days from the event to the biopsy
-    n                                     13             7
-    Mean (SD)                             14.7 (3.99)   14.6 (2.99)
-    Median                                13.0          15.0
-    Min, Max                               8, 22        11, 18
+    n                                        13                     7
+    Mean (SD)                                14.7 (3.99)           14.6 (2.99)
+    Median                                   13.0                  15.0
+    Min, Max                                  8, 22                11, 18
 
   Result, n/N (%)
-    Normal                                 6/13 (46.2)   1/ 7 (14.3)
-    Abnormal                               7/13 (53.8)   6/ 7 (85.7)
+    Normal                                    6/13 (46.2)           1/ 7 (14.3)
+    Abnormal                                  7/13 (53.8)           6/ 7 (85.7)
 
 Imaging
-  Subjects with a scan of the liver, n/N  26/96 (27.1)  13/72 (18.1)
+  Subjects with a scan of the liver, n/N     26/96 (27.1)          13/72 (18.1)
   (%)
 
 Of the subjects with a scan
   Method, n/N (%)
-    Ultrasound                            19/26 (73.1)   9/13 (69.2)
-    MRI                                    4/26 (15.4)   3/13 (23.1)
-    Other                                  3/26 (11.5)   1/13 ( 7.7)
+    Ultrasound                               19/26 (73.1)           9/13 (69.2)
+    MRI                                       4/26 (15.4)           3/13 (23.1)
+    Other                                     3/26 (11.5)           1/13 ( 7.7)
 
   Result, n/N (%)
-    Normal                                18/26 (69.2)   9/13 (69.2)
-    Abnormal                               8/26 (30.8)   4/13 (30.8)
-────────────────────────────────────────────────────────────────────
-Of the subjects with a biopsy and Of the subjects with a scan: 100 %
-is the subjects with a value.
+    Normal                                   18/26 (69.2)           9/13 (69.2)
+    Abnormal                                  8/26 (30.8)           4/13 (30.8)
+───────────────────────────────────────────────────────────────────────────────────
+Of the subjects with a biopsy and Of the subjects with a scan: 100 % is the
+subjects with a value.

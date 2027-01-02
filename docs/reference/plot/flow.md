@@ -97,7 +97,7 @@ trial = ts.subject_data(
     adsl,
     id="USUBJID",
     by="TRT01P",
-    levels={"TRT01P": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 ```
 
@@ -235,7 +235,7 @@ ts.plot.flow(
     finished,
     id="USUBJID",
     by="TRT01P",
-    levels={"TRT01P": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     stopped={"value": "reason", "where": {"EOSSTT": "DISCONTINUED"}},
 )
 ```
@@ -306,8 +306,8 @@ trial.plot.flow(
     levels={
         "TRT01P": {
             "Placebo": "Placebo",
-            "54 mg per day": "Low Dose",
-            "81 mg per day": "High Dose",
+            "54 mg per day": "Xanomeline Low Dose",
+            "81 mg per day": "Xanomeline High Dose",
         }
     }
 )
@@ -321,8 +321,8 @@ trial.plot.flow(
 (
     complete.boxes(linewidth=0.5)
     .group("Placebo", color="#EEF0F3")
-    .group("Low Dose", color="#CFE0F3")
-    .group("High Dose", color="#8DB4DE")
+    .group("Xanomeline Low Dose", color="#CFE0F3")
+    .group("Xanomeline High Dose", color="#8DB4DE")
 )
 ```
 

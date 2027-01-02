@@ -3,7 +3,7 @@
                                Safety population
 ───────────────────────────────────────────────────────────────────────────────
                                              Chemotherapy  New drug     Total
-System organ class, preferred term              (N=80)      (N=80)     (N=160)
+System organ class, preferred term               N=80        N=80       N=160
 ───────────────────────────────────────────────────────────────────────────────
 Any serious adverse event
   Number of subjects with serious events,     25 (31.3)    16 (20.0)  41 (25.6)

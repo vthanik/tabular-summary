@@ -1,38 +1,38 @@
-                         Table 14.2.0.1
-            Completion of the ADAS-Cog questionnaire
-                       Efficacy population
-─────────────────────────────────────────────────────────────────
-                                Placebo     Low Dose   High Dose
-                                 (N=79)      (N=81)      (N=74)
-─────────────────────────────────────────────────────────────────
+                                   Table 14.2.0.1
+                      Completion of the ADAS-Cog questionnaire
+                                Efficacy population
+────────────────────────────────────────────────────────────────────────────────────
+                                Placebo    Xanomeline Low Dose  Xanomeline High Dose
+                                  N=79            N=81                  N=74
+────────────────────────────────────────────────────────────────────────────────────
 Baseline
-  Completed                     79          81          74
-  Planned                       79          81          74
-  Percentage                   100.0       100.0       100.0
+  Completed                     79              81                    74
+  Planned                       79              81                    74
+  Percentage                   100.0           100.0                 100.0
 
 Week 8
-  Completed                     79          81          74
-  Planned                       79          81          74
-  Percentage                   100.0       100.0       100.0
+  Completed                     79              81                    74
+  Planned                       79              81                    74
+  Percentage                   100.0           100.0                 100.0
 
 Week 16
-  Completed                     68          42          40
-  Planned                       79          81          74
-  Percentage                    86.1        51.9        54.1
+  Completed                     68              42                    40
+  Planned                       79              81                    74
+  Percentage                    86.1            51.9                  54.1
 
 Week 24
-  Completed                     65          49          41
-  Planned                       79          81          74
-  Percentage                    82.3        60.5        55.4
+  Completed                     65              49                    41
+  Planned                       79              81                    74
+  Percentage                    82.3            60.5                  55.4
 
 All visits
-  Completed                    291         253         229
-  Planned                      316         324         296
-  Percentage                    92.1        78.1        77.4
+  Completed                    291             253                   229
+  Planned                      316             324                   296
+  Percentage                    92.1            78.1                  77.4
 
 Subjects, by percentage completed
-  Less than 50%, n (%)           0           0           0
-  50% to less than 80%, n (%)   18 (22.8)   46 (56.8)   42 (56.8)
-  80% or more, n (%)            61 (77.2)   35 (43.2)   32 (43.2)
-─────────────────────────────────────────────────────────────────
+  Less than 50%, n (%)           0               0                     0
+  50% to less than 80%, n (%)   18 (22.8)       46 (56.8)             42 (56.8)
+  80% or more, n (%)            61 (77.2)       35 (43.2)             32 (43.2)
+────────────────────────────────────────────────────────────────────────────────────
 Questionnaires: each value is used, and a subject can have several.

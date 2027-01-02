@@ -3,18 +3,18 @@
   Patients with itching and redness
   Safety population
 
-Venn diagram. Placebo, Itching and Redness: 4; Placebo, Only Itching: 10; Placebo, Only Redness: 7; Placebo, None of them: 65; Low Dose, Itching and Redness: 23; Low Dose, Only Itching: 21; Low Dose, Only Redness: 3; Low Dose, None of them: 49; High Dose, Itching and Redness: 24; High Dose, Only Itching: 22; High Dose, Only Redness: 3; High Dose, None of them: 23, 7.2 x 2.48 inches
+Venn diagram. Placebo, Itching and Redness: 4; Placebo, Only Itching: 10; Placebo, Only Redness: 7; Placebo, None of them: 65; Xanomeline Low Dose, Itching and Redness: 23; Xanomeline Low Dose, Only Itching: 21; Xanomeline Low Dose, Only Redness: 3; Xanomeline Low Dose, None of them: 49; Xanomeline High Dose, Itching and Redness: 24; Xanomeline High Dose, Only Itching: 22; Xanomeline High Dose, Only Redness: 3; Xanomeline High Dose, None of them: 23, 7.2 x 2.48 inches
 The size of the circles is not proportional to the number of subjects.
 group | sets | subjects | percent | of
 Placebo | Itching and Redness | 4 | 4.6512 | 86
 Placebo | Only Itching | 10 | 11.628 | 86
 Placebo | Only Redness | 7 | 8.1395 | 86
 Placebo | None of them | 65 | 75.581 | 86
-Low Dose | Itching and Redness | 23 | 23.958 | 96
-Low Dose | Only Itching | 21 | 21.875 | 96
-Low Dose | Only Redness | 3 | 3.125 | 96
-Low Dose | None of them | 49 | 51.042 | 96
-High Dose | Itching and Redness | 24 | 33.333 | 72
-High Dose | Only Itching | 22 | 30.556 | 72
-High Dose | Only Redness | 3 | 4.1667 | 72
-High Dose | None of them | 23 | 31.944 | 72
+Xanomeline Low Dose | Itching and Redness | 23 | 23.958 | 96
+Xanomeline Low Dose | Only Itching | 21 | 21.875 | 96
+Xanomeline Low Dose | Only Redness | 3 | 3.125 | 96
+Xanomeline Low Dose | None of them | 49 | 51.042 | 96
+Xanomeline High Dose | Itching and Redness | 24 | 33.333 | 72
+Xanomeline High Dose | Only Itching | 22 | 30.556 | 72
+Xanomeline High Dose | Only Redness | 3 | 4.1667 | 72
+Xanomeline High Dose | None of them | 23 | 31.944 | 72

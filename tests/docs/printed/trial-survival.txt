@@ -1,0 +1,21 @@
+Table 6. Survival by treatment
+─────────────────────────────────────────────────────────────
+                              Drug A             Drug B
+                              (N=98)             (N=102)
+─────────────────────────────────────────────────────────────
+Events, n (%)              52 (53.1)          60 (58.8)
+Censored, n (%)            46 (46.9)          42 (41.2)
+Survival (months)
+  Median (95% CI)        23.5 (20.8, NE)    21.2 (18.0, NE)
+  Q1, Q3                 17.4, NE           14.5, NE
+Event-free, % (95% CI)
+  At 12 months           90.8 (83.1, 95.1)  86.3 (77.9, 91.6)
+  At 24 months           46.9 (36.8, 56.4)  41.2 (31.6, 50.5)
+Compared with Drug A
+  Hazard ratio (95% CI)                     1.25 (0.86, 1.81)
+  p-value                                   0.24
+─────────────────────────────────────────────────────────────
+Kaplan-Meier estimates with 95% CI (log-log method).
+Hazard ratio: Cox model, Efron method for ties, Wald interval.
+p-value: log-rank test.
+Abbreviation: NE, not estimable.

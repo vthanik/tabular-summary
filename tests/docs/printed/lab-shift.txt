@@ -2,8 +2,8 @@
                          Shift from baseline to the highest value
                                      Safety population
 ───────────────────────────────────────────────────────────────────────────────────────────
-                     Placebo                   Low Dose                   High Dose
-                     (N=86)                     (N=96)                     (N=72)
+                     Placebo              Xanomeline Low Dose       Xanomeline High Dose
+                      N=86                       N=96                       N=72
             ─────────────────────────  ─────────────────────────  ─────────────────────────
 Parameter    Low    Normal     High     Low    Normal     High     Low    Normal     High
   Baseline  n (%)    n (%)     n (%)   n (%)    n (%)     n (%)   n (%)    n (%)     n (%)

@@ -2,8 +2,9 @@
                               Adverse events: patients and events
                                        Safety population
 ───────────────────────────────────────────────────────────────────────────────────────────────
+                                                              Xanomeline         Xanomeline
                                              Placebo           Low Dose           High Dose
-                                             (N=86)             (N=96)             (N=72)
+                                              N=86               N=96               N=72
                                         ─────────────────  ─────────────────  ─────────────────
 System organ class
   Preferred term                          n (%)    Events    n (%)    Events    n (%)    Events
@@ -38,4 +39,5 @@ Infections and infestations             16 (18.6)    35     9 ( 9.4)    16    13
   Nasopharyngitis                        2 ( 2.3)     4     4 ( 4.2)     9     6 ( 8.3)     8
 ───────────────────────────────────────────────────────────────────────────────────────────────
 Preferred term: rows with at least 8% in any group are shown.
+System organ class: not shown without such a row.
 Each subject is counted once in each row and can be in more than one row.

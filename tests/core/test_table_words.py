@@ -31,7 +31,7 @@ from table_data import (
 
 import tabsummary as ts
 
-ARMS = ["Placebo", "Low Dose", "High Dose"]
+ARMS = ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]
 
 
 def everyone(**words):

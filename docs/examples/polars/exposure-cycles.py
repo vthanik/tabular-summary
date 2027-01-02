@@ -12,7 +12,9 @@ given = given.with_columns(
     PER_CYCLE=pl.col("DOSE") / pl.col("CYCLES"),
     INTENSITY=100 * pl.col("DOSE") / pl.col("PLANNED"),
 )
-safety = ts.subject_data(adsl.join(given, on="USUBJID"), id="USUBJID", by="TRT01P")
+safety = ts.subject_data(
+    adsl.join(given, on="USUBJID"), id="USUBJID", by="TRT01A", where={"SAFFL": "Y"}
+)
 (
     safety.table(
         total=True,

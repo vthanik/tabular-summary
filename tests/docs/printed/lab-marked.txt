@@ -1,33 +1,33 @@
-                Table 14.3.4.4
-        Marked laboratory abnormalities
-               Safety population
-───────────────────────────────────────────────
-                   Placebo  Low Dose  High Dose
-                   (N=86)    (N=96)    (N=72)
-Test                 n/N      n/N        n/N
-───────────────────────────────────────────────
+                           Table 14.3.4.4
+                   Marked laboratory abnormalities
+                          Safety population
+─────────────────────────────────────────────────────────────────────
+                   Placebo  Xanomeline Low Dose  Xanomeline High Dose
+                    N=86           N=96                  N=72
+Test                 n/N            n/N                  n/N
+─────────────────────────────────────────────────────────────────────
 Alanine Aminotransferase (U/L)
-  Above 1.5 x ULN   4/84      2/91      2/72
-  Above 2 x ULN     3/84      2/91      1/72
-  Above 3 x ULN     2/84      0/91      1/72
-  Above 5 x ULN     0/84      0/91      0/72
+  Above 1.5 x ULN   4/84           2/91                  2/72
+  Above 2 x ULN     3/84           2/91                  1/72
+  Above 3 x ULN     2/84           0/91                  1/72
+  Above 5 x ULN     0/84           0/91                  0/72
 
 Alkaline Phosphatase (U/L)
-  Above 1.5 x ULN   3/84      1/91      1/72
-  Above 2 x ULN     3/84      0/91      1/72
-  Above 3 x ULN     2/84      0/91      1/72
-  Above 5 x ULN     2/84      0/91      0/72
+  Above 1.5 x ULN   3/84           1/91                  1/72
+  Above 2 x ULN     3/84           0/91                  1/72
+  Above 3 x ULN     2/84           0/91                  1/72
+  Above 5 x ULN     2/84           0/91                  0/72
 
 Aspartate Aminotransferase (U/L)
-  Above 1.5 x ULN   4/84      2/91      2/72
-  Above 2 x ULN     2/84      1/91      2/72
-  Above 3 x ULN     2/84      1/91      1/72
-  Above 5 x ULN     0/84      0/91      0/72
+  Above 1.5 x ULN   4/84           2/91                  2/72
+  Above 2 x ULN     2/84           1/91                  2/72
+  Above 3 x ULN     2/84           1/91                  1/72
+  Above 5 x ULN     0/84           0/91                  0/72
 
 Bilirubin (umol/L)
-  Above 1.5 x ULN   1/84      1/90      3/72
-  Above 2 x ULN     1/84      0/90      1/72
-  Above 3 x ULN     1/84      0/90      0/72
-  Above 5 x ULN     1/84      0/90      0/72
-───────────────────────────────────────────────
+  Above 1.5 x ULN   1/84           1/90                  3/72
+  Above 2 x ULN     1/84           0/90                  1/72
+  Above 3 x ULN     1/84           0/90                  0/72
+  Above 5 x ULN     1/84           0/90                  0/72
+─────────────────────────────────────────────────────────────────────
 Abbreviation: ULN, upper limit of normal.

@@ -108,9 +108,9 @@ def test_a_heading_says_n_of_n_where_the_cells_do() -> None:
     )
     page = only_page(table)
     assert row(page, "White") == ["2/3 (66.7)", "3/5 (60.0)"]
-    assert heads(table) == [["race", "Placebo\n(N=4)\nn/N (%)", "Drug\n(N=5)\nn/N (%)"]]
+    assert heads(table) == [["race", "Placebo\nN=4\nn/N (%)", "Drug\nN=5\nn/N (%)"]]
     plain = heads(safety().table().add_count("race"))
-    assert plain == [["race", "Placebo\n(N=4)\nn (%)", "Drug\n(N=5)\nn (%)"]]
+    assert plain == [["race", "Placebo\nN=4\nn (%)", "Drug\nN=5\nn (%)"]]
 
 
 def test_a_label_says_n_of_n_where_the_cells_do() -> None:
@@ -130,7 +130,7 @@ def test_a_label_says_n_of_n_where_the_cells_do() -> None:
     ]
     # The subjects at risk change no cell of any row, and the note names them.
     men = safety().table(EVENTS).add_count("term", at_risk={"Rash": {"sex": "M"}})
-    assert heads(men)[0][1] == "Placebo\n(N=4)\nn (%)"
+    assert heads(men)[0][1] == "Placebo\nN=4\nn (%)"
 
 
 def test_subgroups_keep_their_rows_if_100_percent_is_not_n() -> None:
@@ -240,7 +240,7 @@ def test_the_label_of_a_variable_stands_over_its_numbers_and_not_over_the_visits
 ):
     wide: Any = {"layout": "tabular"}
     table = weights().add_summary("value", stats="mean (sd)")
-    below = ["Placebo\n(N=4)\nMean (SD)", "Drug\n(N=5)\nMean (SD)"]
+    below = ["Placebo\nN=4\nMean (SD)", "Drug\nN=5\nMean (SD)"]
     assert heads(table) == [["Result\n  Test\n  Visit", *below]]
     aside = weights(**wide).add_summary("value", stats="mean (sd)")
     assert heads(aside) == [["Result"], ["Test", "Visit", *below]]
@@ -248,7 +248,7 @@ def test_the_label_of_a_variable_stands_over_its_numbers_and_not_over_the_visits
     assert heads(tested) == [["Result"], ["Test", "Visit", *below, "p-value"]]
     # Here the label stands over the statistics.
     lists = weights(**wide).add_summary("value", stats=["n", "mean"])
-    top = ["Test", "Visit", "Result", "Placebo\n(N=4)", "Drug\n(N=5)"]
+    top = ["Test", "Visit", "Result", "Placebo\nN=4", "Drug\nN=5"]
     assert heads(lists) == [top]
 
 
@@ -257,8 +257,8 @@ def test_a_label_over_the_numbers_keeps_n_of_each_page() -> None:
     table = table.add_summary("value", stats=["n", "mean"])
     women, men = map(heads_of, report_pages(table))
     assert women[0] == men[0] == ["Result"]
-    assert women[1] == ["Placebo\n(N=2)", "Drug\n(N=3)"]
-    assert men[1] == ["Placebo\n(N=2)", "Drug\n(N=2)"]
+    assert women[1] == ["Placebo\nN=2", "Drug\nN=3"]
+    assert men[1] == ["Placebo\nN=2", "Drug\nN=2"]
 
 
 def uncoded(**words: Any) -> Any:

@@ -131,7 +131,10 @@ The groups are those of the subjects. `below_lloq` says what to do with a value 
 ```python
 adpc = pd.read_csv("data/adpc.csv")
 treated = ts.subject_data(
-    adsl, id="USUBJID", by="TRT01A", where={"TRT01A": ["Low Dose", "High Dose"]}
+    adsl,
+    id="USUBJID",
+    by="TRT01A",
+    where={"TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 figure = (
     treated.plot.concentration(

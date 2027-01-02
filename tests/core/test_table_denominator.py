@@ -37,7 +37,7 @@ def shift(**words: Any) -> Any:
 def names(table: Any) -> list[tuple[str, ...]]:
     """The names above each column, without empty ones."""
     return [
-        tuple(x for x in heading(c) if x and not x.startswith("(N="))
+        tuple(x for x in heading(c) if x and not x.startswith("N="))
         for c in only_page(table).columns
     ]
 
@@ -115,7 +115,7 @@ def test_subjects_with_a_value() -> None:
     table = safety().table(denominator="with_value").add_count("race")
     page = only_page(table.add_denominator())
     assert row(page, "White") == ["3", "2 (66.7)", "5", "3 (60.0)"]
-    assert "(N=4)" in str(table.add_denominator())  # N of the treatment stays
+    assert "N=4" in str(table.add_denominator())  # N of the treatment stays
 
 
 def test_each_visit_has_its_own_number() -> None:
@@ -138,7 +138,7 @@ def test_the_total_of_a_row() -> None:
     assert names(table) == [("N",), ("Placebo",), ("Drug",)]
     assert row(only_page(table), "F") == ["5", "2 (40.0)", "3 (60.0)"]
     assert row(only_page(table), "M") == ["4", "2 (50.0)", "2 (50.0)"]
-    assert "(N=9)" not in str(table)
+    assert "N=9" not in str(table)
 
 
 def test_the_total_of_a_row_in_each_treatment() -> None:
@@ -329,7 +329,7 @@ def test_the_empty_values_stand_before_it() -> None:
 
 def test_100_percent_is_n_already() -> None:
     table = safety().table().add_count("sex")
-    stops(table.add_denominator, r"add_denominator\(\)", r"\(N=4\)", "Leave it out")
+    stops(table.add_denominator, r"add_denominator\(\)", r"N=4", "Leave it out")
 
 
 def test_no_row_has_a_percentage() -> None:

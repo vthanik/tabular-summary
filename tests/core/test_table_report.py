@@ -113,14 +113,14 @@ def test_n_stands_below_the_treatment_and_changes_with_the_page(study):
     table = study.table(EVENTS, pages="sex", columns=["arm", "grade"],
                         per_subject={"grade": "highest"}).add_count("cls")  # fmt: skip
     first, second = pages(table)
-    assert headings(first)[0] == ["A\n(N=2)", "B\n(N=2)"]
+    assert headings(first)[0] == ["A\nN=2", "B\nN=2"]
     assert headings(first)[1][1:] == ["1\nn (%)", "2\nn (%)", "3\nn (%)"] * 2
-    assert headings(second)[0] == ["A\n(N=2)", "B\n(N=2)"]
+    assert headings(second)[0] == ["A\nN=2", "B\nN=2"]
     some = SUBJECTS[SUBJECTS["id"] != 1]
     table = ts.subject_data(some, id="id", by="arm").table(pages="sex").add_count("arm")
     assert [headings(page)[0][-2:] for page in pages(table)] == [
-        ["A\n(N=1)\nn (%)", "B\n(N=2)\nn (%)"],
-        ["A\n(N=2)\nn (%)", "B\n(N=2)\nn (%)"],
+        ["A\nN=1\nn (%)", "B\nN=2\nn (%)"],
+        ["A\nN=2\nn (%)", "B\nN=2\nn (%)"],
     ]
 
 
@@ -241,7 +241,7 @@ def test_a_column_of_the_data_can_have_any_name(name):
     study = ts.subject_data(data, id="id", by="row")
     table = study.table(pages=name).add_summary("age", stats="mean")
     assert [headings(page)[0] for page in pages(table)] == [
-        ["A\n(N=2)\nMean", "B\n(N=2)\nMean"]
+        ["A\nN=2\nMean", "B\nN=2\nMean"]
     ] * 2
 
 

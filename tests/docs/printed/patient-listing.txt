@@ -1,7 +1,7 @@
-                                Listing 16.2.7.4
-              Profile of each patient with a serious adverse event
-                               Safety population
-Patient: 01-709-1424, Treatment: Low Dose, Age: 77, Sex: M, Race: White
+                                 Listing 16.2.7.4
+               Profile of each patient with a serious adverse event
+                                Safety population
+Patient: 01-709-1424, Treatment: Xanomeline Low Dose, Age: 77, Sex: M, Race: White
 ────────────────────────────────────────────────────────────────────────────────
                  Term/                            First day/  Severity/
 Record           Class                            Last day    Outcome
@@ -28,7 +28,7 @@ Adverse events   Syncope/                         5/          MODERATE/
                  Nervous system disorders         5           RECOVERED/RESOLVED
 ────────────────────────────────────────────────────────────────────────────────
 
-Patient: 01-718-1170, Treatment: Low Dose, Age: 80, Sex: F, Race: White
+Patient: 01-718-1170, Treatment: Xanomeline Low Dose, Age: 80, Sex: F, Race: White
 ───────────────────────────────────────────────────────────────────────────────────────────────
                  Term/                                   First day/  Severity/
 Record           Class                                   Last day    Outcome
@@ -76,7 +76,7 @@ Adverse events   Dizziness/                              22/         MODERATE/
                  Psychiatric disorders                               NOT RECOVERED/NOT RESOLVED
 ───────────────────────────────────────────────────────────────────────────────────────────────
 
-Patient: 01-718-1371, Treatment: High Dose, Age: 69, Sex: F, Race: White
+Patient: 01-718-1371, Treatment: Xanomeline High Dose, Age: 69, Sex: F, Race: White
 ───────────────────────────────────────────────────────────────────────────────────────────────
                  Term/                                   First day/  Severity/
 Record           Class                                   Last day    Outcome

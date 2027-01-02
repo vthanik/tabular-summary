@@ -1,25 +1,24 @@
-                         Table 14.3.4.26
-      Last laboratory value on treatment, beyond the limits
-                        Safety population
-──────────────────────────────────────────────────────────────────
-                         High Dose    Placebo        High Dose
-                           (N=72)      (N=86)      minus Placebo
-                          n/N (%)     n/N (%)        (95% CI)
-──────────────────────────────────────────────────────────────────
+                                Table 14.3.4.26
+             Last laboratory value on treatment, beyond the limits
+                               Safety population
+───────────────────────────────────────────────────────────────────────────────
+                         Xanomeline High Dose   Placebo    Xanomeline High Dose
+                                 N=72             N=86        minus Placebo
+                               n/N (%)          n/N (%)          (95% CI)
+───────────────────────────────────────────────────────────────────────────────
 Potassium (mmol/L)
-  Below 3.6              2/56 (3.6)  2/73 (2.7)   0.8 (-6.4,  9.6)
-  Above 5.5              0/56        1/73 (1.4)  -1.4 (-7.4,  5.1)
+  Below 3.6                   2/52 (3.8)       2/71 (2.8)    1.0 (-6.4, 10.4)
+  Above 5.5                   0/52             1/71 (1.4)   -1.4 (-7.6,  5.6)
 
 Calcium (mmol/L)
-  Below 2.1              2/56 (3.6)  2/73 (2.7)   0.8 (-6.4,  9.6)
-  Above 2.57             1/56 (1.8)  0/73         1.8 (-3.4,  9.4)
+  Below 2.1                   2/52 (3.8)       2/71 (2.8)    1.0 (-6.4, 10.4)
+  Above 2.57                  1/52 (1.9)       0/71          1.9 (-3.4, 10.1)
 
 Creatinine
-  Above the upper limit  5/56 (8.9)  1/73 (1.4)   7.6 (-0.3, 17.9)
+  Above the upper limit       4/52 (7.7)       1/71 (1.4)    6.3 (-1.4, 16.8)
 
 ALT
-  Above the upper limit  1/56 (1.8)  3/73 (4.1)  -2.3 (-9.8,  5.8)
-──────────────────────────────────────────────────────────────────
+  Above the upper limit       1/52 (1.9)       3/71 (4.2)   -2.3 (-9.9,  6.4)
+───────────────────────────────────────────────────────────────────────────────
 Difference in proportions (percentage points): Newcombe interval.
-Percentages: 100 % is the subjects with a record for the label above
-the rows.
+Percentages: 100 % is the subjects with a record for the label above the rows.

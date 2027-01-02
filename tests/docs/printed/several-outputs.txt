@@ -1,61 +1,60 @@
-                   Table 14.1.9
-                   Age and sex
-                Safety population
-──────────────────────────────────────────────────
-               Placebo     Low Dose     High Dose
-               (N=86)       (N=96)       (N=72)
-──────────────────────────────────────────────────
+                           Table 14.1.9
+                            Age and sex
+                         Safety population
+───────────────────────────────────────────────────────────────────
+               Placebo    Xanomeline Low Dose  Xanomeline High Dose
+                N=86             N=96                  N=72
+───────────────────────────────────────────────────────────────────
 Age (years)
-  n          86           96           72
-  Mean (SD)  75.2 (8.59)  76.0 (8.11)  73.8 (7.94)
-  Median     76.0         78.0         75.5
-  Min, Max   52, 89       51, 88       56, 88
+  n          86               96                   72
+  Mean (SD)  75.2 (8.59)      76.0 (8.11)          73.8 (7.94)
+  Median     76.0             78.0                 75.5
+  Min, Max   52, 89           51, 88               56, 88
 
 Sex, n (%)
-  Female     53 (61.6)    55 (57.3)    35 (48.6)
-  Male       33 (38.4)    41 (42.7)    37 (51.4)
-──────────────────────────────────────────────────
+  Female     53 (61.6)        55 (57.3)            35 (48.6)
+  Male       33 (38.4)        41 (42.7)            37 (51.4)
+───────────────────────────────────────────────────────────────────
 
-                     Table 14.3.1.13
-               Most frequent adverse events
-                    Safety population
-──────────────────────────────────────────────────────────
-                             Placebo  Low Dose   High Dose
-                             (N=86)    (N=96)     (N=72)
-Preferred term                n (%)     n (%)      n (%)
-──────────────────────────────────────────────────────────
-Pruritus                     8 (9.3)  21 (21.9)  25 (34.7)
-Application site pruritus    6 (7.0)  23 (24.0)  21 (29.2)
-Erythema                     8 (9.3)  14 (14.6)  14 (19.4)
-Application site erythema    3 (3.5)  13 (13.5)  14 (19.4)
-Rash                         5 (5.8)  13 (13.5)   8 (11.1)
-Application site irritation  3 (3.5)   9 ( 9.4)   9 (12.5)
-Dizziness                    2 (2.3)   9 ( 9.4)  10 (13.9)
-──────────────────────────────────────────────────────────
+                                Table 14.3.1.13
+                         Most frequent adverse events
+                               Safety population
+───────────────────────────────────────────────────────────────────────────────
+                             Placebo  Xanomeline Low Dose  Xanomeline High Dose
+                              N=86           N=96                  N=72
+Preferred term                n (%)          n (%)                n (%)
+───────────────────────────────────────────────────────────────────────────────
+Pruritus                     8 (9.3)       21 (21.9)            25 (34.7)
+Application site pruritus    6 (7.0)       23 (24.0)            21 (29.2)
+Erythema                     8 (9.3)       14 (14.6)            14 (19.4)
+Application site erythema    3 (3.5)       13 (13.5)            14 (19.4)
+Rash                         5 (5.8)       13 (13.5)             8 (11.1)
+Application site irritation  3 (3.5)        9 ( 9.4)             9 (12.5)
+Dizziness                    2 (2.3)        9 ( 9.4)            10 (13.9)
+───────────────────────────────────────────────────────────────────────────────
 Rows with at least 12% in any group are shown.
-Each subject is counted once in each row and can be in more than one
-row.
+Each subject is counted once in each row and can be in more than one row.
 
 <Report: 1 figure>
   Figure 14.3.1.8
   Most frequent adverse events
   Safety population
 
-Percent of subjects with each of 6 events, Adverse event, by group: Placebo, High Dose, with the difference to Placebo, 158 subjects, 7.2 x 2.9 inches
+Percent of subjects with each of 6 events, Adverse event, by group: Placebo, Xanomeline High Dose, with the difference to Placebo, 158 subjects, 7.2 x 2.9 inches
 Excluded: 96 subjects in other groups.
 Each subject is counted once in each row and can be in more than one row.
 Rows with at least 12% in any group are shown.
 95% CI for the difference: Newcombe interval.
 row_group | name | group | n | N | percent | estimate | conf_low | conf_high
  | Pruritus | Placebo | 8 | 86 | 9.3023 | nan | nan | nan
- | Pruritus | High Dose | 25 | 72 | 34.722 | 25.42 | 12.642 | 37.789
+ | Pruritus | Xanomeline High Dose | 25 | 72 | 34.722 | 25.42 | 12.642 | 37.789
  | Application site pruritus | Placebo | 6 | 86 | 6.9767 | nan | nan | nan
- | Application site pruritus | High Dose | 21 | 72 | 29.167 | 22.19 | 10.349 | 34.13
+ | Application site pruritus | Xanomeline High Dose | 21 | 72 | 29.167 | 22.19 | 10.349 | 34.13
  | Application site erythema | Placebo | 3 | 86 | 3.4884 | nan | nan | nan
- | Application site erythema | High Dose | 14 | 72 | 19.444 | 15.956 | 6.1842 | 26.79
+ | Application site erythema | Xanomeline High Dose | 14 | 72 | 19.444 | 15.956 | 6.1842 | 26.79
  | Dizziness | Placebo | 2 | 86 | 2.3256 | nan | nan | nan
- | Dizziness | High Dose | 10 | 72 | 13.889 | 11.563 | 3.1237 | 21.531
+ | Dizziness | Xanomeline High Dose | 10 | 72 | 13.889 | 11.563 | 3.1237 | 21.531
  | Erythema | Placebo | 8 | 86 | 9.3023 | nan | nan | nan
- | Erythema | High Dose | 14 | 72 | 19.444 | 10.142 | -0.81412 | 21.652
+ | Erythema | Xanomeline High Dose | 14 | 72 | 19.444 | 10.142 | -0.81412 | 21.652
  | Application site irritation | Placebo | 3 | 86 | 3.4884 | nan | nan | nan
- | Application site irritation | High Dose | 9 | 72 | 12.5 | 9.0116 | 0.48061 | 18.864
+ | Application site irritation | Xanomeline High Dose | 9 | 72 | 12.5 | 9.0116 | 0.48061 | 18.864

@@ -9,7 +9,7 @@ Placebo
   01-704-1445  75   M    White      175        175    Completed suicide
   01-710-1083  89   F    White       11         12    Myocardial infarction
 
-Low Dose
+Xanomeline Low Dose
   01-701-1211  76   F    White       59         61    Sudden death
 ───────────────────────────────────────────────────────────────────────────
 Columns not shown: TRT01P, TRT01AN, AGEGR1, ETHNIC, HEIGHTBL, WEIGHTBL, BMIBL, SAFFL, EFFFL, EOSSTT, DCSREAS, DTHFL, COUNTRY, SITEID, RANDFL, LDDTHELD

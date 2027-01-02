@@ -2,9 +2,12 @@
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
+import pandas as pd
 import pytest
+import tabreport as tr
 from table_data import EVENTS, SUBJECTS
 
 import tabsummary as ts
@@ -126,3 +129,83 @@ def test_no_help_text_says_heading() -> None:
     helps |= {n: getattr(ts, n).__doc__ or "" for n in ts.__all__}
     helps["SubjectData.table"] = ts.SubjectData.table.__doc__ or ""
     assert [k for k, v in helps.items() if "heading" in v.lower()] == []
+
+
+def changes() -> Any:
+    """Two row groups in columns: "Change" stands over all values."""
+    days = pd.DataFrame(
+        {
+            "id": [*range(8)] * 2,
+            "test": ["ALT", "ALT", "AST", "AST"] * 4,
+            "visit": ["Week 1"] * 8 + ["Week 2"] * 8,
+            "change": range(16),
+        }
+    )
+    people = pd.DataFrame({"id": range(8), "arm": ["Drug", "Placebo"] * 4})
+    return (
+        ts.subject_data(people, id="id", by="arm", labels={"change": "Change"})
+        .table(
+            days,
+            columns="arm",
+            stats_in_columns=True,
+            row_groups=["test", "visit"],
+            layout="tabular",
+        )
+        .add_summary("change", stats=["n", "mean"])
+        .add_comparison("difference (ci)", reference="Placebo")
+    )
+
+
+def over(table: Any) -> list[list[tuple[str, int]]]:
+    """The text and the width of each header, line by line."""
+    lines = tr.Report(table)._ready()[0].pages()[0].header
+    return [
+        [("".join(p.text for p in cell.text), cell.columns) for cell in line.cells]
+        for line in lines
+    ]
+
+
+def test_a_new_name_for_a_treatment_stays_below_the_header_over_all_columns():
+    own = {"Drug": "My drug", "difference (ci)": "Difference"}
+    for table in (changes(), changes().column_headers(own)):
+        assert over(table)[0] == [("", 2), ("Change", 4), ("", 1)]
+
+
+def test_the_header_over_all_values_gets_a_new_name() -> None:
+    table = changes().column_headers({"Change": "Change from baseline"})
+    assert over(table)[0] == [("", 2), ("Change from baseline", 4), ("", 1)]
+    assert over(table)[1:] == over(changes())[1:]
+
+
+@pytest.mark.parametrize(
+    ("calls", "top"),
+    [
+        ([{"Both": ["Drug", "Placebo"]}], "Change"),
+        ([{"Change": "New", "Both": ["Drug", "Placebo"]}], "New"),
+        ([{"Change": "New"}, {"Both": ["Drug", "Placebo"]}], "New"),
+        ([{"Both": ["Drug", "Placebo"]}, {"Change": "New"}], "New"),
+        ([{"Change": {"Both": ["Drug", "Placebo"]}}], "Change"),
+    ],
+)
+def test_a_header_over_treatments_stands_below_the_header_over_all_values(
+    calls: list[Any], top: str
+) -> None:
+    table = changes()
+    for one in calls:
+        table = table.column_headers(one)
+    first, second, third, *_ = over(table)
+    assert first[:2] == [("", 2), (top, 4)]
+    assert ("Both", 4) in second
+    arms = [text.split("\n")[0] for text, n in third if text and n == 2]
+    assert arms == ["Drug", "Placebo"]
+
+
+def test_a_treatment_below_several_headers_gets_its_new_name_in_each() -> None:
+    table = SAFETY.table(
+        EVENTS, columns=["sev", "arm"], per_subject={"sev": "each"}
+    ).add_count("term")
+    plain = [text for text, _ in over(table)[1]]
+    new = [text for text, _ in over(table.column_headers({"Drug": "My\ndrug"}))[1]]
+    assert sum(text.startswith("Drug") for text in plain) > 1
+    assert new == [re.sub("^Drug", "My\ndrug", text) for text in plain]
+    assert over(table)[0] == over(table.column_headers({"Drug": "My\ndrug"}))[0]

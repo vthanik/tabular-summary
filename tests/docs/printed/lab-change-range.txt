@@ -1,47 +1,47 @@
-                                         Table 14.3.4.10
-                           Laboratory: change against the normal range
-                                        Safety population
-──────────────────────────────────────────────────────────────────────────────────────────────────
-                                                                 Change from baseline
-                                                    ──────────────────────────────────────────────
-                                                      To low    To normal or no change   To high
-Test                            Visit    Treatment   n/N (%)           n/N (%)           n/N (%)
-──────────────────────────────────────────────────────────────────────────────────────────────────
-Alanine Aminotransferase (U/L)  Week 8   Placebo    0/72            70/72 ( 97.2)       2/72 (2.8)
-                                         Low Dose   1/60 (1.7)      58/60 ( 96.7)       1/60 (1.7)
-                                         High Dose  0/56            54/56 ( 96.4)       2/56 (3.6)
+                                               Table 14.3.4.10
+                                 Laboratory: change against the normal range
+                                              Safety population
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                            Change from baseline
+                                                               ──────────────────────────────────────────────
+                                                                 To low    To normal or no change   To high
+Test                            Visit    Treatment              n/N (%)           n/N (%)           n/N (%)
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Alanine Aminotransferase (U/L)  Week 8   Placebo               0/72            70/72 ( 97.2)       2/72 (2.8)
+                                         Xanomeline Low Dose   1/60 (1.7)      58/60 ( 96.7)       1/60 (1.7)
+                                         Xanomeline High Dose  0/56            54/56 ( 96.4)       2/56 (3.6)
 
-                                Week 16  Placebo    1/68 (1.5)      66/68 ( 97.1)       1/68 (1.5)
-                                         Low Dose   0/42            40/42 ( 95.2)       2/42 (4.8)
-                                         High Dose  0/37            35/37 ( 94.6)       2/37 (5.4)
+                                Week 16  Placebo               1/68 (1.5)      66/68 ( 97.1)       1/68 (1.5)
+                                         Xanomeline Low Dose   0/42            40/42 ( 95.2)       2/42 (4.8)
+                                         Xanomeline High Dose  0/37            35/37 ( 94.6)       2/37 (5.4)
 
-                                Week 24  Placebo    1/57 (1.8)      54/57 ( 94.7)       2/57 (3.5)
-                                         Low Dose   0/26            24/26 ( 92.3)       2/26 (7.7)
-                                         High Dose  0/30            30/30 (100)         0/30
+                                Week 24  Placebo               1/57 (1.8)      54/57 ( 94.7)       2/57 (3.5)
+                                         Xanomeline Low Dose   0/26            24/26 ( 92.3)       2/26 (7.7)
+                                         Xanomeline High Dose  0/30            30/30 (100)         0/30
 
-Bilirubin (umol/L)              Week 8   Placebo    0/72            70/72 ( 97.2)       2/72 (2.8)
-                                         Low Dose   0/60            59/60 ( 98.3)       1/60 (1.7)
-                                         High Dose  0/56            55/56 ( 98.2)       1/56 (1.8)
+Bilirubin (umol/L)              Week 8   Placebo               0/72            70/72 ( 97.2)       2/72 (2.8)
+                                         Xanomeline Low Dose   0/60            59/60 ( 98.3)       1/60 (1.7)
+                                         Xanomeline High Dose  0/56            55/56 ( 98.2)       1/56 (1.8)
 
-                                Week 16  Placebo    0/68            67/68 ( 98.5)       1/68 (1.5)
-                                         Low Dose   0/42            42/42 (100)         0/42
-                                         High Dose  0/37            37/37 (100)         0/37
+                                Week 16  Placebo               0/68            67/68 ( 98.5)       1/68 (1.5)
+                                         Xanomeline Low Dose   0/42            42/42 (100)         0/42
+                                         Xanomeline High Dose  0/37            37/37 (100)         0/37
 
-                                Week 24  Placebo    0/55            55/55 (100)         0/55
-                                         Low Dose   0/25            25/25 (100)         0/25
-                                         High Dose  0/30            30/30 (100)         0/30
+                                Week 24  Placebo               0/55            55/55 (100)         0/55
+                                         Xanomeline Low Dose   0/25            25/25 (100)         0/25
+                                         Xanomeline High Dose  0/30            30/30 (100)         0/30
 
-Creatinine (umol/L)             Week 8   Placebo    0/73            72/73 ( 98.6)       1/73 (1.4)
-                                         Low Dose   1/60 (1.7)      59/60 ( 98.3)       0/60
-                                         High Dose  0/56            54/56 ( 96.4)       2/56 (3.6)
+Creatinine (umol/L)             Week 8   Placebo               0/73            72/73 ( 98.6)       1/73 (1.4)
+                                         Xanomeline Low Dose   1/60 (1.7)      59/60 ( 98.3)       0/60
+                                         Xanomeline High Dose  0/56            54/56 ( 96.4)       2/56 (3.6)
 
-                                Week 16  Placebo    0/68            68/68 (100)         0/68
-                                         Low Dose   0/42            42/42 (100)         0/42
-                                         High Dose  0/37            37/37 (100)         0/37
+                                Week 16  Placebo               0/68            68/68 (100)         0/68
+                                         Xanomeline Low Dose   0/42            42/42 (100)         0/42
+                                         Xanomeline High Dose  0/37            37/37 (100)         0/37
 
-                                Week 24  Placebo    0/57            56/57 ( 98.2)       1/57 (1.8)
-                                         Low Dose   0/27            27/27 (100)         0/27
-                                         High Dose  0/30            30/30 (100)         0/30
-──────────────────────────────────────────────────────────────────────────────────────────────────
+                                Week 24  Placebo               0/57            56/57 ( 98.2)       1/57 (1.8)
+                                         Xanomeline Low Dose   0/27            27/27 (100)         0/27
+                                         Xanomeline High Dose  0/30            30/30 (100)         0/30
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Treatment: only the subjects with a record are counted, 189 of 254.
 Percentages: 100 % is the total of the row over all values of Change from baseline.

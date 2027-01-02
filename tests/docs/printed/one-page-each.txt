@@ -3,8 +3,8 @@
                                        Safety population
                                  Alanine aminotransferase (U/L)
 ────────────────────────────────────────────────────────────────────────────────────────────────
-                       Placebo                    Low Dose                    High Dose
-                       (N=86)                      (N=96)                      (N=72)
+                       Placebo               Xanomeline Low Dose        Xanomeline High Dose
+                        N=86                        N=96                        N=72
              ───────────────────────────  ─────────────────────────  ───────────────────────────
 Visit           Value         Change         Value        Change        Value         Change
 ────────────────────────────────────────────────────────────────────────────────────────────────
@@ -38,8 +38,8 @@ Week 24
                                            Safety population
                                           Bilirubin (umol/L)
 ───────────────────────────────────────────────────────────────────────────────────────────────────────
-                        Placebo                       Low Dose                      High Dose
-                        (N=86)                         (N=96)                        (N=72)
+                        Placebo                 Xanomeline Low Dose           Xanomeline High Dose
+                         N=86                           N=96                          N=72
              ─────────────────────────────  ────────────────────────────  ─────────────────────────────
 Visit            Value          Change          Value         Change          Value          Change
 ───────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -73,8 +73,8 @@ Week 24
                                           Safety population
                                           Calcium (mmol/L)
 ─────────────────────────────────────────────────────────────────────────────────────────────────────
-                       Placebo                       Low Dose                     High Dose
-                        (N=86)                        (N=96)                        (N=72)
+                       Placebo                 Xanomeline Low Dose           Xanomeline High Dose
+                         N=86                          N=96                          N=72
              ────────────────────────────  ────────────────────────────  ────────────────────────────
 Visit            Value         Change          Value         Change          Value         Change
 ─────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -108,8 +108,8 @@ Week 24
                                            Safety population
                                           Creatinine (umol/L)
 ────────────────────────────────────────────────────────────────────────────────────────────────────────
-                        Placebo                       Low Dose                       High Dose
-                        (N=86)                         (N=96)                         (N=72)
+                        Placebo                  Xanomeline Low Dose           Xanomeline High Dose
+                         N=86                           N=96                           N=72
              ─────────────────────────────  ─────────────────────────────  ─────────────────────────────
 Visit            Value          Change          Value          Change          Value          Change
 ────────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -143,8 +143,8 @@ Week 24
                                           Safety population
                                          Potassium (mmol/L)
 ─────────────────────────────────────────────────────────────────────────────────────────────────────
-                       Placebo                       Low Dose                     High Dose
-                        (N=86)                        (N=96)                        (N=72)
+                       Placebo                 Xanomeline Low Dose           Xanomeline High Dose
+                         N=86                          N=96                          N=72
              ────────────────────────────  ────────────────────────────  ────────────────────────────
 Visit            Value         Change          Value         Change          Value         Change
 ─────────────────────────────────────────────────────────────────────────────────────────────────────

@@ -270,7 +270,7 @@ def test_a_figure_can_be_copied():
         (lambda p: p.layout(width=89), 'Did you mean "89mm"'),
         (lambda p: p.layout(height="tall"), "is a number of inches"),
         (lambda p: p.layout(columns=0), "columns= is 1 or more"),
-        (lambda p: p.theme("big"), "Themes are: 'clinical', 'journal'"),
+        (lambda p: p.theme("big"), 'Themes are: "clinical", "journal", "fda"'),
         (lambda p: p.customize("big"), "give a function"),
         (lambda p: p.formats(decimal_mark=";"), "decimal_mark="),
         (lambda p: p.save("km.doc"), "must end in"),

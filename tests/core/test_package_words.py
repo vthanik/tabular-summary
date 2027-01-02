@@ -142,7 +142,7 @@ def test_each_row_is_an_event() -> None:
     """A has 3 events: 2 times Rash and 1 Ache. B has one Rash."""
     table = ts.table(EVENTS, count_rows=True, columns="arm").add_count("term")
     page = only_page(table)
-    assert all(f"(N={n})" in str(page.columns) for n in (3, 1))
+    assert all(f"N={n}" in str(page.columns) for n in (3, 1))
     assert row(page, "Rash") == ["2 (66.7)", "1 (100)"]
     assert row(page, "Ache") == ["1 (33.3)", "0"]
     assert page.notes == ["Counts are records, not persons."]

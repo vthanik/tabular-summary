@@ -12,10 +12,10 @@ import tabsummary as ts
 adsl = pd.read_csv("data/adsl.csv")
 adqs = pd.read_csv("data/adqs.csv")
 
-high = adsl.query("TRT01A == 'High Dose'")["TRTDURD"]
+high = adsl.query("TRT01A == 'Xanomeline High Dose'")["TRTDURD"]
 placebo = adsl.query("TRT01A == 'Placebo'")["TRTDURD"]
-low = adsl.query("TRT01A == 'Low Dose'")["TRTDURD"]
-groups = {"Placebo": placebo, "Low Dose": low, "High Dose": high}
+low = adsl.query("TRT01A == 'Xanomeline Low Dose'")["TRTDURD"]
+groups = {"Placebo": placebo, "Xanomeline Low Dose": low, "Xanomeline High Dose": high}
 
 week_24 = adqs.query("AVISIT == 'Week 24'")
 ```

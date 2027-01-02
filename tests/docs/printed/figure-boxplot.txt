@@ -3,18 +3,18 @@
   Systolic blood pressure by visit
   Safety population
 
-Systolic blood pressure (mmHg), box plot by Visit, 254 subjects, by group: Placebo, Low Dose, High Dose, 7.2 x 5.32 inches
+Systolic blood pressure (mmHg), box plot by Visit, 254 subjects, by group: Placebo, Xanomeline Low Dose, Xanomeline High Dose, 7.2 x 5.04 inches
 Box = first quartile, median and third quartile (empirical distribution function with averaging). Whiskers = most extreme values within 1.5 times the interquartile range of the box. Circles = values beyond the whiskers.
 panel | group | x | n | mean | q1 | median | q3 | low | high | beyond
  | Placebo | Baseline | 85 | 136.81 | 127.33 | 136 | 147.33 | 103.33 | 170.67 | 2
  | Placebo | Week 8 | 73 | 136.27 | 128 | 136.33 | 144 | 107.33 | 166 | 3
  | Placebo | Week 16 | 68 | 134.6 | 120 | 133.83 | 147.33 | 82 | 174.67 | 0
  | Placebo | Week 24 | 59 | 134.68 | 124 | 131.67 | 144.67 | 96.667 | 170 | 2
- | Low Dose | Baseline | 96 | 137.9 | 123.83 | 137.17 | 150.17 | 103.33 | 187.33 | 0
- | Low Dose | Week 8 | 60 | 134.92 | 126.33 | 134.17 | 142.5 | 107 | 166.67 | 4
- | Low Dose | Week 16 | 42 | 132.46 | 126 | 130 | 138 | 111.33 | 155 | 5
- | Low Dose | Week 24 | 27 | 132.02 | 123.33 | 132.67 | 140 | 103 | 163.33 | 1
- | High Dose | Baseline | 72 | 137.76 | 126 | 137.67 | 147 | 100 | 176 | 1
- | High Dose | Week 8 | 56 | 135.06 | 125.17 | 135.67 | 142.5 | 114.67 | 157.67 | 2
- | High Dose | Week 16 | 37 | 133.66 | 124.67 | 132.67 | 141.67 | 104.33 | 155.33 | 2
- | High Dose | Week 24 | 30 | 130.62 | 120 | 127.67 | 138.67 | 99 | 156.67 | 2
+ | Xanomeline Low Dose | Baseline | 96 | 137.9 | 123.83 | 137.17 | 150.17 | 103.33 | 187.33 | 0
+ | Xanomeline Low Dose | Week 8 | 60 | 134.92 | 126.33 | 134.17 | 142.5 | 107 | 166.67 | 4
+ | Xanomeline Low Dose | Week 16 | 42 | 132.46 | 126 | 130 | 138 | 111.33 | 155 | 5
+ | Xanomeline Low Dose | Week 24 | 27 | 132.02 | 123.33 | 132.67 | 140 | 103 | 163.33 | 1
+ | Xanomeline High Dose | Baseline | 72 | 137.76 | 126 | 137.67 | 147 | 100 | 176 | 1
+ | Xanomeline High Dose | Week 8 | 56 | 135.06 | 125.17 | 135.67 | 142.5 | 114.67 | 157.67 | 2
+ | Xanomeline High Dose | Week 16 | 37 | 133.66 | 124.67 | 132.67 | 141.67 | 104.33 | 155.33 | 2
+ | Xanomeline High Dose | Week 24 | 30 | 130.62 | 120 | 127.67 | 138.67 | 99 | 156.67 | 2

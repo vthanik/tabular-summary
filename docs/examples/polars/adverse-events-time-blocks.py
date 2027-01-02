@@ -16,7 +16,7 @@ events = pl.concat(
     )
     for block, first in first_days.items()
 )
-arms = ["Placebo", "High Dose"]
+arms = ["Placebo", "Xanomeline High Dose"]
 safety = ts.subject_data(
     entered,
     id="USUBJID",

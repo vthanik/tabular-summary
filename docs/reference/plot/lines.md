@@ -263,7 +263,7 @@ few = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"USUBJID": list(high)},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AVISIT": "Visit", "AVAL": "ALT (U/L)"},
 )
 visits = ["Baseline", "Week 8", "Week 16", "Week 24"]
@@ -394,7 +394,7 @@ few.plot.lines(
     where={"PARAMCD": "BILI"},
     labels={"AVAL": "Bilirubin (umol/L)"},
 ).group("Placebo", color="gray", linestyle="dotted").group(
-    "High Dose", color="#C8372D", marker="circle"
+    "Xanomeline High Dose", color="#C8372D", marker="circle"
 )
 ```
 

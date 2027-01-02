@@ -30,7 +30,7 @@ adsl["RASHDY"] = adsl["USUBJID"].map(first)
 risk = ts.stat.time_at_risk(
     adsl["RASHDY"] / 365.25, adsl["TRTDURD"] / 365.25, group=adsl["TRT01A"]
 )
-risk["High Dose"]
+risk["Xanomeline High Dose"]
 ```
 
 | Part of the result | Meaning |
@@ -44,7 +44,7 @@ risk["High Dose"]
 `rate()` gives the rate, with the parameters `per`, `method` and `confidence` of [`rate`](#rate):
 
 ```python
-risk["High Dose"].rate(per=10)
+risk["Xanomeline High Dose"].rate(per=10)
 ```
 
 ## `rate`
@@ -56,7 +56,7 @@ risk["High Dose"].rate(per=10)
 `risk` holds the number of subjects with the event, `events`, and their time at risk, `person_time`:
 
 ```python
-high, placebo = risk["High Dose"], risk["Placebo"]
+high, placebo = risk["Xanomeline High Dose"], risk["Placebo"]
 ts.stat.rate(high.events, high.person_time)
 ```
 

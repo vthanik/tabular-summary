@@ -3,7 +3,7 @@
   Vital signs: mean change from baseline
   Safety population
 
-Change from baseline, mean (95% CI) by Visit, 188 subjects, by group: Placebo, Low Dose, High Dose, 7.2 x 3.93 inches
+Change from baseline, mean (95% CI) by Visit, 188 subjects, by group: Placebo, Xanomeline Low Dose, Xanomeline High Dose, 7.2 x 3.93 inches
 66 of 254 subjects are not shown: 66 with no value.
 Error bars = 95% CI for the mean (t interval).
 The scale of the value axis differs between the panels.
@@ -11,27 +11,27 @@ panel | group | x | n | statistic | value | low | high
 Diastolic Blood Pressure (mmHg) | Placebo | Week 8 | 72 | mean | -2.0093 | -3.782 | -0.23653
 Diastolic Blood Pressure (mmHg) | Placebo | Week 16 | 67 | mean | -1.5871 | -3.5749 | 0.40081
 Diastolic Blood Pressure (mmHg) | Placebo | Week 24 | 58 | mean | -1.7931 | -4.1219 | 0.53569
-Diastolic Blood Pressure (mmHg) | Low Dose | Week 8 | 60 | mean | -0.68333 | -3.052 | 1.6854
-Diastolic Blood Pressure (mmHg) | Low Dose | Week 16 | 42 | mean | -1.5635 | -4.201 | 1.074
-Diastolic Blood Pressure (mmHg) | Low Dose | Week 24 | 27 | mean | -0.50617 | -3.0535 | 2.0411
-Diastolic Blood Pressure (mmHg) | High Dose | Week 8 | 56 | mean | -1.2619 | -3.321 | 0.79718
-Diastolic Blood Pressure (mmHg) | High Dose | Week 16 | 37 | mean | -2.009 | -5.2873 | 1.2693
-Diastolic Blood Pressure (mmHg) | High Dose | Week 24 | 30 | mean | -2.2 | -5.5554 | 1.1554
+Diastolic Blood Pressure (mmHg) | Xanomeline Low Dose | Week 8 | 60 | mean | -0.68333 | -3.052 | 1.6854
+Diastolic Blood Pressure (mmHg) | Xanomeline Low Dose | Week 16 | 42 | mean | -1.5635 | -4.201 | 1.074
+Diastolic Blood Pressure (mmHg) | Xanomeline Low Dose | Week 24 | 27 | mean | -0.50617 | -3.0535 | 2.0411
+Diastolic Blood Pressure (mmHg) | Xanomeline High Dose | Week 8 | 56 | mean | -1.2619 | -3.321 | 0.79718
+Diastolic Blood Pressure (mmHg) | Xanomeline High Dose | Week 16 | 37 | mean | -2.009 | -5.2873 | 1.2693
+Diastolic Blood Pressure (mmHg) | Xanomeline High Dose | Week 24 | 30 | mean | -2.2 | -5.5554 | 1.1554
 Pulse Rate (beats/min) | Placebo | Week 8 | 72 | mean | -1.8287 | -4.0878 | 0.43043
 Pulse Rate (beats/min) | Placebo | Week 16 | 67 | mean | -3 | -5.107 | -0.89301
 Pulse Rate (beats/min) | Placebo | Week 24 | 58 | mean | -1.1552 | -3.4782 | 1.1679
-Pulse Rate (beats/min) | Low Dose | Week 8 | 60 | mean | 2.3833 | -0.16383 | 4.9305
-Pulse Rate (beats/min) | Low Dose | Week 16 | 42 | mean | -1.5556 | -4.5317 | 1.4206
-Pulse Rate (beats/min) | Low Dose | Week 24 | 27 | mean | -1.6543 | -5.0319 | 1.7233
-Pulse Rate (beats/min) | High Dose | Week 8 | 56 | mean | 1.5536 | -0.54879 | 3.6559
-Pulse Rate (beats/min) | High Dose | Week 16 | 37 | mean | 0.58559 | -3.2489 | 4.42
-Pulse Rate (beats/min) | High Dose | Week 24 | 30 | mean | -2.1556 | -6.3216 | 2.0104
+Pulse Rate (beats/min) | Xanomeline Low Dose | Week 8 | 60 | mean | 2.3833 | -0.16383 | 4.9305
+Pulse Rate (beats/min) | Xanomeline Low Dose | Week 16 | 42 | mean | -1.5556 | -4.5317 | 1.4206
+Pulse Rate (beats/min) | Xanomeline Low Dose | Week 24 | 27 | mean | -1.6543 | -5.0319 | 1.7233
+Pulse Rate (beats/min) | Xanomeline High Dose | Week 8 | 56 | mean | 1.5536 | -0.54879 | 3.6559
+Pulse Rate (beats/min) | Xanomeline High Dose | Week 16 | 37 | mean | 0.58559 | -3.2489 | 4.42
+Pulse Rate (beats/min) | Xanomeline High Dose | Week 24 | 30 | mean | -2.1556 | -6.3216 | 2.0104
 Systolic Blood Pressure (mmHg) | Placebo | Week 8 | 72 | mean | 0.27315 | -2.8919 | 3.4382
 Systolic Blood Pressure (mmHg) | Placebo | Week 16 | 67 | mean | -1.607 | -6.003 | 2.7891
 Systolic Blood Pressure (mmHg) | Placebo | Week 24 | 58 | mean | -1.5977 | -5.3253 | 2.1299
-Systolic Blood Pressure (mmHg) | Low Dose | Week 8 | 60 | mean | -1.1722 | -5.2473 | 2.9028
-Systolic Blood Pressure (mmHg) | Low Dose | Week 16 | 42 | mean | -1.6667 | -5.9521 | 2.6187
-Systolic Blood Pressure (mmHg) | Low Dose | Week 24 | 27 | mean | -0.18519 | -5.8756 | 5.5052
-Systolic Blood Pressure (mmHg) | High Dose | Week 8 | 56 | mean | -3.6429 | -7.4617 | 0.17597
-Systolic Blood Pressure (mmHg) | High Dose | Week 16 | 37 | mean | -4.9009 | -10.113 | 0.31131
-Systolic Blood Pressure (mmHg) | High Dose | Week 24 | 30 | mean | -6.9667 | -12.867 | -1.0664
+Systolic Blood Pressure (mmHg) | Xanomeline Low Dose | Week 8 | 60 | mean | -1.1722 | -5.2473 | 2.9028
+Systolic Blood Pressure (mmHg) | Xanomeline Low Dose | Week 16 | 42 | mean | -1.6667 | -5.9521 | 2.6187
+Systolic Blood Pressure (mmHg) | Xanomeline Low Dose | Week 24 | 27 | mean | -0.18519 | -5.8756 | 5.5052
+Systolic Blood Pressure (mmHg) | Xanomeline High Dose | Week 8 | 56 | mean | -3.6429 | -7.4617 | 0.17597
+Systolic Blood Pressure (mmHg) | Xanomeline High Dose | Week 16 | 37 | mean | -4.9009 | -10.113 | 0.31131
+Systolic Blood Pressure (mmHg) | Xanomeline High Dose | Week 24 | 30 | mean | -6.9667 | -12.867 | -1.0664

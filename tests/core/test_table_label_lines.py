@@ -103,61 +103,61 @@ def test_a_row_with_numbers_breaks_in_its_column() -> None:
 # ---- a step with inside= and without a label
 
 SEVERITY_TABLE = """\
-                       Table 14.3.1.4
-             Adverse events by maximum severity
-                     Safety population
-────────────────────────────────────────────────────────────
-                              Placebo   Low Dose   High Dose
-                              (N=86)     (N=96)     (N=72)
-                               n (%)      n (%)      n (%)
-────────────────────────────────────────────────────────────
-Any adverse event            65 (75.6)  84 (87.5)  68 (94.4)
+                                 Table 14.3.1.4
+                       Adverse events by maximum severity
+                                Safety population
+─────────────────────────────────────────────────────────────────────────────────
+                              Placebo   Xanomeline Low Dose  Xanomeline High Dose
+                               N=86            N=96                  N=72
+                               n (%)           n (%)                n (%)
+─────────────────────────────────────────────────────────────────────────────────
+Any adverse event            65 (75.6)       84 (87.5)            68 (94.4)
 
 Maximum severity
-  Mild                       36 (41.9)  21 (21.9)  20 (27.8)
-  Moderate                   24 (27.9)  47 (49.0)  40 (55.6)
-  Severe                      5 ( 5.8)  16 (16.7)   8 (11.1)
+  Mild                       36 (41.9)       21 (21.9)            20 (27.8)
+  Moderate                   24 (27.9)       47 (49.0)            40 (55.6)
+  Severe                      5 ( 5.8)       16 (16.7)             8 (11.1)
 
-Pruritus                      8 ( 9.3)  21 (21.9)  25 (34.7)
-  Mild                        7 ( 8.1)   9 ( 9.4)  16 (22.2)
-  Moderate                    1 ( 1.2)  11 (11.5)   9 (12.5)
-  Severe                      0          1 ( 1.0)   0
+Pruritus                      8 ( 9.3)       21 (21.9)            25 (34.7)
+  Mild                        7 ( 8.1)        9 ( 9.4)            16 (22.2)
+  Moderate                    1 ( 1.2)       11 (11.5)             9 (12.5)
+  Severe                      0               1 ( 1.0)             0
 
-Application site pruritus     6 ( 7.0)  23 (24.0)  21 (29.2)
-  Mild                        5 ( 5.8)  13 (13.5)  10 (13.9)
-  Moderate                    1 ( 1.2)   9 ( 9.4)  11 (15.3)
-  Severe                      0          1 ( 1.0)   0
+Application site pruritus     6 ( 7.0)       23 (24.0)            21 (29.2)
+  Mild                        5 ( 5.8)       13 (13.5)            10 (13.9)
+  Moderate                    1 ( 1.2)        9 ( 9.4)            11 (15.3)
+  Severe                      0               1 ( 1.0)             0
 
-Erythema                      8 ( 9.3)  14 (14.6)  14 (19.4)
-  Mild                        4 ( 4.7)   6 ( 6.3)  10 (13.9)
-  Moderate                    4 ( 4.7)   8 ( 8.3)   4 ( 5.6)
-  Severe                      0          0          0
+Erythema                      8 ( 9.3)       14 (14.6)            14 (19.4)
+  Mild                        4 ( 4.7)        6 ( 6.3)            10 (13.9)
+  Moderate                    4 ( 4.7)        8 ( 8.3)             4 ( 5.6)
+  Severe                      0               0                    0
 
-Application site erythema     3 ( 3.5)  13 (13.5)  14 (19.4)
-  Mild                        3 ( 3.5)   4 ( 4.2)   9 (12.5)
-  Moderate                    0          7 ( 7.3)   5 ( 6.9)
-  Severe                      0          2 ( 2.1)   0
+Application site erythema     3 ( 3.5)       13 (13.5)            14 (19.4)
+  Mild                        3 ( 3.5)        4 ( 4.2)             9 (12.5)
+  Moderate                    0               7 ( 7.3)             5 ( 6.9)
+  Severe                      0               2 ( 2.1)             0
 
-Rash                          5 ( 5.8)  13 (13.5)   8 (11.1)
-  Mild                        2 ( 2.3)   9 ( 9.4)   5 ( 6.9)
-  Moderate                    3 ( 3.5)   3 ( 3.1)   2 ( 2.8)
-  Severe                      0          1 ( 1.0)   1 ( 1.4)
+Rash                          5 ( 5.8)       13 (13.5)             8 (11.1)
+  Mild                        2 ( 2.3)        9 ( 9.4)             5 ( 6.9)
+  Moderate                    3 ( 3.5)        3 ( 3.1)             2 ( 2.8)
+  Severe                      0               1 ( 1.0)             1 ( 1.4)
 
-Application site irritation   3 ( 3.5)   9 ( 9.4)   9 (12.5)
-  Mild                        1 ( 1.2)   3 ( 3.1)   3 ( 4.2)
-  Moderate                    2 ( 2.3)   3 ( 3.1)   6 ( 8.3)
-  Severe                      0          3 ( 3.1)   0
+Application site irritation   3 ( 3.5)        9 ( 9.4)             9 (12.5)
+  Mild                        1 ( 1.2)        3 ( 3.1)             3 ( 4.2)
+  Moderate                    2 ( 2.3)        3 ( 3.1)             6 ( 8.3)
+  Severe                      0               3 ( 3.1)             0
 
-Dizziness                     2 ( 2.3)   9 ( 9.4)  10 (13.9)
-  Mild                        2 ( 2.3)   6 ( 6.3)   6 ( 8.3)
-  Moderate                    0          3 ( 3.1)   3 ( 4.2)
-  Severe                      0          0          1 ( 1.4)
-────────────────────────────────────────────────────────────
-Each subject is counted once, at the last value in this order: Mild,
-Moderate, Severe.
+Dizziness                     2 ( 2.3)        9 ( 9.4)            10 (13.9)
+  Mild                        2 ( 2.3)        6 ( 6.3)             6 ( 8.3)
+  Moderate                    0               3 ( 3.1)             3 ( 4.2)
+  Severe                      0               0                    1 ( 1.4)
+─────────────────────────────────────────────────────────────────────────────────
+Each subject is counted once, at the last value in this order: Mild, Moderate,
+Severe.
 Preferred term: rows with at least 12% in any group are shown.
-Each subject is counted once in each row and can be in more than one
-row."""
+Each subject is counted once in each row and can be in more than one row.
+"""
 """As the page of this table had it before ``label=``."""
 
 

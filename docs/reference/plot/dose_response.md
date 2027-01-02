@@ -107,7 +107,9 @@ placebo. `DCSREAS` is the reason for stopping and is empty for subjects who comp
 
 ```python
 adsl = pd.read_csv("data/adsl.csv")
-adsl["dose"] = adsl["TRT01A"].map({"Placebo": 0, "Low Dose": 54, "High Dose": 81})
+adsl["dose"] = adsl["TRT01A"].map(
+    {"Placebo": 0, "Xanomeline Low Dose": 54, "Xanomeline High Dose": 81}
+)
 safety = ts.subject_data(adsl, id="USUBJID", where={"SAFFL": "Y"})
 safety.plot.dose_response(
     x="dose",

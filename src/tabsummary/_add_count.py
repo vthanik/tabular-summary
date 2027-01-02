@@ -196,6 +196,10 @@ class _Counted:
         """The treatments. A total takes no part in ``at_least=`` and ``sort=``."""
         self.hides = False
         """Does ``top=`` leave out a value?"""
+        self.limit = ""
+        """The note on ``at_least=``."""
+        self.gone: list[str] = []
+        """The variables with a class that ``at_least=`` leaves out with its terms."""
         self.only_events = {s.base for p in step.stats for s in p.slots} == {"events"}
 
     def lines(self) -> list[Line]:
@@ -212,12 +216,22 @@ class _Counted:
             term = self.records.label(step.variables[self._limited])
             self.note_least(f"{term}: rows" if len(step.variables) > 1 else "Rows")
         found = self._levels((), 0)
+        self._note_gone()
         if above and len(step.variables) == 1:
             return [self._with_values(above[0], found)]
         below = self._below_heading(found)
         if above and below:
             below[0].gap = True  # each class is a block, and this row is none of them
         return [*above, *below]
+
+    def _note_gone(self) -> None:
+        """Behind the note on ``at_least=``, which it speaks of."""
+        notes = self.table.notes
+        behind = [i for i, one in enumerate(notes) if one == self.limit]
+        for name in reversed(dict.fromkeys(self.gone)):
+            text = f"{self.records.label(name)}: not shown without such a row."
+            if text not in notes:
+                notes.insert(behind[0] + 1, text)
 
     def _note_levels(self) -> None:
         """What ``levels=`` leaves out, among the records of this step."""
@@ -330,6 +344,8 @@ class _Counted:
             if self.step.at_least is not None and depth <= limited:
                 by_inner = inner and depth < limited
                 if not (below if by_inner else self.is_frequent(path)):
+                    if by_inner and not callable(self.step.at_least):
+                        self.gone.append(name)
                     continue
             shown.append((one, below))
         self._check_once(name, above, [one for one, _ in shown])
@@ -463,7 +479,8 @@ class _Counted:
         where = " in any group" if self.groups != [()] else ""
         if self.step.denominator == ACROSS and isinstance(least, str):
             where = f" of N{where}"
-        self.table.note(f"{rows} with at least {least_text(least)}{where} are shown.")
+        self.limit = f"{rows} with at least {least_text(least)}{where} are shown."
+        self.table.note(self.limit)
 
     def _most_frequent(
         self, shown: list[tuple[Condition, list[Line]]], above: tuple[Condition, ...]

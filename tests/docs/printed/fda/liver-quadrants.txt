@@ -1,0 +1,15 @@
+Table 21. Subjects in quadrants of interest for
+potential liver injury, safety population
+────────────────────────────────────────────────────────
+                                  Xanomeline
+                                   High Dose     Placebo
+                                        N=72        N=86
+Quadrant                             n/N (%)     n/N (%)
+────────────────────────────────────────────────────────
+Potential Hy's Law (right upper)        0/72  1/84 (1.2)
+Cholestasis (left upper)          1/72 (1.4)        0/84
+Temple's corollary (right lower)  1/72 (1.4)  1/84 (1.2)
+Total                             2/72 (2.8)  2/84 (2.4)
+────────────────────────────────────────────────────────
+Percentages: 100 % is the subjects with a record.
+Source: ADSL and ADLBHY.

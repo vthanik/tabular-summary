@@ -2,8 +2,8 @@
                                 All adverse events per 100 patient-years
                             Treated patients with a known time on treatment
 ────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                              Placebo               Low Dose             High Dose
-                                               (N=85)                (N=95)                (N=72)
+                                              Placebo         Xanomeline Low Dose   Xanomeline High Dose
+                                                N=85                  N=95                  N=72
                                         ────────────────────  ────────────────────  ────────────────────
 System organ class
   Preferred term                        Events  Years  Rate   Events  Years  Rate   Events  Years  Rate
@@ -25,3 +25,4 @@ Nervous system disorders                  11    34.8    31.6    42    22.6   186
 Rate = all events, including repeated events, per 100 subject-years at risk.
 1 year = 365.25 days.
 Preferred term: rows with at least 12% in any group are shown.
+System organ class: not shown without such a row.

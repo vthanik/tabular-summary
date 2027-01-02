@@ -2,8 +2,9 @@
                                Overview of adverse events by severity
                                           Safety population
 ─────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                 Xanomeline           Xanomeline
                                              Placebo              Low Dose             High Dose
-                                              (N=86)               (N=96)               (N=72)
+                                               N=86                 N=96                 N=72
                                         ──────────────────  ────────────────────  ───────────────────
                                            All     Severe      All      Severe       All      Severe
                                           n (%)     n (%)     n (%)      n (%)      n (%)     n (%)

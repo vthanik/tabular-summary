@@ -8,14 +8,17 @@ adsl = adsl.drop_nulls("TRTDURD")  # one patient has no end date
 # the others 81 mg.
 days = pl.col("TRTDURD")
 at_81 = days.clip(upper_bound=168) - days.clip(upper_bound=14)
-high = pl.col("TRT01A") == "High Dose"
+high = pl.col("TRT01A") == "Xanomeline High Dose"
 adsl = adsl.with_columns(
     YEARS=days / 365.25,
     DAILY=pl.when(high).then(54 + 27 * at_81 / days).otherwise(54.0),
 )
 adsl = adsl.with_columns(TOTALDOSE=pl.col("DAILY") * days)
 treated = ts.subject_data(
-    adsl, id="USUBJID", by="TRT01A", where={"TRT01A": ["Low Dose", "High Dose"]}
+    adsl,
+    id="USUBJID",
+    by="TRT01A",
+    where={"TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 (
     treated.table(

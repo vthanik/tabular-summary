@@ -28,7 +28,7 @@ from table_data import (
 
 import tabsummary as ts
 
-ARMS = ["Placebo", "Low Dose", "High Dose"]
+ARMS = ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]
 
 
 def of(count: int, denominator: int) -> str:
@@ -231,7 +231,7 @@ def test_the_note_names_all_sections_of_the_100_percent() -> None:
 
 
 def test_a_comparison_has_the_100_percent_of_the_cells() -> None:
-    """At week 8: 4 of 72 with Placebo against 3 of 52 with High Dose, or so."""
+    """At week 8: 4 of 72 with Placebo against 3 of 52 with the high dose, or so."""
     table = pilot_safety().table(
         pilot("adlb"),
         where={"PARAMCD": "ALT"},
@@ -247,9 +247,10 @@ def test_a_comparison_has_the_100_percent_of_the_cells() -> None:
         own = here[here["TRT01A"] == arm]
         n[arm], whole[arm] = subjects(own[own["ANRIND"] == "HIGH"]), subjects(own)
     cells = next(cells for label, cells in only_page(table).rows if label == "Week 8")
-    said = 100 * (n["High Dose"] / whole["High Dose"] - n["Placebo"] / whole["Placebo"])
+    high = "Xanomeline High Dose"
+    said = 100 * (n[high] / whole[high] - n["Placebo"] / whole["Placebo"])
     assert f"{said:.1f}" in cells
-    counts = [[n[arm], whole[arm] - n[arm]] for arm in ("High Dose", "Placebo")]
+    counts = [[n[arm], whole[arm] - n[arm]] for arm in (high, "Placebo")]
     p = stats.chi2_contingency(counts, correction=False).pvalue
     assert f"{p:.3f}" in cells
 
@@ -533,7 +534,7 @@ def test_a_class_above_the_terms_is_its_own_100_percent() -> None:
         "Percentages: 100 % is the subjects with a record of the same AEBODSYS or "
         "AEDECOD, with or without AESEV: SEVERE."
     ) in page.notes
-    said = table.explain(GENERAL, "Low Dose").text
+    said = table.explain(GENERAL, "Xanomeline Low Dose").text
     want = "100 % is 51 subjects: the subjects with a record of the same AEBODSYS, with"
     assert want in said
 
@@ -559,7 +560,7 @@ def test_a_race_above_the_sex_is_its_own_100_percent() -> None:
         white, events[events["RACE"] == "White"]
     )
     assert "Percentages: 100 % is the subjects with the same RACE or SEX." in page.notes
-    said = table.explain("White", "Low Dose").text
+    said = table.explain("White", "Xanomeline Low Dose").text
     assert "100 % is 90 subjects: the subjects with the same RACE." in said
 
 
@@ -572,7 +573,7 @@ def test_a_class_above_the_sex_has_all_subjects_as_100_percent() -> None:
     own = events[events["AEBODSYS"] == GENERAL]
     assert squeezed(row(page, GENERAL)) == shares_of(people, own)
     assert "Percentages: 100 % is the subjects with the same SEX." in page.notes
-    said = table.explain(GENERAL, "Low Dose").text
+    said = table.explain(GENERAL, "Xanomeline Low Dose").text
     assert "100 % is 96 subjects: all subjects of this column and page." in said
 
 

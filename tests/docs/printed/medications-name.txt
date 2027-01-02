@@ -1,31 +1,31 @@
-                                  Table 14.1.7.1
-            Concomitant medications of at least 2 patients in a group
-                                Safety population
-──────────────────────────────────────────────────────────────────────────────────
-                             Placebo   Low Dose   High Dose  Any dose     Total
-                             (N=86)     (N=96)     (N=72)     (N=168)    (N=254)
-Medication                    n (%)      n (%)      n (%)      n (%)      n (%)
-──────────────────────────────────────────────────────────────────────────────────
-Any concomitant medication  44 (51.2)  48 (50.0)  30 (41.7)  78 (46.4)  122 (48.0)
+                                            Table 14.1.7.1
+                       Concomitant medications of at least 2 patients in a group
+                                           Safety population
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+                             Placebo   Xanomeline Low Dose  Xanomeline High Dose  Any dose     Total
+                              N=86            N=96                  N=72            N=168      N=254
+Medication                    n (%)           n (%)                n (%)            n (%)      n (%)
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+Any concomitant medication  44 (51.2)       48 (50.0)            30 (41.7)        78 (46.4)  122 (48.0)
 
-Hydrocortisone               2 ( 2.3)  13 (13.5)   8 (11.1)  21 (12.5)   23 ( 9.1)
-Acetylsalicylic acid        21 (24.4)  11 (11.5)   6 ( 8.3)  17 (10.1)   38 (15.0)
-Estrogens conjugated         6 ( 7.0)  10 (10.4)   5 ( 6.9)  15 ( 8.9)   21 ( 8.3)
-Calcium                      7 ( 8.1)   6 ( 6.3)   3 ( 4.2)   9 ( 5.4)   16 ( 6.3)
-Digoxin                      0          4 ( 4.2)   1 ( 1.4)   5 ( 3.0)    5 ( 2.0)
-Nizatidine                   1 ( 1.2)   1 ( 1.0)   4 ( 5.6)   5 ( 3.0)    6 ( 2.4)
-Donepezil hydrochloride      1 ( 1.2)   2 ( 2.1)   2 ( 2.8)   4 ( 2.4)    5 ( 2.0)
-Amlodipine                   8 ( 9.3)   1 ( 1.0)   2 ( 2.8)   3 ( 1.8)   11 ( 4.3)
-Doxazosin mesilate           1 ( 1.2)   2 ( 2.1)   1 ( 1.4)   3 ( 1.8)    4 ( 1.6)
-Furosemide                   2 ( 2.3)   2 ( 2.1)   1 ( 1.4)   3 ( 1.8)    5 ( 2.0)
-Naproxen sodium              1 ( 1.2)   0          3 ( 4.2)   3 ( 1.8)    4 ( 1.6)
-Algeldrate                   2 ( 2.3)   0          2 ( 2.8)   2 ( 1.2)    4 ( 1.6)
-Fluvastatin                  0          2 ( 2.1)   0          2 ( 1.2)    2 ( 0.8)
-Loperamide hydrochloride     1 ( 1.2)   2 ( 2.1)   0          2 ( 1.2)    3 ( 1.2)
-Losartan potassium           0          2 ( 2.1)   0          2 ( 1.2)    2 ( 0.8)
-Simeticone                   0          2 ( 2.1)   0          2 ( 1.2)    2 ( 0.8)
-Salbutamol sulfate           2 ( 2.3)   1 ( 1.0)   0          1 ( 0.6)    3 ( 1.2)
-Nifedipine                   2 ( 2.3)   0          0          0           2 ( 0.8)
-──────────────────────────────────────────────────────────────────────────────────
+Hydrocortisone               2 ( 2.3)       13 (13.5)             8 (11.1)        21 (12.5)   23 ( 9.1)
+Acetylsalicylic acid        21 (24.4)       11 (11.5)             6 ( 8.3)        17 (10.1)   38 (15.0)
+Estrogens conjugated         6 ( 7.0)       10 (10.4)             5 ( 6.9)        15 ( 8.9)   21 ( 8.3)
+Calcium                      7 ( 8.1)        6 ( 6.3)             3 ( 4.2)         9 ( 5.4)   16 ( 6.3)
+Digoxin                      0               4 ( 4.2)             1 ( 1.4)         5 ( 3.0)    5 ( 2.0)
+Nizatidine                   1 ( 1.2)        1 ( 1.0)             4 ( 5.6)         5 ( 3.0)    6 ( 2.4)
+Donepezil hydrochloride      1 ( 1.2)        2 ( 2.1)             2 ( 2.8)         4 ( 2.4)    5 ( 2.0)
+Amlodipine                   8 ( 9.3)        1 ( 1.0)             2 ( 2.8)         3 ( 1.8)   11 ( 4.3)
+Doxazosin mesilate           1 ( 1.2)        2 ( 2.1)             1 ( 1.4)         3 ( 1.8)    4 ( 1.6)
+Furosemide                   2 ( 2.3)        2 ( 2.1)             1 ( 1.4)         3 ( 1.8)    5 ( 2.0)
+Naproxen sodium              1 ( 1.2)        0                    3 ( 4.2)         3 ( 1.8)    4 ( 1.6)
+Algeldrate                   2 ( 2.3)        0                    2 ( 2.8)         2 ( 1.2)    4 ( 1.6)
+Fluvastatin                  0               2 ( 2.1)             0                2 ( 1.2)    2 ( 0.8)
+Loperamide hydrochloride     1 ( 1.2)        2 ( 2.1)             0                2 ( 1.2)    3 ( 1.2)
+Losartan potassium           0               2 ( 2.1)             0                2 ( 1.2)    2 ( 0.8)
+Simeticone                   0               2 ( 2.1)             0                2 ( 1.2)    2 ( 0.8)
+Salbutamol sulfate           2 ( 2.3)        1 ( 1.0)             0                1 ( 0.6)    3 ( 1.2)
+Nifedipine                   2 ( 2.3)        0                    0                0           2 ( 0.8)
+───────────────────────────────────────────────────────────────────────────────────────────────────────
 Rows with at least 2 subjects in any group are shown.
 Each subject is counted once in each row and can be in more than one row.

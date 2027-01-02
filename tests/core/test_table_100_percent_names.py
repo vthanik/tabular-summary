@@ -272,7 +272,7 @@ def test_the_program_of_the_review_counts_as_its_notes_say() -> None:
         f"All, by severity: {SAID}.",
     ]
     teae = adae[(adae["TRTEMFL"] == "Y") & adae["USUBJID"].isin(people["USUBJID"])]
-    arms = ["Placebo", "Low Dose", "High Dose"]
+    arms = ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]
     for label, own in (("Any serious", teae[teae["AESER"] == "Y"]),
                        ("All, by severity > MILD", teae)):  # fmt: skip
         arm = own["USUBJID"].map(people.set_index("USUBJID")["TRT01A"])

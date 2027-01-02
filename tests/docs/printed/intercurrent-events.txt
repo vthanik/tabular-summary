@@ -1,35 +1,34 @@
-                      Table 14.2.7.1
-             Intercurrent events up to week 24
-                  All randomized patients
-───────────────────────────────────────────────────────────
-                             Placebo   Low Dose   High Dose
-                             (N=86)     (N=84)     (N=84)
-───────────────────────────────────────────────────────────
+                                 Table 14.2.7.1
+                       Intercurrent events up to week 24
+                            All randomized patients
+────────────────────────────────────────────────────────────────────────────────
+                             Placebo   Xanomeline Low Dose  Xanomeline High Dose
+                              N=86            N=84                  N=84
+────────────────────────────────────────────────────────────────────────────────
 Subjects with an intercurrent event
-  Any event, n (%)          51 (59.3)  48 (57.1)  47 (56.0)
-  Treatment stopped, n (%)  31 (36.0)  35 (41.7)  34 (40.5)
-  Rescue medication, n (%)  29 (33.7)  20 (23.8)  14 (16.7)
-  Death, n (%)               3 ( 3.5)   1 ( 1.2)   5 ( 6.0)
+  Any event, n (%)          51 (59.3)       48 (57.1)            47 (56.0)
+  Treatment stopped, n (%)  31 (36.0)       35 (41.7)            34 (40.5)
+  Rescue medication, n (%)  29 (33.7)       20 (23.8)            14 (16.7)
+  Death, n (%)               3 ( 3.5)        1 ( 1.2)             5 ( 6.0)
 
 First event, and the event after it, n (%)
-  Treatment stopped         25 (29.1)  31 (36.9)  33 (39.3)
-    No other event          19 (22.1)  27 (32.1)  28 (33.3)
-    Rescue medication        5 ( 5.8)   4 ( 4.8)   3 ( 3.6)
-    Death                    1 ( 1.2)   0          2 ( 2.4)
+  Treatment stopped         25 (29.1)       31 (36.9)            33 (39.3)
+    No other event          19 (22.1)       27 (32.1)            28 (33.3)
+    Rescue medication        5 ( 5.8)        4 ( 4.8)             3 ( 3.6)
+    Death                    1 ( 1.2)        0                    2 ( 2.4)
 
-  Rescue medication         24 (27.9)  16 (19.0)  11 (13.1)
-    No other event          18 (20.9)  12 (14.3)  10 (11.9)
-    Treatment stopped        6 ( 7.0)   4 ( 4.8)   1 ( 1.2)
+  Rescue medication         24 (27.9)       16 (19.0)            11 (13.1)
+    No other event          18 (20.9)       12 (14.3)            10 (11.9)
+    Treatment stopped        6 ( 7.0)        4 ( 4.8)             1 ( 1.2)
 
-  Death                      2 ( 2.3)   1 ( 1.2)   3 ( 3.6)
-    No other event           2 ( 2.3)   1 ( 1.2)   3 ( 3.6)
+  Death                      2 ( 2.3)        1 ( 1.2)             3 ( 3.6)
+    No other event           2 ( 2.3)        1 ( 1.2)             3 ( 3.6)
 
 Patient-years in each state
-  All states                39.6       38.6       38.6
-  No intercurrent event     24.4       25.0       26.7
-  Treatment stopped          7.4        9.3        7.8
-  Rescue medication          6.6        3.9        2.9
-  Death                      1.1        0.4        1.3
-───────────────────────────────────────────────────────────
-Patient-years in each state: each value is used, and a subject can
-have several.
+  All states                39.6            38.6                 38.6
+  No intercurrent event     24.4            25.0                 26.7
+  Treatment stopped          7.4             9.3                  7.8
+  Rescue medication          6.6             3.9                  2.9
+  Death                      1.1             0.4                  1.3
+────────────────────────────────────────────────────────────────────────────────
+Patient-years in each state: each value is used, and a subject can have several.

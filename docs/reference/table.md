@@ -125,7 +125,7 @@ There are two ways to start a table. Both take the same parameters:
     - A text: your own header, for example `total="All subjects"`.
 
     For a column with some of the treatments, use `levels`, for example
-    `{"TRT01A": {"Placebo": "Placebo", "Any dose": ["Low Dose", "High Dose"]}}`.
+    `{"TRT01A": {"Placebo": "Placebo", "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"]}}`.
 
 `denominator`
 :   What 100 % is. The step `add_count` can write it again for its own rows.
@@ -202,7 +202,7 @@ There are two ways to start a table. Both take the same parameters:
       [a limit from the data](../guide/order.md#limits-that-stand-in-the-data), `{"AVAL": {"High": ">1*ANRHI"}}`.
       In a variable of dates, `{"June": "2013-06"}` is the whole month.
     - A list can have a class behind its values, for example
-      `{"TRT01A": ["Placebo", "Low Dose", "High Dose", {"Any dose": "!=Placebo"}]}`. A subject then counts in the
+      `{"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose", {"Any dose": "!=Placebo"}]}`. A subject then counts in the
       column of its dose and in "Any dose".
     - A star in the name of the variable stands for any letters, for example `{"LB*": ["LOW", "NORMAL", "HIGH"]}` for
       every variable that starts with `LB`. The exact name comes before a pattern. Two patterns that disagree about a
@@ -593,7 +593,7 @@ A list sets the order, here the high dose first. A dictionary also gives other n
         id="USUBJID",
         columns="TRT01A",
         levels={
-            "TRT01A": ["High Dose", "Low Dose", "Placebo"],
+            "TRT01A": ["Xanomeline High Dose", "Xanomeline Low Dose", "Placebo"],
             "SEX": {"Women": "F", "Men": "M"},
         },
     ).add_count("SEX")
@@ -609,7 +609,10 @@ A dictionary can also join two treatments, and make classes of a number:
         id="USUBJID",
         columns="TRT01A",
         levels={
-            "TRT01A": {"Placebo": "Placebo", "Any dose": ["Low Dose", "High Dose"]},
+            "TRT01A": {
+                "Placebo": "Placebo",
+                "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
+            },
             "AGE": {"Below 65": "<65", "65 to 80": ">=65, <=80", "Above 80": ">80"},
         },
         labels={"AGE": "Age (years)"},

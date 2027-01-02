@@ -153,7 +153,7 @@ def test_the_day_means_the_same_in_every_place(frame: Any, values: Any) -> None:
     beside = ts.table(data, id="id", columns="day", levels=levels)
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")  # two subjects stand in no column
-        assert "(N=3)" in str(beside.add_count(rows="Any"))
+        assert "N=3" in str(beside.add_count(rows="Any"))
         below = ts.table(data, id="id", row_groups="day", levels=levels)
         assert n_of(below.add_count(rows="Any")) == {"That day > Any": 3}
         pages = ts.table(data, id="id", pages="day", levels=levels)

@@ -57,16 +57,16 @@
 `sort_by`
 :   Order of the spokes, by something that you name. Write it in place of `sort`, not beside it.
 
-    - The name of a group, for example `"High Dose"`: the highest percent in this group first.
+    - The name of a group, for example `"Xanomeline High Dose"`: the highest percent in this group first.
     - The name of a variable of your data: the smallest value first, and texts by the alphabet.
-    - A list of these, for example `["High Dose", "AEDECOD"]`: first by the group, and equal spokes by their name.
+    - A list of these, for example `["Xanomeline High Dose", "AEDECOD"]`: first by the group, and equal spokes by their name.
 
 `ascending`
 :   Direction of `sort` or `sort_by`, as in pandas. Without it, each rule has the direction described above.
 
     - `True`: smallest number first, or A to Z.
     - `False`: largest number first, or Z to A.
-    - A list with one value for each name, if `sort_by` is a list: `sort_by=["Placebo", "High Dose"],
+    - A list with one value for each name, if `sort_by` is a list: `sort_by=["Placebo", "Xanomeline High Dose"],
       ascending=[False, True]`.
 
 `at_risk`
@@ -106,7 +106,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 ```
 
@@ -159,7 +159,7 @@ safety.plot.radar(
     adae,
     "AEDECOD",
     at_least="10%",
-    levels={"TRT01A": ["High Dose", "Placebo"]},
+    levels={"TRT01A": ["Xanomeline High Dose", "Placebo"]},
 )
 ```
 
@@ -173,9 +173,9 @@ safety.plot.radar(
     levels={
         "TRT01A": {
             "Placebo": "Placebo",
-            "Low Dose": "Low Dose",
-            "High Dose": "High Dose",
-            "Any dose": ["Low Dose", "High Dose"],
+            "Xanomeline Low Dose": "Xanomeline Low Dose",
+            "Xanomeline High Dose": "Xanomeline High Dose",
+            "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
         }
     },
 )
@@ -207,7 +207,7 @@ safety.plot.radar(adae, "AEDECOD", at_least="10%", sort="alphabetical")
 By the percent in one group:
 
 ```python
-safety.plot.radar(adae, "AEDECOD", at_least="10%", sort_by="High Dose")
+safety.plot.radar(adae, "AEDECOD", at_least="10%", sort_by="Xanomeline High Dose")
 ```
 
 ### `ascending=`: turn the order around

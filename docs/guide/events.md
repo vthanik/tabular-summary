@@ -27,7 +27,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={
         "AEBODSYS": "System organ class",
         "AEDECOD": "Preferred term",
@@ -47,7 +47,9 @@ event stay in N. The treatment of an event comes from `adsl`, so `adae` does not
 
 ## Create an overview table
 
-`rows` adds one row for each text. Behind the text stands which events count, and `{}` counts all of them:
+`add_count` without a variable counts the unique subjects (`id`) in the data: each subject with at least one event, and
+each of them once. `rows` adds one such row for each text. Behind the text stands which events count, and `{}` counts
+all of them:
 
 ```python
 (
@@ -145,7 +147,7 @@ The order has three forms:
 |---|---|
 | Nothing | The order of `levels`, or the alphabet if there are no `levels` |
 | `sort="frequency"` | Number of subjects in all treatments together, largest first |
-| `sort_by="High Dose"`, the name of a treatment | Number of subjects in this treatment, largest first |
+| `sort_by="Xanomeline High Dose"`, the name of a treatment | Number of subjects in this treatment, largest first |
 
 With two variables, the classes are sorted first, and then the terms within each class. `total=True` in the
 table shows the sum over the treatments:
@@ -160,7 +162,7 @@ table shows the sum over the treatments:
 The most frequent terms of the high dose first:
 
 ```python
-events.add_count("AEDECOD", at_least="10%", sort_by="High Dose")
+events.add_count("AEDECOD", at_least="10%", sort_by="Xanomeline High Dose")
 ```
 
 If the data have a numeric variable with the order, for example `ASOCN` for the system organ classes, write
@@ -385,7 +387,9 @@ points or more:
 ```python
 events.add_count(
     "AEDECOD",
-    at_least=lambda row: row.percent["High Dose"] - row.percent["Placebo"] >= 10,
+    at_least=lambda row: (
+        row.percent["Xanomeline High Dose"] - row.percent["Placebo"] >= 10
+    ),
 )
 ```
 
@@ -432,7 +436,7 @@ To see women and men side by side, put the variable into `columns`:
     events
     .add_count("AEDECOD", at_least="10%", sort="frequency")
     .add_comparison(
-        "difference (ci)", "p-value", reference="Placebo", groups="High Dose", tests="fisher"
+        "difference (ci)", "p-value", reference="Placebo", groups="Xanomeline High Dose", tests="fisher"
     )
 )
 ```
@@ -496,7 +500,7 @@ A rate ratio of 2 means that subjects have a first event at twice the rate in th
         at_least="15%",
         sort="frequency",
     )
-    .add_comparison("rate ratio (ci)", reference="Placebo", groups="High Dose")
+    .add_comparison("rate ratio (ci)", reference="Placebo", groups="Xanomeline High Dose")
 )
 ```
 

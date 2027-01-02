@@ -1,0 +1,29 @@
+Table 20. Subjects with laboratory values exceeding specified
+levels, safety population
+────────────────────────────────────────────────────────────────────
+                            Xanomeline
+                             High Dose     Placebo
+                                  N=72        N=86   Risk difference
+Parameter                      n/N (%)     n/N (%)        % (95% CI)
+────────────────────────────────────────────────────────────────────
+Creatinine, high
+  Level 1 (≥1.5x baseline)        0/56        0/73   0.0 (-5.0, 6.4)
+  Level 2 (≥2.0x baseline)        0/56        0/73   0.0 (-5.0, 6.4)
+  Level 3 (≥3.0x baseline)        0/56        0/73   0.0 (-5.0, 6.4)
+────────────────────────────────────────────────────────────────────
+Potassium, low (mmol/L)
+  Level 1 (<3.6)            5/56 (8.9)  6/73 (8.2)  0.7 (-9.2, 11.9)
+  Level 2 (<3.4)                  0/56  2/73 (2.7)  -2.7 (-9.5, 4.0)
+  Level 3 (<3.0)                  0/56        0/73   0.0 (-5.0, 6.4)
+────────────────────────────────────────────────────────────────────
+ALT, high
+  Level 1 (>3x ULN)         1/56 (1.8)  1/73 (1.4)   0.4 (-5.8, 8.2)
+  Level 2 (>5x ULN)               0/56        0/73   0.0 (-5.0, 6.4)
+  Level 3 (>10x ULN)              0/56        0/73   0.0 (-5.0, 6.4)
+────────────────────────────────────────────────────────────────────
+Difference in proportions (percentage points): Newcombe interval.
+Percentages: 100 % is the subjects with a record for the label above
+the rows.
+Subject counts are cumulative for each threshold.
+Source: ADSL and ADLB.
+Abbreviation: ULN, upper limit of normal.

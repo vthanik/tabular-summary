@@ -1,67 +1,67 @@
-                                                 Listing 16.2.7.1
-                                              Severe adverse events
-                                                Safety population
-──────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-Patient      Treatment  Adverse event                    First day  Last day  Related   Outcome
-──────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-01-701-1211  Low Dose   Sudden death                         61     61        None      Fatal
-01-703-1086  Low Dose   Application site irritation          12     123       Probable  Not recovered/not resolved
+                                                      Listing 16.2.7.1
+                                                    Severe adverse events
+                                                      Safety population
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Patient      Treatment             Adverse event                    First day  Last day  Related   Outcome
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+01-701-1211  Xanomeline Low Dose   Sudden death                         61     61        None      Fatal
+01-703-1086  Xanomeline Low Dose   Application site irritation          12     123       Probable  Not recovered/not resolved
 
-01-703-1119  Low Dose   Application site irritation          25     Ongoing   Probable  Not recovered/not resolved
-                        Pruritus                             74     Ongoing   Probable  Not recovered/not resolved
+01-703-1119  Xanomeline Low Dose   Application site irritation          25     Ongoing   Probable  Not recovered/not resolved
+                                   Pruritus                             74     Ongoing   Probable  Not recovered/not resolved
 
-01-704-1008  High Dose  Transient ischaemic attack           40     40        None      Recovered/resolved
-01-704-1135  Low Dose   Rash                                 39     Ongoing             Not recovered/not resolved
-01-704-1445  Placebo    Completed suicide                   174     174       None      Fatal
-01-705-1393  Low Dose   Colon cancer                        137     140       None      Recovered/resolved
-01-706-1049  High Dose  Syncope                              36     36        Probable  Recovered/resolved
+01-704-1008  Xanomeline High Dose  Transient ischaemic attack           40     40        None      Recovered/resolved
+01-704-1135  Xanomeline Low Dose   Rash                                 39     Ongoing             Not recovered/not resolved
+01-704-1445  Placebo               Completed suicide                   174     174       None      Fatal
+01-705-1393  Xanomeline Low Dose   Colon cancer                        137     140       None      Recovered/resolved
+01-706-1049  Xanomeline High Dose  Syncope                              36     36        Probable  Recovered/resolved
 
-01-708-1019  Low Dose   Headache                             12     12        Possible  Recovered/resolved
-                        Stupor                               13     13        Possible  Recovered/resolved
-                        Transient ischaemic attack           13     13        Possible  Recovered/resolved
+01-708-1019  Xanomeline Low Dose   Headache                             12     12        Possible  Recovered/resolved
+                                   Stupor                               13     13        Possible  Recovered/resolved
+                                   Transient ischaemic attack           13     13        Possible  Recovered/resolved
 
-01-708-1178  High Dose  Dizziness                            86     88        Possible  Recovered/resolved
-                        Atrial fibrillation                  86     88        Possible  Recovered/resolved
+01-708-1178  Xanomeline High Dose  Dizziness                            86     88        Possible  Recovered/resolved
+                                   Atrial fibrillation                  86     88        Possible  Recovered/resolved
 
-01-708-1272  Low Dose   Muscle spasms                        13     13        None      Recovered/resolved
+01-708-1272  Xanomeline Low Dose   Muscle spasms                        13     13        None      Recovered/resolved
 
-01-708-1428  Low Dose   Application site pruritus            32     43        Probable  Recovered/resolved
-                        Application site erythema            32     43        Probable  Recovered/resolved
-                        Application site warmth              32     43        Probable  Recovered/resolved
+01-708-1428  Xanomeline Low Dose   Application site pruritus            32     43        Probable  Recovered/resolved
+                                   Application site erythema            32     43        Probable  Recovered/resolved
+                                   Application site warmth              32     43        Probable  Recovered/resolved
 
-01-709-1007  Low Dose   Application site dermatitis          22     Ongoing   Probable  Not recovered/not resolved
-01-709-1259  Placebo    Benign prostatic hyperplasia         51     64        None      Recovered/resolved
+01-709-1007  Xanomeline Low Dose   Application site dermatitis          22     Ongoing   Probable  Not recovered/not resolved
+01-709-1259  Placebo               Benign prostatic hyperplasia         51     64        None      Recovered/resolved
 
-01-710-1070  High Dose  Hip fracture                        137     140       None      Recovered/resolved
-                        Gastrointestinal haemorrhage        151     156       None      Recovered/resolved
+01-710-1070  Xanomeline High Dose  Hip fracture                        137     140       None      Recovered/resolved
+                                   Gastrointestinal haemorrhage        151     156       None      Recovered/resolved
 
-01-710-1083  Placebo    Myocardial infarction                12     12        Possible  Fatal
-01-710-1154  Low Dose   Skin irritation                      21     Ongoing   Possible  Not recovered/not resolved
-01-710-1271  Placebo    Myocardial infarction                56     56        Possible  Recovered/resolved
+01-710-1083  Placebo               Myocardial infarction                12     12        Possible  Fatal
+01-710-1154  Xanomeline Low Dose   Skin irritation                      21     Ongoing   Possible  Not recovered/not resolved
+01-710-1271  Placebo               Myocardial infarction                56     56        Possible  Recovered/resolved
 
-01-710-1368  Placebo    Hip fracture                         64     184       None      Not recovered/not resolved
-                        Hip fracture                         64     184       None      Recovered/resolved
+01-710-1368  Placebo               Hip fracture                         64     184       None      Not recovered/not resolved
+                                   Hip fracture                         64     184       None      Recovered/resolved
 
-01-711-1143  Low Dose   Nasopharyngitis                      26     39        None      Not recovered/not resolved
+01-711-1143  Xanomeline Low Dose   Nasopharyngitis                      26     39        None      Not recovered/not resolved
 
-01-714-1195  Low Dose   Application site erythema            18     83        Probable  Not recovered/not resolved
-                        Application site erythema            18     83        Probable  Recovered/resolved
+01-714-1195  Xanomeline Low Dose   Application site erythema            18     83        Probable  Not recovered/not resolved
+                                   Application site erythema            18     83        Probable  Recovered/resolved
 
-01-716-1103  Low Dose   Blister                             151     158       Probable  Not recovered/not resolved
-                        Blister                             151     158       Probable  Recovered/resolved
+01-716-1103  Xanomeline Low Dose   Blister                             151     158       Probable  Not recovered/not resolved
+                                   Blister                             151     158       Probable  Recovered/resolved
 
-01-716-1189  High Dose  Prostate cancer                     122     Ongoing   None      Not recovered/not resolved
-01-717-1174  High Dose  Rash                                 94     95        Remote    Recovered/resolved
+01-716-1189  Xanomeline High Dose  Prostate cancer                     122     Ongoing   None      Not recovered/not resolved
+01-717-1174  Xanomeline High Dose  Rash                                 94     95        Remote    Recovered/resolved
 
-01-718-1066  Low Dose   Syncope                              10     14        Possible  Recovered/resolved
-                        Syncope                              24     Ongoing   Possible  Not recovered/not resolved
+01-718-1066  Xanomeline Low Dose   Syncope                              10     14        Possible  Recovered/resolved
+                                   Syncope                              24     Ongoing   Possible  Not recovered/not resolved
 
-01-718-1079  Low Dose   Application site irritation          17     Ongoing   Probable  Not recovered/not resolved
+01-718-1079  Xanomeline Low Dose   Application site irritation          17     Ongoing   Probable  Not recovered/not resolved
 
-01-718-1170  Low Dose   Syncope                              27     28        Probable  Recovered/resolved
-                        Agitation                            31     Ongoing   Possible  Not recovered/not resolved
+01-718-1170  Xanomeline Low Dose   Syncope                              27     28        Probable  Recovered/resolved
+                                   Agitation                            31     Ongoing   Possible  Not recovered/not resolved
 
-01-718-1371  High Dose  Partial seizures with secondary      38     41        None      Recovered/resolved
-                        generalisation
-01-718-1427  High Dose  Nausea                               36     39        Probable  Recovered/resolved
-──────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+01-718-1371  Xanomeline High Dose  Partial seizures with secondary      38     41        None      Recovered/resolved
+                                   generalisation
+01-718-1427  Xanomeline High Dose  Nausea                               36     39        Probable  Recovered/resolved
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────

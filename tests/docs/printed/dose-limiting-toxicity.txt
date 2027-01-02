@@ -3,7 +3,7 @@
                       Evaluable subjects
 ──────────────────────────────────────────────────────────────
                                         Chemotherapy  New drug
-                                           (N=80)      (N=80)
+                                            N=80        N=80
 Toxicity                                   n (%)       n (%)
 ──────────────────────────────────────────────────────────────
 Subjects with a dose-limiting toxicity    9 (11.3)    2 (2.5)

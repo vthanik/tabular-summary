@@ -137,7 +137,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AVISIT": "Visit"},
 )
 pressure = {
@@ -278,7 +278,7 @@ A group without a number gets no row:
 ```python
 model = pd.DataFrame(
     {
-        "TRT01A": ["Low Dose"] * 3 + ["High Dose"] * 3,
+        "TRT01A": ["Xanomeline Low Dose"] * 3 + ["Xanomeline High Dose"] * 3,
         "AVISIT": ["Week 8", "Week 16", "Week 24"] * 2,
         "p": ["0.412", "0.087", "0.033", "0.120", "0.009", "<0.001"],
     }
@@ -396,7 +396,7 @@ low dose at week 16 are removed:
 
 ```python
 weeks = {"AVISIT": ["Baseline", "Week 8", "Week 16", "Week 24"]}
-low = adsl.loc[adsl["TRT01A"] == "Low Dose", "USUBJID"]
+low = adsl.loc[adsl["TRT01A"] == "Xanomeline Low Dose", "USUBJID"]
 lost = advs[~(advs["USUBJID"].isin(low) & (advs["AVISIT"] == "Week 16"))]
 gap = safety.plot.means(lost, "AVAL", x="AVISIT", levels=weeks, **pressure)
 gap
@@ -449,8 +449,8 @@ safety.plot.means(adeg, **change).axis_table("n", "mean (sd)")
 (
     safety.plot.means(adeg, **change)
     .group("Placebo", color="gray", linestyle="dotted")
-    .group("Low Dose", color="#86AEDD", linestyle="dashed")
-    .group("High Dose", color="#1D4E9E", marker="square")
+    .group("Xanomeline Low Dose", color="#86AEDD", linestyle="dashed")
+    .group("Xanomeline High Dose", color="#1D4E9E", marker="square")
 )
 ```
 
@@ -498,9 +498,9 @@ safety.plot.means(
     levels={
         "TRT01A": {
             "Placebo": "Placebo",
-            "Low Dose": "Low Dose",
-            "High Dose": "High Dose",
-            "Any dose": ["Low Dose", "High Dose"],
+            "Xanomeline Low Dose": "Xanomeline Low Dose",
+            "Xanomeline High Dose": "Xanomeline High Dose",
+            "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
         }
     },
     labels={"AVAL": "ADAS-Cog (11)"},

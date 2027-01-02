@@ -34,7 +34,7 @@ def test_n_behind_the_name(where):
 
 def test_one_column_and_treatments_keep_n_in_the_column():
     both = repr(table(columns=["arm", "hour"]))
-    assert "(N=3)" in both  # above the hours of the treatment
+    assert "N=3" in both  # above the hours of the treatment
     one = ts.subject_data(PEOPLE, id="id", by="arm").table(
         columns=False, row_groups="arm"
     )
@@ -66,7 +66,7 @@ def by_arm(**words):
 @pytest.mark.parametrize(
     ("step", "words", "behind"),
     [
-        ("column_headers", {"n_text": "N = {n}\nn (%)"}, "A N = 3"),
+        ("column_headers", {"n_text": "N = {n}\nn (%)"}, "A (N = 3)"),
         ("row_groups", {"n_text": "[{n}]"}, "A [3]"),
         ("row_groups", {"n": False}, "A"),
         ("column_headers", {"n": False}, "A (N=3)"),
@@ -91,10 +91,10 @@ def by_sex(**words):
 def test_n_in_the_columns_takes_the_text(where):
     made = by_sex(**{where: "sex"})
     assert "F (N=2) (N=1)" in lines(made)
-    assert "F N = 2 N = 1" in lines(made.column_headers(n_text="N = {n}"))
+    assert "F (N = 2) (N = 1)" in lines(made.column_headers(n_text="N = {n}"))
     own = made.row_groups(n_text="{n}")
     assert "F 2 1" in lines(own)
-    assert "(N=3)" in repr(own)  # above the columns nothing changes
+    assert "N=3" in repr(own)  # above the columns nothing changes
     assert "F" in lines(made.row_groups(n=False))
 
 

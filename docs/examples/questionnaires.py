@@ -12,7 +12,7 @@ import tabsummary as ts
 adsl = pd.read_csv("data/adsl.csv")
 # One row for each subject and planned questionnaire
 adcoa = pd.read_csv("data/adcoa.csv")
-arms = ["Placebo", "Low Dose", "High Dose"]
+arms = ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]
 efficacy = ts.subject_data(
     adsl, id="USUBJID", by="TRT01P", where={"EFFFL": "Y"}, levels={"TRT01P": arms}
 )

@@ -35,7 +35,7 @@ safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A")
         },
     )
     .cells(columns="AENDY", when="missing", text="Ongoing")
-    .page(width="100%")
+    .page(width="100%", fontsize=8)
     .page_header(right="Page {page} of {pages}")
     .add_footnote("Day 1 is the day of the first dose.")
     .title(

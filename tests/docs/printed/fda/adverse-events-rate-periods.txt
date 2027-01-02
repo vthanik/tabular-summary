@@ -1,0 +1,36 @@
+Table 28. Subjects receiving xanomeline with common adverse events, by system organ class
+and preferred term
+────────────────────────────────────────────────────────────────────────────────────────────
+                                                Controlled period                   Any time
+System organ class                                          N=167                      N=167
+  Preferred term                                  n (IR) [95% CI]            n (IR) [95% CI]
+────────────────────────────────────────────────────────────────────────────────────────────
+Cardiac disorders                         23 (88.8) [56.3, 133.3]     28 (68.5) [45.5, 99.1]
+  Sinus bradycardia                        10 (36.9) [17.7, 67.9]     15 (35.0) [19.6, 57.7]
+────────────────────────────────────────────────────────────────────────────────────────────
+General disorders and administration    78 (392.1) [309.9, 489.4]  87 (313.7) [251.2, 386.9]
+site conditions
+  Application site dermatitis             16 (61.8) [35.3, 100.4]     16 (38.0) [21.7, 61.8]
+  Application site erythema               25 (99.8) [64.6, 147.3]     27 (68.6) [45.2, 99.8]
+  Application site irritation             17 (65.8) [38.3, 105.3]     18 (43.2) [25.6, 68.3]
+  Application site pruritus             39 (165.8) [117.9, 226.6]   44 (125.5) [91.2, 168.5]
+────────────────────────────────────────────────────────────────────────────────────────────
+Nervous system disorders                40 (166.8) [119.2, 227.1]   45 (118.4) [86.4, 158.5]
+  Dizziness                               16 (62.0) [35.4, 100.7]     19 (45.9) [27.6, 71.7]
+────────────────────────────────────────────────────────────────────────────────────────────
+Skin and subcutaneous tissue disorders  70 (354.6) [276.4, 448.0]  78 (269.8) [213.3, 336.8]
+  Erythema                               25 (102.2) [66.1, 150.8]    28 (74.4) [49.4, 107.5]
+  Pruritus                              37 (154.7) [108.9, 213.3]   46 (125.6) [92.0, 167.6]
+  Rash                                    18 (69.0) [40.9, 109.0]     21 (50.1) [31.0, 76.6]
+────────────────────────────────────────────────────────────────────────────────────────────
+Rate = subjects with the event per 100 subject-years at risk. Time at risk ends at the first
+event.
+1 year = 365.25 days.
+Preferred term: rows with at least 8% in any group are shown.
+System organ class: not shown without such a row.
+95% CI for rates: Exact Poisson.
+Each subject is counted once in each row and can be in more than one row.
+43 events after the end of days at risk in the period: included. They do not shorten the
+time at risk.
+Source: ADSL and ADAE.
+Abbreviation: IR, incidence rate per 100 person-years.

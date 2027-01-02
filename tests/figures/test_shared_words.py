@@ -161,7 +161,8 @@ def test_a_list_and_capitals_are_another_form_of_the_right_word():
 
 
 def test_a_theme_without_a_name_says_what_to_write():
-    with pytest.raises(InputError, match=r'theme\(\): write "clinical" or "journal"'):
+    says = r'theme\(\): write "clinical", "journal" or "fda"'
+    with pytest.raises(InputError, match=says):
         curves().theme()
 
 

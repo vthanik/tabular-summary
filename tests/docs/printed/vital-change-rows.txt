@@ -1,35 +1,35 @@
-                                                   Table 14.3.6.6
-                                        Change in blood pressure by category
-                                                  Safety population
-─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                                                    Change from baseline (mmHg)
-                                              ───────────────────────────────────────────────────────────────────────
-                                              Decrease of 20 or more  Less than 20 up or down  Increase of 20 or more
-Measurement               Visit    Treatment         n/N (%)                  n/N (%)                 n/N (%)
-─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-Systolic blood pressure   Week 8   Placebo         7/72 ( 9.7)             61/72 ( 84.7)            4/72 ( 5.6)
-                                   Low Dose        6/60 (10.0)             50/60 ( 83.3)            4/60 ( 6.7)
-                                   High Dose       8/56 (14.3)             46/56 ( 82.1)            2/56 ( 3.6)
+                                                         Table 14.3.6.6
+                                              Change in blood pressure by category
+                                                       Safety population
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                               Change from baseline (mmHg)
+                                                         ───────────────────────────────────────────────────────────────────────
+                                                         Decrease of 20 or more  Less than 20 up or down  Increase of 20 or more
+Measurement               Visit    Treatment                    n/N (%)                  n/N (%)                 n/N (%)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Systolic blood pressure   Week 8   Placebo                    7/72 ( 9.7)             61/72 ( 84.7)            4/72 ( 5.6)
+                                   Xanomeline Low Dose        6/60 (10.0)             50/60 ( 83.3)            4/60 ( 6.7)
+                                   Xanomeline High Dose       8/56 (14.3)             46/56 ( 82.1)            2/56 ( 3.6)
 
-                          Week 16  Placebo         7/67 (10.4)             51/67 ( 76.1)            9/67 (13.4)
-                                   Low Dose        4/42 ( 9.5)             37/42 ( 88.1)            1/42 ( 2.4)
-                                   High Dose       8/37 (21.6)             27/37 ( 73.0)            2/37 ( 5.4)
+                          Week 16  Placebo                    7/67 (10.4)             51/67 ( 76.1)            9/67 (13.4)
+                                   Xanomeline Low Dose        4/42 ( 9.5)             37/42 ( 88.1)            1/42 ( 2.4)
+                                   Xanomeline High Dose       8/37 (21.6)             27/37 ( 73.0)            2/37 ( 5.4)
 
-                          Week 24  Placebo         4/58 ( 6.9)             49/58 ( 84.5)            5/58 ( 8.6)
-                                   Low Dose        2/27 ( 7.4)             21/27 ( 77.8)            4/27 (14.8)
-                                   High Dose       5/30 (16.7)             24/30 ( 80.0)            1/30 ( 3.3)
+                          Week 24  Placebo                    4/58 ( 6.9)             49/58 ( 84.5)            5/58 ( 8.6)
+                                   Xanomeline Low Dose        2/27 ( 7.4)             21/27 ( 77.8)            4/27 (14.8)
+                                   Xanomeline High Dose       5/30 (16.7)             24/30 ( 80.0)            1/30 ( 3.3)
 
-Diastolic blood pressure  Week 8   Placebo         0/72                    72/72 (100)              0/72
-                                   Low Dose        3/60 ( 5.0)             57/60 ( 95.0)            0/60
-                                   High Dose       0/56                    56/56 (100)              0/56
+Diastolic blood pressure  Week 8   Placebo                    0/72                    72/72 (100)              0/72
+                                   Xanomeline Low Dose        3/60 ( 5.0)             57/60 ( 95.0)            0/60
+                                   Xanomeline High Dose       0/56                    56/56 (100)              0/56
 
-                          Week 16  Placebo         1/67 ( 1.5)             66/67 ( 98.5)            0/67
-                                   Low Dose        2/42 ( 4.8)             40/42 ( 95.2)            0/42
-                                   High Dose       2/37 ( 5.4)             35/37 ( 94.6)            0/37
+                          Week 16  Placebo                    1/67 ( 1.5)             66/67 ( 98.5)            0/67
+                                   Xanomeline Low Dose        2/42 ( 4.8)             40/42 ( 95.2)            0/42
+                                   Xanomeline High Dose       2/37 ( 5.4)             35/37 ( 94.6)            0/37
 
-                          Week 24  Placebo         0/58                    56/58 ( 96.6)            2/58 ( 3.4)
-                                   Low Dose        1/27 ( 3.7)             26/27 ( 96.3)            0/27
-                                   High Dose       0/30                    30/30 (100)              0/30
-─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                          Week 24  Placebo                    0/58                    56/58 ( 96.6)            2/58 ( 3.4)
+                                   Xanomeline Low Dose        1/27 ( 3.7)             26/27 ( 96.3)            0/27
+                                   Xanomeline High Dose       0/30                    30/30 (100)              0/30
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Treatment: only the subjects with a record are counted, 188 of 254.
 Percentages: 100 % is the total of the row over all values of Change from baseline (mmHg).

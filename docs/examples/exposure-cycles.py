@@ -18,7 +18,9 @@ given = adex.groupby("USUBJID", as_index=False).agg(
 )
 given["PER_CYCLE"] = given["DOSE"] / given["CYCLES"]
 given["INTENSITY"] = 100 * given["DOSE"] / given["PLANNED"]
-safety = ts.subject_data(adsl.merge(given), id="USUBJID", by="TRT01P")
+safety = ts.subject_data(
+    adsl.merge(given), id="USUBJID", by="TRT01A", where={"SAFFL": "Y"}
+)
 (
     safety.table(
         total=True,

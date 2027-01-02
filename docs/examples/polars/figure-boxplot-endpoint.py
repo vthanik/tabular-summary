@@ -10,7 +10,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"TRT01A": "Treatment"},
 )
 # One row for each patient: the last value after baseline
@@ -30,7 +30,11 @@ model = (
     safety.table(last)
     .add_summary("CHG", stats="mean")
     .add_comparison(
-        "adjusted mean", "difference (ci)", "p-value", reference="Placebo", covariates="BASE"
+        "adjusted mean",
+        "difference (ci)",
+        "p-value",
+        reference="Placebo",
+        covariates="BASE",
     )
     .precision(".1f", p=".3f")
     .numbers
@@ -57,7 +61,9 @@ rows = {
 for name, statistic in rows.items():
     some = model.filter(pl.col("statistic") == statistic)
     changes = changes.add_table(some, text="text", x="group", label=name)
-figure = ts.plot.combine([values, changes], width_ratios=[5, 4]).layout(width=9, height=5)
+figure = ts.plot.combine([values, changes], width_ratios=[5, 4]).layout(
+    width=9, height=5
+)
 
 (
     tr.Report(figure)

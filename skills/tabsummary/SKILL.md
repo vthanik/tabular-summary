@@ -67,7 +67,7 @@ safety = ts.subject_data(
     by="TRT01A",
     where={"SAFFL": "Y"},
     levels={
-        "TRT01A": ["Placebo", "Low Dose", "High Dose"],
+        "TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
         "SEX": {"Women": "F", "Men": "M"},
     },
     labels={"AGE": "Age (years)", "SEX": "Sex", "WEIGHTBL": "Weight (kg)"},
@@ -203,8 +203,8 @@ safety.table(labels={"TRT01A": "Treatment", "AGE": "Age (years)", "SEX": "Sex"})
   `{"Prostate cancer": {"SEX": "M"}}`.
 - **`.add_comparison`** holds for all rows of the table. The word carries the level and the method:
   `"difference (90% miettinen-nurminen ci)"`. `tests="fisher"` chooses the test, `covariates=["BASE"]` and `strata=["SITEID"]` adjust,
-  `groups="High Dose"` limits the treatments, `groups=["High Dose", "Any dose"]` also compares a class of `levels=`
-  that combines several, `reference=["Placebo", "Low Dose"]` has two references, `p_adjust="holm"` corrects the p-values
+  `groups="Xanomeline High Dose"` limits the treatments, `groups=["Xanomeline High Dose", "Any dose"]` also compares a class of `levels=`
+  that combines several, `reference=["Placebo", "Xanomeline Low Dose"]` has two references, `p_adjust="holm"` corrects the p-values
   of one row for the number of treatments, with `across="rows"` those of each treatment for the number of rows (terms,
   variables), with `across="table"` all of them, and `each="row"` gives a p-value to each value of a
   variable. For ordered categories, `tests="row means"` or `"wilcoxon"` gives one p-value for the whole variable. The
@@ -240,8 +240,8 @@ percentages. Without `reference`, a p-value compares all treatments at once.
 | Step | Example |
 |---|---|
 | Decimals | `.precision(mean=".2f", percent=".0f")`. P-values have three; for a level of 0.025 write `.precision(p=".4f")`, in figures too |
-| Column headers, "N" | `.column_headers({"High Dose": "81 mg"}, n_text="n = {n}")` |
-| One header over several columns | A dictionary inside: `.column_headers({"Active": {"Low Dose": "Low", "High Dose": "High"}})` |
+| Column headers, "N" | `.column_headers({"Xanomeline High Dose": "81 mg"}, n_text="n = {n}")` |
+| One header over several columns | A dictionary inside: `.column_headers({"Active": {"Xanomeline Low Dose": "Low", "Xanomeline High Dose": "High"}})` |
 | Column headers of a comparison or a model | `.column_headers({"difference (ci)": "Difference (95% CI)", "p-value": "P"})`: the words of the step |
 | First column | `.row_labels(header="Characteristic", width="40%")`. With `layout="tabular"` a list, one header for each column: `header=["Variable", "Level"]`. A column of a row group is named in `.column_headers({"AVISIT": "Visit"})` |
 | The names of row groups and variables in columns of their own | `layout="tabular"` in `table()` |
@@ -255,10 +255,10 @@ percentages. Without `reference`, a p-value compares all treatments at once.
 | A row label, a cell or a note | `.replace_text({"Missing": "Unknown"})` |
 | A decimal comma, 1,5 | `.formats(decimal_mark=",")`; texts of the data stay |
 | Words on a page without records | `.no_data("No subject had an event.", valign="middle")`, `column_headers=False` leaves out the column headers. For a `where` that no record fulfills yet: `levels={"AESER": ["Y", "N"]}` in `table()` |
-| Whole look | `.theme("journal")` for articles. Without it: Courier New 9 pt for study reports |
+| Whole look | `.theme("journal")` for articles, `.theme("fda")` for the layout of the FDA safety guide, with `.row_labels(header="Characteristic")` and the drug before the control. Without it: Courier New 9 pt for study reports |
 | One look for the whole study | `safety = safety.theme(ours)` with `ours = tr.Theme().font("Arial", fontsize=9).precision(mean=".2f")`: all tables, listings and figures have it, and the steps of a table win |
 | Paper | `.page(size="a4", orientation="portrait", margins=1, fontsize=8, width="100%", align="left")` |
-| Page breaks | `.page_breaks(keep_together=True)`, `column_groups=[["Placebo"], ["High Dose"]]`, `repeat_columns=` |
+| Page breaks | `.page_breaks(keep_together=True)`, `column_groups=[["Placebo"], ["Xanomeline High Dose"]]`, `repeat_columns=` |
 | Lines at the top and bottom edge of the paper | `.page_header(left="Study ABC-123", right="Page {page} of {pages}")`, `.page_footer(...)` |
 | Files | `.save("t.pdf", "t.docx", "t.rtf", "t.xlsx")`. `"t.tex"` is LaTeX for an article. `data=True` also saves the numbers as CSV |
 
@@ -267,7 +267,7 @@ The steps can stand in any order. `.theme("journal")` never overwrites another s
 ```python
 events = (
     events.precision(percent=".0f")
-    .column_headers({"High Dose": "81 mg"}, n_text="n = {n}")
+    .column_headers({"Xanomeline High Dose": "81 mg"}, n_text="n = {n}")
     .row_labels(header="Class and term")
     .row_labels(width="40%")
     .cells(rows="Any adverse event", bold=True)
@@ -288,6 +288,7 @@ events.save("events.pdf", "events.docx", "events.rtf", "events.xlsx", data=True)
 
 ```python
 numbers = table.numbers  # a data frame, one row for each number, not rounded
+printed = table.frame  # the finished table as a data frame, every cell as text
 women = numbers[numbers["row"] == "Sex, n (%) > Women"]  # the numbers of one printed row
 print(table.explain("Mean (SD)", "Placebo"))  # who is counted, what 100% is
 records = table.explain("Women", "Placebo").records  # the rows of the data behind the cell

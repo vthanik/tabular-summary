@@ -83,7 +83,16 @@ def told(
     other = [n for n in dict.fromkeys(k for one in at for k in one) if n not in aside]
     names = _names(first.columns, [*aside, *other])
     given = dict(new_labels(shown))
-    shown = with_names(shown, first.columns, names)
+    # Beside a row group in a column, the heading of the visits names only the visits.
+    stub = pages[0].stub
+    over = stub.label(inside) if asked else ""
+    values = _with_values(first.columns)
+    tops = {
+        name
+        for name, one in zip(names, first.columns, strict=True)
+        if over and one.key in values
+    }
+    shown = with_names(shown, first.columns, names, dict.fromkeys(tops, over))
     used = [*names, *aside, *other]
     lead = {name: _free(name, used) for name in (LABEL, INDENT, KIND)}
     columns: dict[str, list[Any]] = {
@@ -102,9 +111,6 @@ def told(
         ]
         sized[name] = [x.n if isinstance(x, Size) else None for x in cells]
         columns[name] = ["" if isinstance(x, Size) else x for x in cells]
-    # Beside a row group in a column, the heading of the visits names only the visits.
-    stub = pages[0].stub
-    over = stub.label(inside) if asked else ""
     above = stub.without(over)
     own = _steps(pages, names, lead, n_text, over, say, shown, labels)
     own = _with_groups(own, given, first.columns)
@@ -271,6 +277,15 @@ def _free(name: str, taken: Iterable[str]) -> str:
     return name
 
 
+def _with_values(columns: Sequence[Column]) -> set[Any]:
+    """The columns below the heading over all values.
+
+    A p-value stands beside them. In a table of models all columns are values.
+    """
+    models = all(one.role == "effect" for one in columns)
+    return {x.key for x in columns if models or x.role in ("group", "whole")}
+
+
 def _headings(
     names: Sequence[str], columns: Sequence[Column], cell: str, n_text: str, over: str,
     say: Say,
@@ -280,15 +295,13 @@ def _headings(
     ``over``: a heading above all columns with values.
     """
     out: dict[str, Any] = {}
-    models = all(one.role == "effect" for one in columns)
+    values = _with_values(columns)
     for name, one in zip(names, columns, strict=True):
         path = one.path or (*one.spanners, one.label)
         here = out
         if one.size is not None and len(path) > 1 and not path[0]:
             path = (n_text.replace("{n}", str(one.size[0])), *path[1:])
-        # A p-value stands beside them. In a table of models all columns are values.
-        beside = not models and one.role not in ("group", "whole")
-        above = ["" if beside else over, *path[:-1]]
+        above = [over if one.key in values else "", *path[:-1]]
         for text in filter(None, above):
             here = here.setdefault(say(text), {})
         # Below N stands what the cells hold, and N stands at the last heading.

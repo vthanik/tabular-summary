@@ -1,0 +1,12 @@
+Table 4. Subject populations, randomized population
+──────────────────────────────────────────────────────
+                     Xanomeline  Xanomeline
+                      High Dose    Low Dose    Placebo
+                           N=84        N=84       N=86
+Population                n (%)       n (%)      n (%)
+──────────────────────────────────────────────────────
+Subjects randomized    84 (100)    84 (100)   86 (100)
+Safety population      84 (100)    84 (100)   86 (100)
+Efficacy population   74 (88.1)   81 (96.4)  79 (91.9)
+──────────────────────────────────────────────────────
+Source: ADSL.

@@ -2,7 +2,7 @@
   Figure 14.3.1.7
   Patient profile
 
-Profile of subject 01-714-1195, Low Dose. Panels: ALT (U/L), Bilirubin (umol/L), Adverse events, 7.2 x 4.86 inches
+Profile of subject 01-714-1195, Xanomeline Low Dose. Panels: ALT (U/L), Bilirubin (umol/L), Adverse events, 7.2 x 4.86 inches
 Arrow at the end of a bar = no end recorded.
 subject | panel | part | text | group | start | end | value | lln | uln | range
 01-714-1195 | ALT (U/L) | value |  |  | -15 | -15 | 28 | nan | 35 | 

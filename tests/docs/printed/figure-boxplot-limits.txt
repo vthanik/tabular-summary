@@ -3,44 +3,44 @@
   Calcium by visit
   Safety population
 
-Calcium (mmol/L), box plot by Visit, 254 subjects, by group: Placebo, Low Dose, High Dose, 9 x 6 inches
+Calcium (mmol/L), box plot by Visit, 254 subjects, by group: Placebo, Xanomeline Low Dose, Xanomeline High Dose, 9 x 6 inches
 Box = first quartile, median and third quartile (empirical distribution function with averaging). Notch = median ± 1.58 times the interquartile range divided by the square root of n, at most to the end of the box. Whiskers = most extreme values within 1.5 times the interquartile range of the box. Circles = values beyond the whiskers. Squares = means.
 panel | group | x | n | mean | q1 | median | q3 | low | high | beyond | y
  | Placebo | Baseline | 86 | 2.3122 | 2.2455 | 2.2954 | 2.3702 | 2.0958 | 2.495 | 1 | nan
  | Placebo | Week 8 | 73 | 2.2903 | 2.2455 | 2.2954 | 2.3453 | 2.1457 | 2.3952 | 3 | nan
  | Placebo | Week 16 | 68 | 2.2943 | 2.2205 | 2.2954 | 2.3203 | 2.0709 | 2.4701 | 3 | nan
  | Placebo | Week 24 | 57 | 2.2613 | 2.1956 | 2.2455 | 2.3453 | 2.1208 | 2.4451 | 0 | nan
- | Low Dose | Baseline | 94 | 2.3039 | 2.2455 | 2.2954 | 2.3702 | 2.0709 | 2.5449 | 2 | nan
- | Low Dose | Week 8 | 60 | 2.2892 | 2.2205 | 2.2704 | 2.3578 | 2.0709 | 2.5449 | 2 | nan
- | Low Dose | Week 16 | 42 | 2.2758 | 2.2205 | 2.2704 | 2.3203 | 2.1208 | 2.3952 | 4 | nan
- | Low Dose | Week 24 | 27 | 2.2926 | 2.2205 | 2.2704 | 2.3453 | 2.0709 | 2.52 | 1 | nan
- | High Dose | Baseline | 72 | 2.2992 | 2.2455 | 2.3079 | 2.3578 | 2.1208 | 2.4701 | 3 | nan
- | High Dose | Week 8 | 56 | 2.2865 | 2.2081 | 2.2829 | 2.3453 | 2.0958 | 2.495 | 1 | nan
- | High Dose | Week 16 | 37 | 2.2799 | 2.2205 | 2.2954 | 2.3702 | 1.996 | 2.495 | 0 | nan
- | High Dose | Week 24 | 30 | 2.2555 | 2.1956 | 2.2455 | 2.3203 | 2.0459 | 2.495 | 0 | nan
+ | Xanomeline Low Dose | Baseline | 94 | 2.3039 | 2.2455 | 2.2954 | 2.3702 | 2.0709 | 2.5449 | 2 | nan
+ | Xanomeline Low Dose | Week 8 | 60 | 2.2892 | 2.2205 | 2.2704 | 2.3578 | 2.0709 | 2.5449 | 2 | nan
+ | Xanomeline Low Dose | Week 16 | 42 | 2.2758 | 2.2205 | 2.2704 | 2.3203 | 2.1208 | 2.3952 | 4 | nan
+ | Xanomeline Low Dose | Week 24 | 27 | 2.2926 | 2.2205 | 2.2704 | 2.3453 | 2.0709 | 2.52 | 1 | nan
+ | Xanomeline High Dose | Baseline | 72 | 2.2992 | 2.2455 | 2.3079 | 2.3578 | 2.1208 | 2.4701 | 3 | nan
+ | Xanomeline High Dose | Week 8 | 56 | 2.2865 | 2.2081 | 2.2829 | 2.3453 | 2.0958 | 2.495 | 1 | nan
+ | Xanomeline High Dose | Week 16 | 37 | 2.2799 | 2.2205 | 2.2954 | 2.3702 | 1.996 | 2.495 | 0 | nan
+ | Xanomeline High Dose | Week 24 | 30 | 2.2555 | 2.1956 | 2.2455 | 2.3203 | 2.0459 | 2.495 | 0 | nan
  | Placebo | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.6197
  | Placebo | Week 16 | nan | nan | nan | nan | nan | nan | nan | nan | 2.6447
- | Low Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.6197
- | Low Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.6197
- | Low Dose | Week 8 | nan | nan | nan | nan | nan | nan | nan | nan | 2.6447
- | Low Dose | Week 16 | nan | nan | nan | nan | nan | nan | nan | nan | 2.5948
- | High Dose | Week 8 | nan | nan | nan | nan | nan | nan | nan | nan | 2.7195
+ | Xanomeline Low Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.6197
+ | Xanomeline Low Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.6197
+ | Xanomeline Low Dose | Week 8 | nan | nan | nan | nan | nan | nan | nan | nan | 2.6447
+ | Xanomeline Low Dose | Week 16 | nan | nan | nan | nan | nan | nan | nan | nan | 2.5948
+ | Xanomeline High Dose | Week 8 | nan | nan | nan | nan | nan | nan | nan | nan | 2.7195
  | Placebo | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
  | Placebo | Week 8 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0459
  | Placebo | Week 16 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
  | Placebo | Week 16 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0709
- | Low Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.0709
- | Low Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.0709
- | Low Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
- | Low Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
- | Low Dose | Week 8 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0709
- | Low Dose | Week 16 | nan | nan | nan | nan | nan | nan | nan | nan | 1.996
- | Low Dose | Week 24 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0709
- | Low Dose | Week 24 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
- | High Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.0709
- | High Dose | Week 8 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
- | High Dose | Week 8 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
- | High Dose | Week 16 | nan | nan | nan | nan | nan | nan | nan | nan | 1.996
- | High Dose | Week 16 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0459
- | High Dose | Week 24 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
- | High Dose | Week 24 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0459
+ | Xanomeline Low Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.0709
+ | Xanomeline Low Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.0709
+ | Xanomeline Low Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
+ | Xanomeline Low Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
+ | Xanomeline Low Dose | Week 8 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0709
+ | Xanomeline Low Dose | Week 16 | nan | nan | nan | nan | nan | nan | nan | nan | 1.996
+ | Xanomeline Low Dose | Week 24 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0709
+ | Xanomeline Low Dose | Week 24 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
+ | Xanomeline High Dose | Baseline | nan | nan | nan | nan | nan | nan | nan | nan | 2.0709
+ | Xanomeline High Dose | Week 8 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
+ | Xanomeline High Dose | Week 8 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
+ | Xanomeline High Dose | Week 16 | nan | nan | nan | nan | nan | nan | nan | nan | 1.996
+ | Xanomeline High Dose | Week 16 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0459
+ | Xanomeline High Dose | Week 24 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0958
+ | Xanomeline High Dose | Week 24 | nan | nan | nan | nan | nan | nan | nan | nan | 2.0459

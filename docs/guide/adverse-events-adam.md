@@ -22,7 +22,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AEBODSYS": "System organ class", "AEDECOD": "Preferred term"},
 )
 ```
@@ -99,7 +99,7 @@ lowest to the highest. `levels` gives them their text in the table.
 `explain` says how a cell was calculated. Name its row and its column:
 
 ```python
-cell = terms.explain("Application site pruritus", "High Dose")
+cell = terms.explain("Application site pruritus", "Xanomeline High Dose")
 cell
 ```
 

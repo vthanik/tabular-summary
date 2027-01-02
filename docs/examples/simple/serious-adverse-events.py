@@ -4,7 +4,7 @@ import tabsummary as ts
 
 adsl = pd.read_csv("data/cancer_adsl.csv")
 adae = pd.read_csv("data/cancer_adae.csv")
-safety = ts.subject_data(adsl, id="USUBJID", by="TRT01P")
+safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
 
 # The conditions of the four rows with events
 events = {

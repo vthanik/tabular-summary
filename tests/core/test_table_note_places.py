@@ -83,7 +83,9 @@ def test_the_100_percent_is_what_the_note_says() -> None:
     for name in SOC:
         own = TEAE[TEAE["AEBODSYS"] == name].drop_duplicates("USUBJID")
         count = own["USUBJID"].map(arm).value_counts()
-        want = [f"{count[x]}/{count[x]}" for x in ("Placebo", "Low Dose", "High Dose")]
+        want = [f"{count[x]}/{count[x]}" for x in (
+            "Placebo", "Xanomeline Low Dose", "Xanomeline High Dose",
+        )]
         assert row(page, SHORT[name]) == want
 
 
@@ -159,7 +161,9 @@ def test_a_section_that_per_subject_chooses_does_not_divide_the_100_percent() ->
     data = TEAE[TEAE["AEBODSYS"].isin(SOC)].drop_duplicates("USUBJID")
     arms = data["USUBJID"].map(ADSL.set_index("USUBJID")["TRT01A"]).value_counts()
     found = [int(x.split("/")[1].split()[0]) for x in row(only_page(table), "MILD")]
-    assert found == [arms[x] for x in ("Placebo", "Low Dose", "High Dose")]
+    assert found == [arms[x] for x in (
+        "Placebo", "Xanomeline Low Dose", "Xanomeline High Dose",
+    )]
 
 
 def test_explain_names_the_section_of_an_n() -> None:

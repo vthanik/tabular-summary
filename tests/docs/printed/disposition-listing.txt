@@ -18,7 +18,7 @@ Placebo
   01-716-1044  Maintenance  Withdrawal by subject  Moved away
   01-718-1355  Follow-up    Withdrawal by subject  Other treatment
 
-Low Dose
+Xanomeline Low Dose
   01-701-1111  Maintenance  Withdrawal by subject  Other treatment
   01-701-1115  Titration    Withdrawal by subject  Burden of the procedures
   01-701-1324  Follow-up    Withdrawal by subject  Moved away
@@ -34,7 +34,7 @@ Low Dose
   01-716-1157  Follow-up    Withdrawal by subject  Burden of the procedures
   01-718-1066  Titration    Physician decision     Not recorded
 
-High Dose
+Xanomeline High Dose
   01-703-1295  Follow-up    Withdrawal by subject  Moved away
   01-703-1335  Follow-up    Withdrawal by subject  Other treatment
   01-704-1008  Follow-up    Withdrawal by subject  Other treatment

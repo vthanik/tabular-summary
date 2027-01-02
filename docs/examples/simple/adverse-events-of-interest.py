@@ -5,7 +5,7 @@ import tabsummary as ts
 # The data: one row for each subject in adsl, one row for each event in adae
 adsl = pd.read_csv("data/cancer_adsl.csv")
 adae = pd.read_csv("data/cancer_adae.csv")
-safety = ts.subject_data(adsl, id="USUBJID", by="TRT01P")
+safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
 
 # The order of the rows. The last outcome is the worst one.
 outcomes = [

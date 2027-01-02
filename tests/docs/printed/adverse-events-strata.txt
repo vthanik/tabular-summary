@@ -3,7 +3,7 @@
                                Safety population
 ───────────────────────────────────────────────────────────────────────────────
                                     New drug   Chemotherapy       New drug
-                                     (N=80)       (N=80)     minus Chemotherapy
+                                      N=80         N=80      minus Chemotherapy
 Preferred term                        n (%)       n (%)           (95% CI)
 ───────────────────────────────────────────────────────────────────────────────
 Any adverse event                   75 (93.8)   71 (88.8)     5.4 ( -3.3, 14.2)

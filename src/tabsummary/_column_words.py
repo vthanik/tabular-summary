@@ -40,17 +40,29 @@ def _made(columns: Sequence[Column], names: Sequence[str]) -> Made:
         for word in dict.fromkeys(column.said):
             made.setdefault(word, []).append((name, column.whom))
     of_user = {x for one in columns for x in _parts(one) if x not in one.said}
-    return {word: own for word, own in made.items() if word not in of_user}
+    made = {word: own for word, own in made.items() if word not in of_user}
+    # "Drug" below "Narrow" and below "Broad": its label names it in each block.
+    taken = {*made, *names, *(x for one in columns for x in _parts(one)[:-1])}
+    for name, column in zip(names, columns, strict=True):
+        label = _parts(column)[-1:]
+        if len(_parts(column)) > 1 and label[0] not in taken:
+            made.setdefault(label[0], []).append((name, ""))
+    return made
 
 
 def with_names(
-    steps: Iterable[Any], columns: Sequence[Column], names: Sequence[str] = ()
-) -> list[Step]:
-    """The steps of the user with the name of each column in place of its word."""
+    steps: Iterable[Any], columns: Sequence[Column], names: Sequence[str] = (),
+    top: Mapping[str, str] | None = None,
+) -> list[Step]:  # fmt: skip
+    """The steps of the user with the name of each column in place of its word.
+
+    ``top``: the header over all values, for each column that stands below it.
+    """
+    top = top or {}
     names = names or [*map(name_of, columns)]
     made = _made(columns, names)
     over: Above = {
-        name: [(one, one) for one in _parts(column)[:-1]]
+        name: [(one, one) for one in (top.get(name), *_parts(column)[:-1]) if one]
         for name, column in zip(names, columns, strict=True)
     }
     out: list[Step] = []
@@ -62,7 +74,14 @@ def with_names(
             out.append((name, args, words))
             continue
         said = args[0] if args else words.get("headers")
+        tops = {
+            name: heads[0][1]
+            for name, heads in over.items()
+            if heads and heads[0][0] == top.get(name)
+        }
         rest = _named(_with_columns(said, over, made), made)
+        if tops and isinstance(said, Mapping):
+            rest = _below_top(rest, over, tops, top)
         above = _above(said, over, made)
         if above:
             rest = {k: v for k, v in rest.items() if k not in above}
@@ -158,6 +177,30 @@ def _with_columns(said: Any, over: Above, made: Made) -> Any:
         return out
 
     return {key: read(new, [(key, key)]) for key, new in said.items()}
+
+
+def _below_top(
+    said: Mapping[str, Any], over: Above, tops: Mapping[str, str],
+    top: Mapping[str, str],
+) -> dict[str, Any]:  # fmt: skip
+    """``{"Both": ["Drug", "Placebo"]}``: "Both" stands below the header over all.
+
+    ``tops``: the text of this header, for each column that stands below it now.
+    """
+    out: dict[str, Any] = {}
+    for key, new in said.items():
+        own = [] if isinstance(new, str) else [*_keys({key: new})]
+        texts = {tops.get(name) for name in own}
+        text = texts.pop() if len(texts) == 1 else None
+        beside = out.get(text or "", {})
+        if text is None or key in (text, top[own[0]]) or isinstance(beside, list):
+            out[key] = new
+            continue
+        if not isinstance(beside, str):  # its new text is for all its columns
+            out[text] = {**beside, key: new}
+        for name in own:
+            over[name] = [(top[name], text), *over[name]]
+    return out
 
 
 def _heads(over: Above) -> list[str]:

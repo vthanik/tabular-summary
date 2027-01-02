@@ -6,13 +6,17 @@ import tabsummary as ts
 adsl = pd.read_csv("data/cancer_adsl.csv")
 adae = pd.read_csv("data/cancer_adae.csv")
 safety = ts.subject_data(
-    adsl, id="USUBJID", by="TRT01P", labels={"TRT01P": "Treatment"}
+    adsl,
+    id="USUBJID",
+    by="TRT01A",
+    where={"SAFFL": "Y"},
+    labels={"TRT01A": "Treatment"},
 )
 
 # What stands where
 table = safety.table(
     adae,
-    pages="TRT01P",  # one page for each treatment
+    pages="TRT01A",  # one page for each treatment
     columns="AETOXGR",  # one column for each grade
     per_subject={"AETOXGR": "highest"},
     levels={

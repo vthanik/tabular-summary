@@ -9,7 +9,7 @@ import pandas as pd
 import tabsummary as ts
 
 adsl = pd.read_csv("data/adsl.csv")
-arms = ["Placebo", "Low Dose", "High Dose"]
+arms = ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]
 randomized = ts.subject_data(
     adsl, id="USUBJID", by="TRT01P", where={"RANDFL": "Y"}, levels={"TRT01P": arms}
 )

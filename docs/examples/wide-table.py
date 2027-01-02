@@ -26,7 +26,9 @@ safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
     )
     .add_count(rows="Any adverse event")
     .add_count("AEDECOD", inside="AEBODSYS", at_least="10%", sort="frequency")
-    .page_breaks(column_groups=[["Placebo"], ["Low Dose"], ["High Dose"]])
+    .page_breaks(
+        column_groups=[["Placebo"], ["Xanomeline Low Dose"], ["Xanomeline High Dose"]]
+    )
     .page_header(right="Page {page} of {pages}")
     .title(
         "Table 14.3.1.11", "Frequent adverse events by severity", "Safety population"

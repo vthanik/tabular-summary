@@ -54,7 +54,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AEDECOD": "Preferred term", "AVISIT": "Visit"},
 )
 ```
@@ -150,7 +150,7 @@ order = {"Low": "LOW", "Normal": "NORMAL", "High": "HIGH"}
 (
     safety.table(labels={"WEIGHTBL": "Weight (kg)"})
     .add_summary("WEIGHTBL", stats="mean (sd)")
-    .add_comparison("difference (ci)", "p-value", reference="Placebo", groups="High Dose")
+    .add_comparison("difference (ci)", "p-value", reference="Placebo", groups="Xanomeline High Dose")
 )
 ```
 
@@ -428,7 +428,7 @@ Study population and efficacy are sections of the study report, not classes of t
 Make one `subject_data` for each population and give it a clear name:
 
 ```python
-arms = ["Placebo", "Low Dose", "High Dose"]
+arms = ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]
 safety = ts.subject_data(
     adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"}, levels={"TRT01A": arms}
 )
@@ -461,9 +461,12 @@ observational studies. Both start with the participants, then the results.
 | | By group, with missing values, tests and standardized differences | [Table 1 by group](../examples/table-one-by-group.md) | `add_all`, `add_missing`, `add_comparison` |
 | | The same table in a journal layout | [Table 1 in a journal layout](../examples/table-one-journal.md) | `add_summary`, `add_count`, `add_comparison`, `theme` |
 | | Balance between randomized groups | [Standardized differences](../examples/table-one-balance.md) | `add_summary`, `add_count`, `add_comparison` |
+| | With all participants in a column, medians and p-values | [Characteristics of two treatment groups](../examples/trial-characteristics.md) | `add_summary`, `add_count`, `add_comparison` |
 | | A few rows of the data, as they are | [First rows of the data](../examples/first-rows.md) | `tr.Report`, `cells`, `theme` |
 | Comparing groups | Mean ± SD of several groups | [Means of three groups](../examples/means-groups.md) | `add_summary`, `add_comparison` |
 | | Means at several times, with a p-value for each | [Means of four groups on several days](../examples/means-by-day.md) | `add_summary`, `add_comparison`, `row_groups` |
+| | Differences with their confidence intervals | [Difference between two treatments](../examples/trial-difference.md) | `add_comparison` |
+| | Two variables against each other | [Cross table of two variables](../examples/trial-cross.md) | `add_count`, `add_comparison` |
 | | Frequency of the outcome by characteristic | [With and without the outcome](../examples/by-outcome.md) | `add_summary`, `add_count`, `add_comparison` |
 | | Measurements before and after treatment | [Before and after therapy](../examples/before-after.md) | `add_summary`, `add_comparison` |
 | | Correlation between measurements | [Correlation matrix](../examples/correlations.md) | `ts.correlations` |
@@ -472,8 +475,10 @@ observational studies. Both start with the participants, then the results.
 | | Adverse events by treatment | [Adverse events compared with placebo](../examples/adverse-events-difference.md) | `add_count`, `add_comparison` |
 | | Treatment effect in subgroups | [Survival by subgroup](../examples/subgroups.md) | `add_survival`, `add_comparison`, `subgroups` |
 | Regression | Predictors of a binary outcome | [Logistic regression](../examples/factors-yes-no.md) | `add_model` |
+| | Crude beside adjusted, with the intervals of R | [Predictors of tumor response](../examples/trial-response.md) | `add_model` |
 | | Several models in one table | [Three linear models beside each other](../examples/models-beside.md) | `add_model` |
 | Survival | Time to an event | [Survival by sex](../examples/survival-article.md) | `add_survival`, `add_comparison` |
+| | Survival at some times, by treatment | [Survival at 12 and 24 months](../examples/trial-survival.md) | `add_survival`, `add_comparison` |
 | | Predictors of survival | [Predictors of death](../examples/factors-survival.md) | `add_model` |
 | Diagnosis | Accuracy of a diagnostic test | [Sensitivity and specificity](../examples/diagnosis.md) | `add_numbers` |
 | Reviews | One row per study | [Studies in a review](../examples/review-studies.md) | `add_numbers` |
@@ -481,6 +486,9 @@ observational studies. Both start with the participants, then the results.
 Data for an article seldom have an `adsl` file or a `SAFFL` variable. Use the names of your own
 variables, for example `ts.table(patients, id="patient", columns="group").add_summary("age")`. If each row is one
 person and there is no variable with a number for the person, write `one_row_per_subject=True`.
+
+The rows need not be persons: see [Pizza sales by size](../examples/sales.md) and [Cars by
+country](../examples/cars.md).
 
 ## Common figures
 

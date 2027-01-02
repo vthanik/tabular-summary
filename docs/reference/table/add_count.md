@@ -3,6 +3,9 @@
 A subject counts once in each row, however many records it has. The same step counts the values of a variable of
 the subjects, such as the sex, and the terms of records, such as adverse events.
 
+Without a variable, it counts the unique subjects in the data: `add_count(rows="Any adverse event")` is the number of
+different `USUBJID` in `adae`. [See the example](#without-a-variable-the-number-of-unique-subjects).
+
 ## See also
 
 | | |
@@ -137,8 +140,8 @@ the subjects, such as the sex, and the terms of records, such as adverse events.
     - A percentage, for example `at_least="5%"`.
     - A number of subjects, for example `at_least=10`.
     - A function that gets a row and returns `True` or `False`, for example
-      `at_least=lambda row: row.percent["High Dose"] >= 10`. A row has `row.label`, `row.n["High Dose"]` and
-      `row.percent["High Dose"]`.
+      `at_least=lambda row: row.percent["Xanomeline High Dose"] >= 10`. A row has `row.label`, `row.n["Xanomeline High Dose"]` and
+      `row.percent["Xanomeline High Dose"]`.
 
     With `inside`, the limit applies to the innermost rows, the terms. A class prints if one of its terms does, and still counts
     all of its subjects. **A class above the limit is missing if each of its terms is below it.** A total takes
@@ -172,7 +175,7 @@ the subjects, such as the sex, and the terms of records, such as adverse events.
     which is alphabetical for most texts.
 
 `sort_by`
-:   The name of one treatment, for example `sort_by="High Dose"`: the most frequent there first. With `inside`, the
+:   The name of one treatment, for example `sort_by="Xanomeline High Dose"`: the most frequent there first. With `inside`, the
     classes are sorted by this treatment too. Write it in place of `sort`, not beside it.
 
 `data`
@@ -220,9 +223,10 @@ Each value of the variable gets a row. Two variables stand below each other:
 safety.table(labels={"SEX": "Sex", "RACE": "Race"}).add_count("SEX", "RACE")
 ```
 
-### `rows=`: rows that you write
+### Without a variable: the number of unique subjects
 
-The text is what prints. The row counts each subject with at least one adverse event:
+Name no variable, and write only the text of the row. The row then counts the unique values of `id` in the data of the
+table, here the different `USUBJID` in `adae` after `where`. A subject with five events counts once:
 
 ```python
 after_dose = safety.table(
@@ -243,6 +247,18 @@ The same numbers in pandas, where the treatment comes from `adsl`:
 by_hand = adae[adae["TRTEMFL"] == "Y"].merge(adsl[["USUBJID", "TRT01A"]], on="USUBJID")
 by_hand.groupby("TRT01A")["USUBJID"].nunique()
 ```
+
+The text has no influence on the number: "Any adverse event" and "Subjects in the data" count the same. What counts is
+the data frame that you give to `table()`:
+
+| Write | The row counts |
+|---|---|
+| `safety.table().add_count(rows="Subjects")` | All subjects, so it is N |
+| `safety.table(adae).add_count(rows="Any adverse event")` | Subjects with at least one record in `adae` |
+| `safety.table(adae).add_count(rows="Severe", where={"AESEV": "SEVERE"})` | Subjects with at least one severe record |
+| `safety.table(adae).add_count(rows="Events", stats="events")` | Records, not subjects |
+
+### `rows=`: several rows that you write
 
 For several rows, write a dictionary. Behind each text stands its condition, and `{}` counts all records:
 
@@ -472,7 +488,9 @@ events.add_count("AEDECOD", at_least="12%")
 For another rule, write a function. It gets one row and says if the row stays. This one looks at one treatment only:
 
 ```python
-events.add_count("AEDECOD", at_least=lambda row: row.percent["High Dose"] >= 15)
+events.add_count(
+    "AEDECOD", at_least=lambda row: row.percent["Xanomeline High Dose"] >= 15
+)
 ```
 
 ### `sort=` and `sort_by=`: the order of the rows
@@ -501,7 +519,7 @@ events.add_count("AEDECOD", inside="AEBODSYS", at_least="12%", sort="alphabetica
 The name of a treatment sorts by this treatment alone:
 
 ```python
-events.add_count("AEDECOD", at_least="12%", sort_by="High Dose")
+events.add_count("AEDECOD", at_least="12%", sort_by="Xanomeline High Dose")
 ```
 
 ### `top=`: the most frequent values

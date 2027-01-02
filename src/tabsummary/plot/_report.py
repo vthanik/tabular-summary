@@ -6,11 +6,12 @@ import math
 from collections.abc import Iterator, Sequence
 from dataclasses import replace
 from inspect import signature
-from typing import Any
+from typing import Any, Literal
 
 from .._abbreviations import HEADS, read_line
 from .._errors import InputError
 from ._layout import Page, TooSmall, arrange
+from ._measure import FONTS
 from ._pages import OF_ROWS, title_lines
 from ._theme import SERIF
 
@@ -181,15 +182,23 @@ def _fits(figure: Any, width: float, height: float) -> bool:
     return True
 
 
-def _journal(looks: Any) -> Any:
+def base_of(looks: Any) -> Literal["journal", "fda"] | None:
+    """The theme that the figure starts from, if it is not the usual one."""
+    title = looks.words("title")
+    return "journal" if title.get("below") else "fda" if title.get("in_line") else None
+
+
+def page_theme(looks: Any) -> Any:
     """The theme of the page. The title outside the plot has the font of the plot."""
     from tabreport import Theme
 
     said = {word for say in looks.says if say.part == "font" for word in say.words}
     font = looks.base()
-    name = font.names[0] if font.names[0] != SERIF[0] else None
+    base = base_of(looks) or "clinical"
+    usual = (SERIF if base == "journal" else FONTS)[0]
+    name = font.names[0] if font.names[0] != usual else None
     size = font.size if "fontsize" in said else None
-    return Theme("journal").font(name, fontsize=size) if name or size else "journal"
+    return Theme(base).font(name, fontsize=size) if name or size else base
 
 
 def told(figure: Any) -> dict[str, Any]:
@@ -202,8 +211,8 @@ def told(figure: Any) -> dict[str, Any]:
     looks, drawing = figure._looks(), Drawing(figure)
     title = title_lines(looks.words("title").get("lines", ()), figure._spec)
     said: dict[str, Any] = {"data": drawing, "alt": figure.alt}
-    if looks.words("title").get("below"):
-        said["theme"] = _journal(looks)
+    if base_of(looks):
+        said["theme"] = page_theme(looks)
     if title and looks.visible("title"):
         said["title"] = title
     if looks.visible("add_footnote"):
@@ -222,6 +231,6 @@ def below_it(said: dict[str, Any], theme: Any, looks: Any) -> dict[str, Any]:
     """With the theme of the study, which lies below that of the figure."""
     if theme is None:
         return said
-    if theme.base == "journal" and not looks.words("title").get("below"):
+    if theme.base != "clinical" and not base_of(looks):
         said["theme"] = "clinical"  # the figure has left that of the study
     return {**said, "steps": [("theme", (), {"theme": theme})]}

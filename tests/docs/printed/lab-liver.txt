@@ -1,31 +1,30 @@
-                             Table 14.3.4.10
-                       Liver tests above the limits
-                            Safety population
-──────────────────────────────────────────────────────────────────────────
-                            Placebo     Low Dose   High Dose      Total
-                             (N=86)      (N=96)      (N=72)      (N=254)
-                            n/N (%)     n/N (%)     n/N (%)      n/N (%)
-──────────────────────────────────────────────────────────────────────────
+                                       Table 14.3.4.10
+                                Liver tests above the limits
+                                      Safety population
+─────────────────────────────────────────────────────────────────────────────────────────────
+                            Placebo    Xanomeline Low Dose  Xanomeline High Dose     Total
+                              N=86            N=96                  N=72             N=254
+                            n/N (%)          n/N (%)              n/N (%)           n/N (%)
+─────────────────────────────────────────────────────────────────────────────────────────────
 ALT or AST
-  Above 3 x ULN            2/84 (2.4)  1/91 (1.1)  1/72 (1.4)  4/247 (1.6)
-  Above 5 x ULN            0/84        0/91        0/72        0/247
-  Above 10 x ULN           0/84        0/91        0/72        0/247
-  Above 20 x ULN           0/84        0/91        0/72        0/247
+  Above 3 x ULN            2/84 (2.4)      1/91 (1.1)            1/72 (1.4)       4/247 (1.6)
+  Above 5 x ULN            0/84            0/91                  0/72             0/247
+  Above 10 x ULN           0/84            0/91                  0/72             0/247
+  Above 20 x ULN           0/84            0/91                  0/72             0/247
 
 Bilirubin
-  Above 1.5 x ULN          1/84 (1.2)  1/90 (1.1)  3/72 (4.2)  5/246 (2.0)
-  Above 2 x ULN            1/84 (1.2)  0/90        1/72 (1.4)  2/246 (0.8)
+  Above 1.5 x ULN          1/84 (1.2)      1/90 (1.1)            3/72 (4.2)       5/246 (2.0)
+  Above 2 x ULN            1/84 (1.2)      0/90                  1/72 (1.4)       2/246 (0.8)
 
 Alkaline phosphatase
-  Above 1.5 x ULN          3/84 (3.6)  1/91 (1.1)  1/72 (1.4)  5/247 (2.0)
+  Above 1.5 x ULN          3/84 (3.6)      1/91 (1.1)            1/72 (1.4)       5/247 (2.0)
 
 ALT or AST, and bilirubin within one day
-  Above 3 x and 1.5 x ULN  1/84 (1.2)  0/90        0/72        1/246 (0.4)
-  Above 3 x and 2 x ULN    1/84 (1.2)  0/90        0/72        1/246 (0.4)
-──────────────────────────────────────────────────────────────────────────
-ALT or AST, Bilirubin and Alkaline phosphatase: 100 % is the subjects with
-a record for the label above the rows.
-ALT or AST, and bilirubin within one day: 100 % is the subjects with a
-record.
+  Above 3 x and 1.5 x ULN  1/84 (1.2)      0/90                  0/72             1/246 (0.4)
+  Above 3 x and 2 x ULN    1/84 (1.2)      0/90                  0/72             1/246 (0.4)
+─────────────────────────────────────────────────────────────────────────────────────────────
+ALT or AST, Bilirubin and Alkaline phosphatase: 100 % is the subjects with a record for the
+label above the rows.
+ALT or AST, and bilirubin within one day: 100 % is the subjects with a record.
 Only values after baseline are used.
 Abbreviation: ULN, upper limit of normal.

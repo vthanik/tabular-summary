@@ -5,9 +5,9 @@
 
 figure plot, 7.2 x 3.67 inches
 panel | group | x | y | low | high
- | Low Dose | 8 | 7.8693 | 3.3854 | 12.353
- | Low Dose | 16 | 7.8933 | 2.7005 | 13.086
- | Low Dose | 24 | 3.3884 | -2.4062 | 9.183
- | High Dose | 8 | 10.982 | 6.4113 | 15.552
- | High Dose | 16 | 6.8962 | 1.4844 | 12.308
- | High Dose | 24 | 0.72136 | -4.9236 | 6.3663
+ | Xanomeline Low Dose | 8 | 7.8693 | 3.3854 | 12.353
+ | Xanomeline Low Dose | 16 | 7.8933 | 2.7005 | 13.086
+ | Xanomeline Low Dose | 24 | 3.3884 | -2.4062 | 9.183
+ | Xanomeline High Dose | 8 | 10.982 | 6.4113 | 15.552
+ | Xanomeline High Dose | 16 | 6.8962 | 1.4844 | 12.308
+ | Xanomeline High Dose | 24 | 0.72136 | -4.9236 | 6.3663

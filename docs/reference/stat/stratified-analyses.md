@@ -194,7 +194,7 @@ ts.stat.mantel_fleiss(events, denominator)
 The duration of treatment, compared within women and within men:
 
 ```python
-high = adsl.query("TRT01A == 'High Dose'")
+high = adsl.query("TRT01A == 'Xanomeline High Dose'")
 placebo = adsl.query("TRT01A == 'Placebo'")
 ts.stat.van_elteren(high["TRTDURD"], placebo["TRTDURD"], high["SEX"], placebo["SEX"])
 ```

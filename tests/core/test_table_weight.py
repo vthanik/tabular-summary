@@ -49,7 +49,7 @@ def test_every_number_is_that_of_the_repeated_rows() -> None:
     assert rows(steps(made(COUNTS, weight="count"))) == rows(steps(made(LONG)))
     shown = only_page(made(COUNTS, weight="count").add_count("sex"))
     size = [COUNTS[COUNTS.arm == arm]["count"].sum() for arm in "AB"]
-    assert all(f"(N={n})" in str(shown.columns) for n in size)
+    assert all(f"N={n}" in str(shown.columns) for n in size)
 
 
 def test_by_hand() -> None:

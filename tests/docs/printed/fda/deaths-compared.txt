@@ -1,0 +1,18 @@
+Table 8. Deaths, safety population
+─────────────────────────────────────────────────────────────────────────────────────
+                                          New drug  Chemotherapy
+                                              N=80          N=80      Risk difference
+Deaths                                       n (%)         n (%)           % (95% CI)
+─────────────────────────────────────────────────────────────────────────────────────
+All deaths                               24 (30.0)     40 (50.0)  -20.0 (-33.9, -4.8)
+  Adverse event                            1 (1.3)       3 (3.8)     -2.5 (-9.3, 3.5)
+  Disease under study                    23 (28.8)     37 (46.3)  -17.5 (-31.4, -2.5)
+─────────────────────────────────────────────────────────────────────────────────────
+Adverse events with an outcome of death    1 (1.3)       3 (3.8)     -2.5 (-9.3, 3.5)
+  Alanine aminotransferase increased             0       1 (1.3)     -1.3 (-6.7, 3.4)
+  Diarrhoea                                      0       1 (1.3)     -1.3 (-6.7, 3.4)
+  Neutropenia                              1 (1.3)             0      1.3 (-3.4, 6.7)
+  Pyrexia                                        0       1 (1.3)     -1.3 (-6.7, 3.4)
+─────────────────────────────────────────────────────────────────────────────────────
+Difference in proportions (percentage points): Newcombe interval.
+Source: ADSL and ADAE.

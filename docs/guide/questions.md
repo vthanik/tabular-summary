@@ -117,6 +117,17 @@ safety.table(adae).add_count("AEDECOD", inside="AEBODSYS", at_least="15%")
 
 [Adverse events](events.md)
 
+## How do I count the subjects who are in my data at all?
+
+Name no variable, and write the text of the row in `rows`. `add_count` then counts the unique values of `id` in the
+data, so each subject once, however many rows they have:
+
+```python
+safety.table(adae).add_count(rows="Any adverse event")
+```
+
+For the number of rows, write `stats="events"`. [More about it](../reference/table/add_count.md#without-a-variable-the-number-of-unique-subjects)
+
 ## How do I add a column for all subjects?
 
 ```python
@@ -147,6 +158,31 @@ figure:
 import tabreport as tr
 
 safety.plot.boxplot("BMIBL").y_axis(label=tr.markdown("BMI (kg/m^2^)"))
+```
+
+## How do I print an incomplete date, such as DEC2004?
+
+`.formats(dates="%d%b%Y")` prints complete dates. An incomplete date is text in the data: `2004-12` if the day is
+unknown, `2008---10` if the month is unknown. The package does not change text, because a guess could be wrong. This
+function makes the text that listings often show:
+
+```python
+from datetime import date
+
+
+def print_date(text):
+    year, month, day = (text + "--").split("-", 2)
+    if month.isdigit():
+        month = f"{date(2000, int(month), 1):%b}".upper()
+    day = day.strip("-")
+    return f"{day}{month or ('UNK' if day else '')}{year}"
+
+
+visits = pd.DataFrame(
+    {"patient": [1, 2, 3, 4], "start": ["2004-12-01", "2004-12", "2008---10", "2008"]}
+)
+visits["printed"] = visits["start"].map(print_date)
+ts.subject_data(visits, id="patient").listing(visits, columns=["start", "printed"])
 ```
 
 ## Does the package work with Polars?

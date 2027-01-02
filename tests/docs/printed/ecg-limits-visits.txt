@@ -1,42 +1,41 @@
-                                         Table 14.3.5.10
-                                QTcF: new values above the limits
-                                        Safety population
-─────────────────────────────────────────────────────────────────────────────────────────────────
-                           Placebo     Low Dose     High Dose       Low Dose         High Dose
-Visit                       (N=86)      (N=96)        (N=72)     against Placebo  against Placebo
-  Limit                    n/N (%)      n/N (%)      n/N (%)         p-value          p-value
-─────────────────────────────────────────────────────────────────────────────────────────────────
+                                                     Table 14.3.5.10
+                                            QTcF: new values above the limits
+                                                    Safety population
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                           Placebo    Xanomeline Low Dose  Xanomeline High Dose  Xanomeline Low Dose  Xanomeline High Dose
+Visit                        N=86            N=96                  N=72            against Placebo      against Placebo
+  Limit                    n/N (%)          n/N (%)              n/N (%)               p-value              p-value
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Any visit
-  New value above 450 ms  3/68 (4.4)  9/57 (15.8)  10/56 (17.9)       0.037            0.019
-  New value above 480 ms  1/72 (1.4)  3/60 ( 5.0)   0/56              0.329           >0.999
-  New value above 500 ms  0/72        1/60 ( 1.7)   0/56              0.455           NE
-  Increase above 30 ms    5/72 (6.9)  7/60 (11.7)  10/56 (17.9)       0.378            0.094
-  Increase above 60 ms    0/72        2/60 ( 3.3)   0/56              0.205           NE
+  New value above 450 ms  3/68 (4.4)      9/57 (15.8)          10/56 (17.9)             0.037                 0.019
+  New value above 480 ms  1/72 (1.4)      3/60 ( 5.0)           0/56                    0.329                >0.999
+  New value above 500 ms  0/72            1/60 ( 1.7)           0/56                    0.455                NE
+  Increase above 30 ms    5/72 (6.9)      7/60 (11.7)          10/56 (17.9)             0.378                 0.094
+  Increase above 60 ms    0/72            2/60 ( 3.3)           0/56                    0.205                NE
 
 Week 8
-  New value above 450 ms  0/68        5/57 ( 8.8)   9/56 (16.1)       0.018           <0.001
-  New value above 480 ms  0/72        1/60 ( 1.7)   0/56              0.455           NE
-  New value above 500 ms  0/72        0/60          0/56             NE               NE
-  Increase above 30 ms    1/72 (1.4)  4/60 ( 6.7)   7/56 (12.5)       0.176            0.021
-  Increase above 60 ms    0/72        1/60 ( 1.7)   0/56              0.455           NE
+  New value above 450 ms  0/68            5/57 ( 8.8)           9/56 (16.1)             0.018                <0.001
+  New value above 480 ms  0/72            1/60 ( 1.7)           0/56                    0.455                NE
+  New value above 500 ms  0/72            0/60                  0/56                   NE                    NE
+  Increase above 30 ms    1/72 (1.4)      4/60 ( 6.7)           7/56 (12.5)             0.176                 0.021
+  Increase above 60 ms    0/72            1/60 ( 1.7)           0/56                    0.455                NE
 
 Week 16
-  New value above 450 ms  2/64 (3.1)  2/41 ( 4.9)   2/37 ( 5.4)       0.643            0.622
-  New value above 480 ms  0/67        1/42 ( 2.4)   0/37              0.385           NE
-  New value above 500 ms  0/67        1/42 ( 2.4)   0/37              0.385           NE
-  Increase above 30 ms    2/67 (3.0)  1/42 ( 2.4)   2/37 ( 5.4)      >0.999            0.615
-  Increase above 60 ms    0/67        1/42 ( 2.4)   0/37              0.385           NE
+  New value above 450 ms  2/64 (3.1)      2/41 ( 4.9)           2/37 ( 5.4)             0.643                 0.622
+  New value above 480 ms  0/67            1/42 ( 2.4)           0/37                    0.385                NE
+  New value above 500 ms  0/67            1/42 ( 2.4)           0/37                    0.385                NE
+  Increase above 30 ms    2/67 (3.0)      1/42 ( 2.4)           2/37 ( 5.4)            >0.999                 0.615
+  Increase above 60 ms    0/67            1/42 ( 2.4)           0/37                    0.385                NE
 
 Week 24
-  New value above 450 ms  1/55 (1.8)  3/26 (11.5)   1/30 ( 3.3)       0.095           >0.999
-  New value above 480 ms  1/58 (1.7)  1/27 ( 3.7)   0/30              0.537           >0.999
-  New value above 500 ms  0/58        0/27          0/30             NE               NE
-  Increase above 30 ms    2/58 (3.4)  3/27 (11.1)   2/30 ( 6.7)       0.321            0.603
-  Increase above 60 ms    0/58        0/27          0/30             NE               NE
-─────────────────────────────────────────────────────────────────────────────────────────────────
+  New value above 450 ms  1/55 (1.8)      3/26 (11.5)           1/30 ( 3.3)             0.095                >0.999
+  New value above 480 ms  1/58 (1.7)      1/27 ( 3.7)           0/30                    0.537                >0.999
+  New value above 500 ms  0/58            0/27                  0/30                   NE                    NE
+  Increase above 30 ms    2/58 (3.4)      3/27 (11.1)           2/30 ( 6.7)             0.321                 0.603
+  Increase above 60 ms    0/58            0/27                  0/30                   NE                    NE
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 p-value: Fisher exact test.
 Each subject is counted once in each row and can be in more than one row.
-Percentages: 100 % is the subjects with a record of the same Visit and Limit, with or without
-ABOVE: True.
+Percentages: 100 % is the subjects with a record of the same Visit and Limit, with or without ABOVE: True.
 QTcF = QT interval corrected for heart rate by Fridericia's formula.
 Abbreviation: NE, not estimable.

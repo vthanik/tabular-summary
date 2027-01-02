@@ -2,8 +2,8 @@
                         Vital signs: value and change from baseline
                                      Safety population
 ───────────────────────────────────────────────────────────────────────────────────────────
-                     Placebo                   Low Dose                   High Dose
-                     (N=86)                     (N=96)                     (N=72)
+                     Placebo              Xanomeline Low Dose       Xanomeline High Dose
+                      N=86                       N=96                       N=72
             ─────────────────────────  ─────────────────────────  ─────────────────────────
                Value        Change        Value        Change        Value        Change
 Visit        Mean (SD)     Mean (SD)    Mean (SD)     Mean (SD)    Mean (SD)     Mean (SD)

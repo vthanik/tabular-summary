@@ -157,7 +157,7 @@ class SubjectData:
             >>> study.table(events).add_count("term")
             ───────────────────────
                      A         B
-                   (N=2)     (N=1)
+                    N=2       N=1
             term   n (%)     n (%)
             ───────────────────────
             Rash  1 (50.0)  1 (100)
@@ -427,19 +427,19 @@ class SubjectData:
         places = {"columns": columns, "row_groups": row_groups, "pages": pages}
         return listing(self, data, places, where, levels, labels, layout)
 
-    def theme(self, theme: Theme | Literal["clinical", "journal"]) -> Self:
+    def theme(self, theme: Theme | Literal["clinical", "journal", "fda"]) -> Self:
         """Give all tables, listings and figures of the study one look.
 
         Write it once, in place of ``.theme(ours)`` behind each table. What a table
         does not have is skipped, such as the decimals of a mean.
 
         Args:
-            theme: ``"clinical"``, ``"journal"``, or a ``tabreport.Theme`` with your
-                fonts, decimals, footnotes and names of statistics. ``.theme()`` and
-                the other steps of a table or a figure lie on top of it. A figure
-                prints its footnotes too, and its page header only in a report,
-                ``tr.Report(figure)``. A second ``.theme()`` of the study replaces the
-                first one.
+            theme: ``"clinical"``, ``"journal"``, ``"fda"`` (the safety guide of the
+                FDA), or a ``tabreport.Theme`` with your fonts, decimals, footnotes and
+                names of statistics. ``.theme()`` and the other steps of a table or a
+                figure lie on top of it. A figure prints its footnotes too, and its page
+                header only in a report, ``tr.Report(figure)``. A second ``.theme()`` of
+                the study replaces the first one.
 
         Returns:
             The same subjects, with this look.
@@ -457,7 +457,7 @@ class SubjectData:
             >>> study.table().add_summary("age", stats="mean")
             ─────────────────
                    A      B
-                 (N=2)  (N=1)
+                  N=2    N=1
                  Mean   Mean
             ─────────────────
             age  65.50  58.00
@@ -482,9 +482,9 @@ class SubjectData:
         It lies on top of ``.theme()``, in any order of the two.
 
         Args:
-            theme: As in ``.theme(...)`` of a figure: ``"clinical"``, ``"journal"`` or
-                a theme of your own. What a figure itself says lies on top, and its own
-                ``.theme(...)`` takes the place of this one.
+            theme: As in ``.theme(...)`` of a figure: ``"clinical"``, ``"journal"``,
+                ``"fda"`` or a theme of your own. What a figure itself says lies on top,
+                and its own ``.theme(...)`` takes the place of this one.
             colors: A color for each treatment,
                 ``colors={"Placebo": "gray", "Drug": "#1D4E9E"}``. A figure without one
                 of them leaves it out. A treatment that you do not name keeps its color.
@@ -601,7 +601,7 @@ def subject_data(
         >>> subjects.table(effects).add_count("effect")
         ─────────────────────────
                    A         B
-                 (N=2)     (N=1)
+                  N=2       N=1
         effect   n (%)     n (%)
         ─────────────────────────
         Rash    1 (50.0)  1 (100)

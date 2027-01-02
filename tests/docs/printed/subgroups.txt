@@ -4,7 +4,7 @@
 ────────────────────────────────────────────────────────────────────
                                         Hazard ratio
               Chemotherapy  New drug      New drug
-                 (N=80)      (N=80)    / Chemotherapy    Interaction
+                  N=80        N=80     / Chemotherapy    Interaction
 Subgroup        Events/n    Events/n      (95% CI)         p-value
 ────────────────────────────────────────────────────────────────────
 All subjects     40/80       24/80    0.42 (0.25, 0.70)

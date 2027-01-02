@@ -1,15 +1,14 @@
-                           Table 14.3.1.7
-        Adverse events with a restricted population at risk
-                         Safety population
-────────────────────────────────────────────────────────────────────
-                               Placebo      Low Dose     High Dose
-                                (N=86)       (N=96)        (N=72)
-Preferred term                 n/N (%)      n/N (%)       n/N (%)
-────────────────────────────────────────────────────────────────────
-Pruritus                      8/86 (9.3)  21/96 (21.9)  25/72 (34.7)
-Dizziness                     2/86 (2.3)   9/96 ( 9.4)  10/72 (13.9)
-Benign prostatic hyperplasia  1/33 (3.0)   0/41          1/37 ( 2.7)
-────────────────────────────────────────────────────────────────────
-Each subject is counted once in each row and can be in more than one
-row.
+                                  Table 14.3.1.7
+                Adverse events with a restricted population at risk
+                                 Safety population
+───────────────────────────────────────────────────────────────────────────────────
+                               Placebo    Xanomeline Low Dose  Xanomeline High Dose
+                                 N=86            N=96                  N=72
+Preferred term                 n/N (%)          n/N (%)              n/N (%)
+───────────────────────────────────────────────────────────────────────────────────
+Pruritus                      8/86 (9.3)     21/96 (21.9)          25/72 (34.7)
+Dizziness                     2/86 (2.3)      9/96 ( 9.4)          10/72 (13.9)
+Benign prostatic hyperplasia  1/33 (3.0)      0/41                  1/37 ( 2.7)
+───────────────────────────────────────────────────────────────────────────────────
+Each subject is counted once in each row and can be in more than one row.
 Benign prostatic hyperplasia: 100 % is the subjects at risk (SEX: M).

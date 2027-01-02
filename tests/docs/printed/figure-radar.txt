@@ -3,7 +3,7 @@
   Adverse events in at least 10% of the subjects of any treatment
   Safety population
 
-Percent of subjects by AEDECOD, 10 spokes, by group: Placebo, Low Dose, High Dose, 254 subjects, 5.6 x 5.2 inches
+Percent of subjects by AEDECOD, 10 spokes, by group: Placebo, Xanomeline Low Dose, Xanomeline High Dose, 254 subjects, 5.6 x 5.36 inches
 Each subject is counted once on each spoke and can be on more than one spoke.
 Spokes with at least 10% in any group are shown.
 panel | name | group | n | N | percent
@@ -17,23 +17,23 @@ panel | name | group | n | N | percent
  | Diarrhoea | Placebo | 9 | 86 | 10.465
  | Sinus bradycardia | Placebo | 2 | 86 | 2.3256
  | Hyperhidrosis | Placebo | 2 | 86 | 2.3256
- | Pruritus | Low Dose | 21 | 96 | 21.875
- | Application site pruritus | Low Dose | 23 | 96 | 23.958
- | Erythema | Low Dose | 14 | 96 | 14.583
- | Application site erythema | Low Dose | 13 | 96 | 13.542
- | Rash | Low Dose | 13 | 96 | 13.542
- | Application site irritation | Low Dose | 9 | 96 | 9.375
- | Dizziness | Low Dose | 9 | 96 | 9.375
- | Diarrhoea | Low Dose | 5 | 96 | 5.2083
- | Sinus bradycardia | Low Dose | 7 | 96 | 7.2917
- | Hyperhidrosis | Low Dose | 4 | 96 | 4.1667
- | Pruritus | High Dose | 25 | 72 | 34.722
- | Application site pruritus | High Dose | 21 | 72 | 29.167
- | Erythema | High Dose | 14 | 72 | 19.444
- | Application site erythema | High Dose | 14 | 72 | 19.444
- | Rash | High Dose | 8 | 72 | 11.111
- | Application site irritation | High Dose | 9 | 72 | 12.5
- | Dizziness | High Dose | 10 | 72 | 13.889
- | Diarrhoea | High Dose | 3 | 72 | 4.1667
- | Sinus bradycardia | High Dose | 8 | 72 | 11.111
- | Hyperhidrosis | High Dose | 8 | 72 | 11.111
+ | Pruritus | Xanomeline Low Dose | 21 | 96 | 21.875
+ | Application site pruritus | Xanomeline Low Dose | 23 | 96 | 23.958
+ | Erythema | Xanomeline Low Dose | 14 | 96 | 14.583
+ | Application site erythema | Xanomeline Low Dose | 13 | 96 | 13.542
+ | Rash | Xanomeline Low Dose | 13 | 96 | 13.542
+ | Application site irritation | Xanomeline Low Dose | 9 | 96 | 9.375
+ | Dizziness | Xanomeline Low Dose | 9 | 96 | 9.375
+ | Diarrhoea | Xanomeline Low Dose | 5 | 96 | 5.2083
+ | Sinus bradycardia | Xanomeline Low Dose | 7 | 96 | 7.2917
+ | Hyperhidrosis | Xanomeline Low Dose | 4 | 96 | 4.1667
+ | Pruritus | Xanomeline High Dose | 25 | 72 | 34.722
+ | Application site pruritus | Xanomeline High Dose | 21 | 72 | 29.167
+ | Erythema | Xanomeline High Dose | 14 | 72 | 19.444
+ | Application site erythema | Xanomeline High Dose | 14 | 72 | 19.444
+ | Rash | Xanomeline High Dose | 8 | 72 | 11.111
+ | Application site irritation | Xanomeline High Dose | 9 | 72 | 12.5
+ | Dizziness | Xanomeline High Dose | 10 | 72 | 13.889
+ | Diarrhoea | Xanomeline High Dose | 3 | 72 | 4.1667
+ | Sinus bradycardia | Xanomeline High Dose | 8 | 72 | 11.111
+ | Hyperhidrosis | Xanomeline High Dose | 8 | 72 | 11.111

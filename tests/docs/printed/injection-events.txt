@@ -3,7 +3,7 @@
                       Safety population
 ──────────────────────────────────────────────────────────────
                                          Drug        Placebo
-                                       (N=340)       (N=368)
+                                        N=340         N=368
 ──────────────────────────────────────────────────────────────
 Injections and highest grade
   Any event, n (%)                   147 (43.2)    41 (11.1)
@@ -55,7 +55,7 @@ Each injection is counted at the highest level.
                      Safety population
 ────────────────────────────────────────────────────────────
                                         Drug       Placebo
-                                       (N=340)     (N=368)
+                                        N=340       N=368
 ────────────────────────────────────────────────────────────
 Injections and highest grade
   Any event, n (%)                   34 ( 10.0)   9 ( 2.4)

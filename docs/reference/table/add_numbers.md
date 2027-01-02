@@ -91,7 +91,7 @@ Of two variables, the second stands inside the first. A row with an empty reason
 left = pd.DataFrame({
     "status": ["Completed", "Discontinued", "Discontinued", "Discontinued"] * 2,
     "reason": ["", "", "Adverse event", "Other"] * 2,
-    "arm": ["Placebo"] * 4 + ["High Dose"] * 4,
+    "arm": ["Placebo"] * 4 + ["Xanomeline High Dose"] * 4,
     "n": [58, 28, 8, 20, 27, 45, 35, 10],
     "percent": [67.4, 32.6, 9.3, 23.3, 37.5, 62.5, 48.6, 13.9],
 })
@@ -152,7 +152,7 @@ adsl = pd.read_csv("data/adsl.csv")
 safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A")
 exposure = pd.DataFrame({
     "label": "AUC (h*ug/mL), geometric mean",
-    "arm": ["Low Dose", "High Dose"],
+    "arm": ["Xanomeline Low Dose", "Xanomeline High Dose"],
     "auc": [14.2, 28.4],
 })
 (
@@ -188,7 +188,7 @@ adlb = pd.read_csv("data/adlb.csv")
 at_visits = pd.DataFrame({
     "label": "AUC (h*ug/mL), geometric mean",
     "AVISIT": ["Week 8", "Week 8", "Week 24", "Week 24"],
-    "arm": ["Low Dose", "High Dose"] * 2,
+    "arm": ["Xanomeline Low Dose", "Xanomeline High Dose"] * 2,
     "auc": [9.8, 20.1, 14.2, 28.4],
 })
 (

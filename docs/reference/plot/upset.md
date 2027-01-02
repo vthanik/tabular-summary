@@ -190,7 +190,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 groups = safety.plot.upset(adae, symptoms, where={"TRTEMFL": "Y"}, top=10)
 groups.group("Placebo", color="#c9ced6").legend("top")

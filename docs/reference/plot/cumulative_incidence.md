@@ -190,7 +190,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 reasons = [*adsl["DCSREAS"].dropna().unique()]
 other = [reason for reason in reasons if reason != "Adverse event"]

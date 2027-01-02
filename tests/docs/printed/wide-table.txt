@@ -2,8 +2,8 @@
                                                  Frequent adverse events by severity
                                                           Safety population
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                                   Placebo                        Low Dose                        High Dose
-                                                   (N=86)                          (N=96)                           (N=72)
+                                                   Placebo                   Xanomeline Low Dose             Xanomeline High Dose
+                                                    N=86                            N=96                             N=72
                                         ─────────────────────────────  ───────────────────────────────  ──────────────────────────────
 System organ class                        Mild     Moderate   Severe     Mild     Moderate    Severe      Mild     Moderate    Severe
   Preferred term                          n (%)      n (%)     n (%)     n (%)      n (%)      n (%)      n (%)      n (%)     n (%)
@@ -33,4 +33,5 @@ Cardiac disorders                        8 ( 9.3)   2 ( 2.3)  2 (2.3)   9 ( 9.4)
 ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Each subject is counted once for severity, at the last value in this order: Mild, Moderate, Severe.
 Preferred term: rows with at least 10% in any group are shown.
+System organ class: not shown without such a row.
 Each subject is counted once in each row and can be in more than one row.

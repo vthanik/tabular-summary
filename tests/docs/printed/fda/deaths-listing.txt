@@ -1,0 +1,11 @@
+Table 9. All individual subject deaths, safety population
+───────────────────────────────────────────────────────────────────────────────────────────────────
+                                                  Dosing duration  Study day
+Treatment arm        Unique subject ID  Age  Sex           (days)   of death  MedDRA PT
+───────────────────────────────────────────────────────────────────────────────────────────────────
+Xanomeline Low Dose  01-701-1211         76  F                 59         61  Sudden death
+Placebo              01-704-1445         75  M                175        175  Completed suicide
+Placebo              01-710-1083         89  F                 11         12  Myocardial infarction
+───────────────────────────────────────────────────────────────────────────────────────────────────
+Source: ADSL.
+Abbreviation: PT, preferred term.

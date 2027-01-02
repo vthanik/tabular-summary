@@ -2,11 +2,11 @@
                    Adverse events that started in each 60 days of treatment
                                        Safety population
 ───────────────────────────────────────────────────────────────────────────────────────────────
-                                         Placebo                          High Dose
+                                         Placebo                     Xanomeline High Dose
                              ────────────────────────────────  ────────────────────────────────
                                Days       Days        Days       Days       Days        Days
                               1 to 60   61 to 120  121 to 180   1 to 60   61 to 120  121 to 180
-                              (N=85)     (N=71)      (N=67)     (N=72)     (N=47)      (N=33)
+                               N=85       N=71        N=67       N=72       N=47        N=33
 Preferred term                 n (%)      n (%)      n (%)       n (%)      n (%)      n (%)
 ───────────────────────────────────────────────────────────────────────────────────────────────
 Any adverse event            53 (62.4)  25 (35.2)  22 (32.8)   63 (87.5)  24 (51.1)  15 (45.5)

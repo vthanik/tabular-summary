@@ -1,29 +1,28 @@
-                             Table 14.3.5.9
-          QTcF (ms): change from baseline compared with placebo
-                            Safety population
-─────────────────────────────────────────────────────────────────────────
-             n   Adjusted mean (SE)  Difference (SE)  Difference (90% CI)
-─────────────────────────────────────────────────────────────────────────
+                                   Table 14.3.5.9
+               QTcF (ms): change from baseline compared with placebo
+                                 Safety population
+────────────────────────────────────────────────────────────────────────────────────
+                        n   Adjusted mean (SE)  Difference (SE)  Difference (90% CI)
+────────────────────────────────────────────────────────────────────────────────────
 Week 8
-  Placebo    72     -2.0 (1.83)        reference
-  Low Dose   60      5.9 (2.01)         7.9 (2.71)      7.9 ( 3.4, 12.4)
-  High Dose  56      9.0 (2.07)        11.0 (2.76)     11.0 ( 6.4, 15.6)
+  Placebo               72     -2.0 (1.83)        reference
+  Xanomeline Low Dose   60      5.9 (2.01)         7.9 (2.71)      7.9 ( 3.4, 12.4)
+  Xanomeline High Dose  56      9.0 (2.07)        11.0 (2.76)     11.0 ( 6.4, 15.6)
 
 Week 16
-  Placebo    67     -1.7 (1.96)        reference
-  Low Dose   42      6.2 (2.45)         7.9 (3.14)      7.9 ( 2.7, 13.1)
-  High Dose  37      5.2 (2.63)         6.9 (3.27)      6.9 ( 1.5, 12.3)
+  Placebo               67     -1.7 (1.96)        reference
+  Xanomeline Low Dose   42      6.2 (2.45)         7.9 (3.14)      7.9 ( 2.7, 13.1)
+  Xanomeline High Dose  37      5.2 (2.63)         6.9 (3.27)      6.9 ( 1.5, 12.3)
 
 Week 24
-  Placebo    58      4.0 (1.99)        reference
-  Low Dose   27      7.4 (2.88)         3.4 (3.49)      3.4 (-2.4,  9.2)
-  High Dose  30      4.7 (2.75)         0.7 (3.40)      0.7 (-4.9,  6.4)
-─────────────────────────────────────────────────────────────────────────
-Model: 188 of 254 subjects. Missing values: value at baseline (3), change
-(3).
+  Placebo               58      4.0 (1.99)        reference
+  Xanomeline Low Dose   27      7.4 (2.88)         3.4 (3.49)      3.4 (-2.4,  9.2)
+  Xanomeline High Dose  30      4.7 (2.75)         0.7 (3.40)      0.7 (-4.9,  6.4)
+────────────────────────────────────────────────────────────────────────────────────
+Model: 188 of 254 subjects. Missing values: value at baseline (3), change (3).
 449 records from 188 subjects.
-Mixed model for repeated measures (REML), unstructured covariance,
-Kenward-Roger degrees of freedom.
+Mixed model for repeated measures (REML), unstructured covariance, Kenward-Roger
+degrees of freedom.
 Differences are relative to Placebo at the same visit.
 Other terms in the model: value at baseline, value at baseline * visit.
 QTcF = QT interval corrected for heart rate by Fridericia's formula.

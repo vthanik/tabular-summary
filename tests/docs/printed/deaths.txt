@@ -1,17 +1,17 @@
-                          Table 14.3.2.1
-                              Deaths
-                         Safety population
-───────────────────────────────────────────────────────────────────
-                                       Placebo  Low Dose  High Dose
-Time of death                          (N=86)    (N=96)    (N=72)
-  Cause                                 n (%)    n (%)      n (%)
-───────────────────────────────────────────────────────────────────
-Patients who died                      2 (2.3)  1 (1.0)       0
+                                     Table 14.3.2.1
+                                         Deaths
+                                    Safety population
+─────────────────────────────────────────────────────────────────────────────────────────
+                                       Placebo  Xanomeline Low Dose  Xanomeline High Dose
+Time of death                           N=86           N=96                  N=72
+  Cause                                 n (%)          n (%)                n (%)
+─────────────────────────────────────────────────────────────────────────────────────────
+Patients who died                      2 (2.3)        1 (1.0)                 0
 
-Up to 30 days after the last dose      2 (2.3)  1 (1.0)       0
-  Completed suicide                    1 (1.2)  0             0
-  Myocardial infarction                1 (1.2)  0             0
-  Sudden death                         0        1 (1.0)       0
+Up to 30 days after the last dose      2 (2.3)        1 (1.0)                 0
+  Completed suicide                    1 (1.2)        0                       0
+  Myocardial infarction                1 (1.2)        0                       0
+  Sudden death                         0              1 (1.0)                 0
 
-More than 30 days after the last dose  0        0             0
-───────────────────────────────────────────────────────────────────
+More than 30 days after the last dose  0              0                       0
+─────────────────────────────────────────────────────────────────────────────────────────

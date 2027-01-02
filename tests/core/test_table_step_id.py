@@ -56,7 +56,7 @@ def test_events_have_a_100_percent_of_its_own() -> None:
     assert found["Any event"] == ["3 (75.0)", "1 (33.3)"]  # of 4 and 3 subjects
     assert found["Related"] == ["4 (80.0)", "0"]  # of 5 and 1 events
     assert found["Events"] == ["(N=5)", "(N=1)"]
-    assert table.pages[0].columns == [("Drug\n(N=4)",), ("Placebo\n(N=3)",)]
+    assert table.pages[0].columns == [("Drug\nN=4",), ("Placebo\nN=3",)]
 
 
 def test_a_mean_uses_each_event_once() -> None:
@@ -92,7 +92,7 @@ def test_the_step_can_use_the_data_of_the_table() -> None:
 
 def test_the_step_can_stand_alone() -> None:
     table = study().table(EVENTS).add_count("grade", id="event", label="Events")
-    assert table.pages[0].columns == [("Drug\n(N=4)",), ("Placebo\n(N=3)",)]
+    assert table.pages[0].columns == [("Drug\nN=4",), ("Placebo\nN=3",)]
     assert rows(table)["Events"] == ["(N=5)", "(N=1)"]
 
 

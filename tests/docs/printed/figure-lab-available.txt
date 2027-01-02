@@ -3,24 +3,24 @@
   ALT results at each visit
   Safety population
 
-Percent of subjects by Visit, 3 categories, by group: Placebo, Low Dose, High Dose, in parts: Yes, No, 254 subjects, 7.2 x 3.03 inches
+Percent of subjects by Visit, 3 categories, by group: Placebo, Xanomeline Low Dose, Xanomeline High Dose, in parts: Yes, No, 254 subjects, 7.2 x 3.03 inches
 3 segments are too small to be labeled.
 panel | name | group | part | n | N | percent
-Placebo | Week 8 | Placebo | Yes | 70 | 86 | 81.395
+Placebo | Week 8 | Placebo | Yes | 72 | 86 | 83.721
 Placebo | Week 8 | Placebo | No | 2 | 86 | 2.3256
-Placebo | Week 16 | Placebo | Yes | 67 | 86 | 77.907
+Placebo | Week 16 | Placebo | Yes | 68 | 86 | 79.07
 Placebo | Week 16 | Placebo | No | 0 | 86 | 0
-Placebo | Week 24 | Placebo | Yes | 56 | 86 | 65.116
+Placebo | Week 24 | Placebo | Yes | 57 | 86 | 66.279
 Placebo | Week 24 | Placebo | No | 3 | 86 | 3.4884
-Low Dose | Week 8 | Low Dose | Yes | 55 | 96 | 57.292
-Low Dose | Week 8 | Low Dose | No | 0 | 96 | 0
-Low Dose | Week 16 | Low Dose | Yes | 33 | 96 | 34.375
-Low Dose | Week 16 | Low Dose | No | 0 | 96 | 0
-Low Dose | Week 24 | Low Dose | Yes | 24 | 96 | 25
-Low Dose | Week 24 | Low Dose | No | 1 | 96 | 1.0417
-High Dose | Week 8 | High Dose | Yes | 52 | 72 | 72.222
-High Dose | Week 8 | High Dose | No | 0 | 72 | 0
-High Dose | Week 16 | High Dose | Yes | 34 | 72 | 47.222
-High Dose | Week 16 | High Dose | No | 0 | 72 | 0
-High Dose | Week 24 | High Dose | Yes | 28 | 72 | 38.889
-High Dose | Week 24 | High Dose | No | 0 | 72 | 0
+Xanomeline Low Dose | Week 8 | Xanomeline Low Dose | Yes | 60 | 96 | 62.5
+Xanomeline Low Dose | Week 8 | Xanomeline Low Dose | No | 0 | 96 | 0
+Xanomeline Low Dose | Week 16 | Xanomeline Low Dose | Yes | 42 | 96 | 43.75
+Xanomeline Low Dose | Week 16 | Xanomeline Low Dose | No | 0 | 96 | 0
+Xanomeline Low Dose | Week 24 | Xanomeline Low Dose | Yes | 26 | 96 | 27.083
+Xanomeline Low Dose | Week 24 | Xanomeline Low Dose | No | 1 | 96 | 1.0417
+Xanomeline High Dose | Week 8 | Xanomeline High Dose | Yes | 56 | 72 | 77.778
+Xanomeline High Dose | Week 8 | Xanomeline High Dose | No | 0 | 72 | 0
+Xanomeline High Dose | Week 16 | Xanomeline High Dose | Yes | 37 | 72 | 51.389
+Xanomeline High Dose | Week 16 | Xanomeline High Dose | No | 0 | 72 | 0
+Xanomeline High Dose | Week 24 | Xanomeline High Dose | Yes | 30 | 72 | 41.667
+Xanomeline High Dose | Week 24 | Xanomeline High Dose | No | 0 | 72 | 0

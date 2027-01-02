@@ -12,7 +12,7 @@ import tabsummary as ts
 
 adsl = pd.read_csv("data/adsl.csv")
 adae = pd.read_csv("data/adae.csv")
-arms = ["High Dose", "Placebo"]
+arms = ["Xanomeline High Dose", "Placebo"]
 safety = ts.subject_data(
     adsl,
     id="USUBJID",
@@ -24,7 +24,7 @@ safety = ts.subject_data(
 
 
 def more_frequent(row):
-    high, placebo = row.percent["High Dose"], row.percent["Placebo"]
+    high, placebo = row.percent["Xanomeline High Dose"], row.percent["Placebo"]
     return high >= 5 and high - placebo >= 2
 
 

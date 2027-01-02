@@ -74,11 +74,11 @@ These parameters choose the rows and the groups. They mean the same in every fig
 :   Order and names of the values of a variable: groups, visits, the values of `panels` and of a
     color.
 
-    - A list sets the order, for example `{"TRT01A": ["Placebo", "Low Dose", "High Dose"]}`.
+    - A list sets the order, for example `{"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]}`.
     - A dictionary also renames, for example `{"SEX": {"Women": "F", "Men": "M"}}`. The new name comes
       first, then the value in the data.
     - A list inside this dictionary combines values, for example `{"TRT01A": {"Placebo": "Placebo",
-      "Any dose": ["Low Dose", "High Dose"]}}`. The doses may also stand there on their own, beside
+      "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"]}}`. The doses may also stand there on their own, beside
       `"Any dose"`. Such a group takes no part in a test. Two groups that share only some of their values
       are an error.
 
@@ -174,7 +174,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AVAL": "Systolic blood pressure (mmHg)", "AVISIT": "Visit"},
 )
 safety.plot.boxplot(advs, "AVAL", x="AVISIT", where=pressure)
@@ -226,14 +226,19 @@ safety.plot.boxplot(coded, "AVAL", x="AVISIT", where=pressure, na_values={"AVAL"
 A list sets the order. Only the groups in the list are shown:
 
 ```python
-two = {"TRT01A": ["High Dose", "Placebo"]}
+two = {"TRT01A": ["Xanomeline High Dose", "Placebo"]}
 safety.plot.boxplot(advs, "AVAL", x="AVISIT", where=pressure, levels=two)
 ```
 
 A dictionary also sets new names. A list inside it combines groups:
 
 ```python
-joined = {"TRT01A": {"Control": "Placebo", "Any dose": ["Low Dose", "High Dose"]}}
+joined = {
+    "TRT01A": {
+        "Control": "Placebo",
+        "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
+    }
+}
 safety.plot.boxplot(advs, "AVAL", x="AVISIT", where=pressure, levels=joined)
 ```
 
@@ -251,9 +256,9 @@ A group may stand there on its own and also in a larger one:
 ```python
 doses = {
     "Placebo": "Placebo",
-    "Low Dose": "Low Dose",
-    "High Dose": "High Dose",
-    "Any dose": ["Low Dose", "High Dose"],
+    "Xanomeline Low Dose": "Xanomeline Low Dose",
+    "Xanomeline High Dose": "Xanomeline High Dose",
+    "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
 }
 safety.plot.boxplot("AGE", levels={"TRT01A": doses})
 ```

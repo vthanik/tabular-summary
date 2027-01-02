@@ -1,0 +1,21 @@
+Table 46. Subjects with elevated liver tests, safety population
+────────────────────────────────────────────────────────────────────
+                            Xanomeline
+                             High Dose     Placebo
+                                  N=72        N=86   Risk difference
+Criteria                       n/N (%)     n/N (%)        % (95% CI)
+────────────────────────────────────────────────────────────────────
+Subjects with ≥1 criterion  2/72 (2.8)  2/84 (2.4)   0.4 (-5.8, 7.4)
+Bilirubin >2x ULN           1/72 (1.4)  1/84 (1.2)   0.2 (-5.2, 6.3)
+ALT or AST >3x ULN          1/72 (1.4)  2/84 (2.4)  -1.0 (-7.0, 5.3)
+Both, within one day              0/72  1/84 (1.2)  -1.2 (-6.4, 4.0)
+────────────────────────────────────────────────────────────────────
+Difference in proportions (percentage points): Newcombe interval.
+Subjects with ≥1 criterion and Both, within one day: 100 % is the
+subjects with a record.
+Bilirubin >2x ULN: 100 % is the subjects with a record (PARAMCD:
+BILI).
+ALT or AST >3x ULN: 100 % is the subjects with a record (PARAMCD: ALT
+or AST).
+Source: ADSL and ADLBHY.
+Abbreviation: ULN, upper limit of normal.

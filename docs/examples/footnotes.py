@@ -30,7 +30,8 @@ safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
         rows="Body mass index",
     )
     .add_footnote(
-        "Includes 12 patients who were randomized to the high dose.", columns="Low Dose"
+        "Includes 12 patients who were randomized to the high dose.",
+        columns="Xanomeline Low Dose",
     )
     .title(
         "Table 14.1.10", "Baseline characteristics and exposure", "Safety population"

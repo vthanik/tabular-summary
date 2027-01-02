@@ -1,0 +1,31 @@
+Table 31. Subjects with adverse events by topic and preferred
+term, safety population
+─────────────────────────────────────────────────────────────
+                        Xanomeline
+                         High Dose  Placebo
+Topic                         N=72     N=86   Risk difference
+  Preferred term             n (%)    n (%)        % (95% CI)
+─────────────────────────────────────────────────────────────
+Dizziness and fainting   12 (16.7)  2 (2.3)  14.3 (5.4, 24.7)
+  Dizziness              10 (13.9)  2 (2.3)  11.6 (3.1, 21.5)
+  Syncope                  2 (2.8)        0   2.8 (-1.9, 9.6)
+  Syncope vasovagal        1 (1.4)        0   1.4 (-3.0, 7.5)
+─────────────────────────────────────────────────────────────
+Tiredness                 9 (12.5)  4 (4.7)  7.8 (-1.0, 17.8)
+  Fatigue                  5 (6.9)  1 (1.2)  5.8 (-0.7, 14.1)
+  Malaise                  2 (2.8)        0   2.8 (-1.9, 9.6)
+  Lethargy                 1 (1.4)        0   1.4 (-3.0, 7.5)
+  Somnolence               1 (1.4)  2 (2.3)  -0.9 (-6.8, 5.4)
+  Asthenia                       0  1 (1.2)  -1.2 (-6.3, 4.0)
+─────────────────────────────────────────────────────────────
+Falls and injuries         6 (8.3)  3 (3.5)  4.8 (-2.9, 13.8)
+  Syncope                  2 (2.8)        0   2.8 (-1.9, 9.6)
+  Contusion                2 (2.8)  1 (1.2)   1.6 (-3.9, 8.5)
+  Hip fracture             2 (2.8)  1 (1.2)   1.6 (-3.9, 8.5)
+  Fall                     1 (1.4)  1 (1.2)   0.2 (-5.0, 6.4)
+─────────────────────────────────────────────────────────────
+Difference in proportions (percentage points): Newcombe interval.
+Preferred term: rows with at least 1 subject in any group are shown.
+Each subject is counted once in each row and can be in more than one
+row.
+Source: ADSL and ADAE.

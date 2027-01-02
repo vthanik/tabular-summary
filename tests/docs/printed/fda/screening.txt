@@ -1,0 +1,12 @@
+Table 3. Subject screening and
+enrollment, screening population
+────────────────────────────────
+                     Pilot study
+                           N=306
+Disposition                n (%)
+────────────────────────────────
+Subjects screened      306 (100)
+Screening failures     52 (17.0)
+Subjects randomized   254 (83.0)
+────────────────────────────────
+Source: ADSCREEN.

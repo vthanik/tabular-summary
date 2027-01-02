@@ -1,49 +1,49 @@
-                                                   Table 14.3.4.25
-                                 Highest and lowest laboratory values after baseline
-                                                  Safety population
-──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                                                                   Low Dose             High Dose
-Test                             Low Dose       High Dose        Placebo         minus Placebo        minus Placebo
-  Value                           (N=96)          (N=72)          (N=86)           (95% CI)             (95% CI)
-──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                         Table 14.3.4.25
+                                       Highest and lowest laboratory values after baseline
+                                                        Safety population
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                         Xanomeline Low Dose  Xanomeline High Dose
+Test                          Xanomeline Low Dose  Xanomeline High Dose     Placebo         minus Placebo        minus Placebo
+  Value                              N=96                  N=72               N=86            (95% CI)              (95% CI)
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Alanine Aminotransferase (U/L)
   Highest value after baseline
-    Patients with a value, n   60              56              73
-    Baseline, mean (SD)        17.6 (8.61)     19.4 (11.05)    17.6 (7.77)
-    Value later, mean (SD)     20.1 (9.11)     24.4 (17.43)    20.7 (15.48)   -0.6 (-5.1, 3.9)      2.4 (-2.2, 7.0)
-    Change, mean (SD)           2.5 (6.80)      5.0 (17.15)     3.1 (13.87)   -0.6 (-5.1, 3.9)      2.4 (-2.2, 7.0)
+    Patients with a value, n     60                    56                 73
+    Baseline, mean (SD)          17.6 (8.61)           19.4 (11.05)       17.6 (7.77)
+    Value later, mean (SD)       20.1 (9.11)           24.4 (17.43)       20.7 (15.48)   -0.6 (-5.1, 3.9)      2.4 (-2.2, 7.0)
+    Change, mean (SD)             2.5 (6.80)            5.0 (17.15)        3.1 (13.87)   -0.6 (-5.1, 3.9)      2.4 (-2.2, 7.0)
 
   Lowest value after baseline
-    Patients with a value, n   60              56              73
-    Baseline, mean (SD)        17.6 (8.61)     19.4 (11.05)    17.6 (7.77)
-    Value later, mean (SD)     16.0 (7.42)     19.9 (16.27)    14.0 (6.44)     2.0 (-1.3, 5.3)      5.1 (1.7, 8.5)
-    Change, mean (SD)          -1.6 (4.99)      0.5 (17.67)    -3.6 (6.15)     2.0 (-1.3, 5.3)      5.1 (1.7, 8.5)
+    Patients with a value, n     60                    56                 73
+    Baseline, mean (SD)          17.6 (8.61)           19.4 (11.05)       17.6 (7.77)
+    Value later, mean (SD)       16.0 (7.42)           19.9 (16.27)       14.0 (6.44)     2.0 (-1.3, 5.3)      5.1 (1.7, 8.5)
+    Change, mean (SD)            -1.6 (4.99)            0.5 (17.67)       -3.6 (6.15)     2.0 (-1.3, 5.3)      5.1 (1.7, 8.5)
 
 Calcium (mmol/L)
   Highest value after baseline
-    Patients with a value, n   60              56              73
-    Baseline, mean (SD)         2.30 (0.098)    2.30 (0.087)    2.31 (0.093)
-    Value later, mean (SD)      2.32 (0.114)    2.32 (0.104)    2.34 (0.088)  -0.02 (-0.05, 0.01)  -0.02 (-0.05, 0.01)
-    Change, mean (SD)           0.02 (0.092)    0.01 (0.107)    0.03 (0.085)  -0.02 (-0.05, 0.01)  -0.02 (-0.05, 0.01)
+    Patients with a value, n     60                    56                 73
+    Baseline, mean (SD)           2.30 (0.098)          2.30 (0.087)       2.31 (0.093)
+    Value later, mean (SD)        2.32 (0.114)          2.32 (0.104)       2.34 (0.088)  -0.02 (-0.05, 0.01)  -0.02 (-0.05, 0.01)
+    Change, mean (SD)             0.02 (0.092)          0.01 (0.107)       0.03 (0.085)  -0.02 (-0.05, 0.01)  -0.02 (-0.05, 0.01)
 
   Lowest value after baseline
-    Patients with a value, n   60              56              73
-    Baseline, mean (SD)         2.30 (0.098)    2.30 (0.087)    2.31 (0.093)
-    Value later, mean (SD)      2.25 (0.114)    2.25 (0.112)    2.23 (0.080)   0.03 (0.00, 0.06)    0.02 (-0.01, 0.05)
-    Change, mean (SD)          -0.05 (0.094)   -0.06 (0.106)   -0.08 (0.087)   0.03 (0.00, 0.06)    0.02 (-0.01, 0.05)
+    Patients with a value, n     60                    56                 73
+    Baseline, mean (SD)           2.30 (0.098)          2.30 (0.087)       2.31 (0.093)
+    Value later, mean (SD)        2.25 (0.114)          2.25 (0.112)       2.23 (0.080)   0.03 (0.00, 0.06)    0.02 (-0.01, 0.05)
+    Change, mean (SD)            -0.05 (0.094)         -0.06 (0.106)      -0.08 (0.087)   0.03 (0.00, 0.06)    0.02 (-0.01, 0.05)
 
 Creatinine (umol/L)
   Highest value after baseline
-    Patients with a value, n   60              56              73
-    Baseline, mean (SD)       102.8 (20.26)   103.2 (20.38)    99.3 (18.14)
-    Value later, mean (SD)    106.5 (20.23)   109.2 (21.81)   103.5 (16.10)   -0.1 (-3.2, 2.9)      2.2 (-0.9, 5.4)
-    Change, mean (SD)           3.7 (8.35)      6.0 (8.61)      4.2 (10.11)   -0.1 (-3.2, 2.9)      2.2 (-0.9, 5.4)
+    Patients with a value, n     60                    56                 73
+    Baseline, mean (SD)         102.8 (20.26)         103.2 (20.38)       99.3 (18.14)
+    Value later, mean (SD)      106.5 (20.23)         109.2 (21.81)      103.5 (16.10)   -0.1 (-3.2, 2.9)      2.2 (-0.9, 5.4)
+    Change, mean (SD)             3.7 (8.35)            6.0 (8.61)         4.2 (10.11)   -0.1 (-3.2, 2.9)      2.2 (-0.9, 5.4)
 
   Lowest value after baseline
-    Patients with a value, n   60              56              73
-    Baseline, mean (SD)       102.8 (20.26)   103.2 (20.38)    99.3 (18.14)
-    Value later, mean (SD)    100.5 (20.97)   102.3 (23.04)    95.9 (15.50)    1.4 (-1.7, 4.5)      2.8 (-0.3, 6.0)
-    Change, mean (SD)          -2.4 (7.61)     -0.9 (9.18)     -3.4 (10.17)    1.4 (-1.7, 4.5)      2.8 (-0.3, 6.0)
-──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+    Patients with a value, n     60                    56                 73
+    Baseline, mean (SD)         102.8 (20.26)         103.2 (20.38)       99.3 (18.14)
+    Value later, mean (SD)      100.5 (20.97)         102.3 (23.04)       95.9 (15.50)    1.4 (-1.7, 4.5)      2.8 (-0.3, 6.0)
+    Change, mean (SD)            -2.4 (7.61)           -0.9 (9.18)        -3.4 (10.17)    1.4 (-1.7, 4.5)      2.8 (-0.3, 6.0)
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Baseline: not compared, because it is a covariate.
 Difference in means: analysis of covariance with Baseline, all groups in one model.

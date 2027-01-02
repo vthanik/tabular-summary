@@ -39,7 +39,7 @@ safety = ts.subject_data(
     adsl,
     id="USUBJID",
     by="TRT01A",
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AGE": "Age (years)", "SEX": "Sex"},
 )
 table = safety.table().add_summary("AGE", stats="mean (sd)").add_count("SEX")
@@ -84,7 +84,7 @@ A dictionary gives a column another header. `n=False` leaves out the numbers of 
 text:
 
 ```python
-table.column_headers({"High Dose": "High dose (81 mg)"}, n_text="n = {n}")
+table.column_headers({"Xanomeline High Dose": "High dose (81 mg)"}, n_text="n = {n}")
 ```
 
 A column of [`add_comparison`](add_comparison.md) or [`add_model`](add_model.md) is called by the word that made it:
@@ -92,7 +92,7 @@ A column of [`add_comparison`](add_comparison.md) or [`add_model`](add_model.md)
 ```python
 (
     table.add_summary("AGE", stats="mean (sd)")
-    .add_comparison("difference (ci)", "p-value", reference="Placebo", groups="High Dose")
+    .add_comparison("difference (ci)", "p-value", reference="Placebo", groups="Xanomeline High Dose")
     .column_headers({"difference (ci)": "Difference (95% CI)", "p-value": "P"})
 )
 ```
@@ -105,7 +105,7 @@ To put one header over several columns, write a dictionary inside the dictionary
 
 ```python
 table.column_headers(
-    {"Active treatment": {"Low Dose": "54 mg", "High Dose": "81 mg"}}
+    {"Active treatment": {"Xanomeline Low Dose": "54 mg", "Xanomeline High Dose": "81 mg"}}
 )
 ```
 
@@ -180,7 +180,7 @@ and a note says "n (%) where no other statistic is named.":
 table.stat_labels(visible=False)
 ```
 
-For the columns of a comparison, such as "High Dose minus Placebo (95% CI)", write
+For the columns of a comparison, such as "Xanomeline High Dose minus Placebo (95% CI)", write
 [`.column_headers()`](#column_headers). [All about these names](https://vthanik.github.io/tabreport/reference/stat_labels.html).
 
 ### `cells`
@@ -312,7 +312,8 @@ nobody.no_data("")
 ### `theme`
 
 `"clinical"`, the default, is Courier New 9 pt on landscape paper. `"journal"` is Times New Roman 10 pt on upright
-paper, without empty rows:
+paper, without empty rows. `"fda"` is the layout of the [FDA safety guide](../../guide/fda-tables.md), with a line between
+two blocks of rows:
 
 ```python
 table.theme("journal")
@@ -360,7 +361,7 @@ wide table:
 
 ```{.python .pages}
 vitals.page_breaks(
-    keep_together="AVISIT", column_groups=[["Placebo", "Low Dose"], ["High Dose"]]
+    keep_together="AVISIT", column_groups=[["Placebo", "Xanomeline Low Dose"], ["Xanomeline High Dose"]]
 )
 ```
 

@@ -1,4 +1,4 @@
-"""The look of a whole figure: ``"clinical"``, ``"journal"``, or one of your own."""
+"""The look of a whole figure: ``"clinical"``, ``"journal"``, ``"fda"``, or your own."""
 
 from __future__ import annotations
 
@@ -17,6 +17,8 @@ NAMED: dict[str, tuple[Say, ...]] = {
         Say("title", {"below": True, "bold": False}),
         Say("panel_labels", {"usual": "left"}),
     ),
+    # The usual letters and the bold title at the left are those of the FDA guide.
+    "fda": (Say("title", {"in_line": True}),),
 }
 LETTERS = ("fontsize", "color")
 DECIMAL = "decimal_mark"
@@ -30,13 +32,10 @@ def says_of(theme: Any, where: str = "theme()") -> tuple[Say, ...]:
     ``fontsize``, ``color`` and the lists of ``.groups()``.
     """
     if isinstance(theme, str):
-        if theme.casefold() in NAMED:
-            theme = theme.casefold()
-        if theme not in NAMED:
-            raise InputError(
-                f"{where}: {theme!r} is no theme. {nearest(theme, NAMED, 'Themes are')}"
-            )
-        return NAMED[theme]
+        if theme.casefold() not in NAMED:
+            known = ", ".join(f'"{one}"' for one in NAMED)
+            raise InputError(f"{where}: {theme!r} is no theme. Themes are: {known}.")
+        return NAMED[theme.casefold()]
     base, steps = getattr(theme, "base", None), getattr(theme, "steps", None)
     if isinstance(base, str) and isinstance(steps, tuple):
         return (*says_of(base), *_of_steps(steps))
@@ -46,9 +45,9 @@ def says_of(theme: Any, where: str = "theme()") -> tuple[Say, ...]:
     }  # fmt: skip
     if not said:
         raise InputError(
-            f'{where}: write "clinical" or "journal", or give a theme of your own, '
-            f"not {theme!r}. The same look for several figures is also a function of "
-            "yours: .pipe(my_look)."
+            f'{where}: write "clinical", "journal" or "fda", or give a theme of your '
+            f"own, not {theme!r}. The same look for several figures is also a function "
+            "of yours: .pipe(my_look)."
         )
     font = {w: checked(where, w, said[w]) for w in LETTERS if w in said}
     if names := said.get("font"):

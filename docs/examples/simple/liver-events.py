@@ -8,7 +8,7 @@ safety = ts.subject_data(
     adsl,
     id="USUBJID",
     by="TRT01A",
-    where={"SAFFL": "Y", "TRT01A": ["Low Dose", "High Dose"]},
+    where={"SAFFL": "Y", "TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 
 table = safety.table(

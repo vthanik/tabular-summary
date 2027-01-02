@@ -5,7 +5,7 @@ import tabsummary as ts
 
 adsl = pl.read_csv("data/adsl.csv")
 adpp = pl.read_csv("data/adpp.csv").join(adsl.select("USUBJID", "TRT01A"), on="USUBJID")
-doses = ["Low Dose", "High Dose"]
+doses = ["Xanomeline Low Dose", "Xanomeline High Dose"]
 parameters = {
     "AUCLST": "AUC (h*ug/mL)",
     "CMAX": "Cmax (ug/mL)",

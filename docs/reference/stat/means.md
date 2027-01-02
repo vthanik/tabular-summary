@@ -13,7 +13,7 @@ adsl = pd.read_csv("data/adsl.csv")
 adpp = pd.read_csv("data/adpp.csv")
 adqs = pd.read_csv("data/adqs.csv")
 
-high = adsl.query("TRT01A == 'High Dose'")["WEIGHTBL"]
+high = adsl.query("TRT01A == 'Xanomeline High Dose'")["WEIGHTBL"]
 placebo = adsl.query("TRT01A == 'Placebo'")["WEIGHTBL"]
 groups = {name: values for name, values in adsl.groupby("TRT01A")["WEIGHTBL"]}
 ```
@@ -112,8 +112,8 @@ Cmax of the high dose divided by that of the low dose, with a 90% interval:
 
 ```python
 ts.stat.geometric_mean_ratio(
-    cmax.query("TRT01A == 'High Dose'")["AVAL"],
-    cmax.query("TRT01A == 'Low Dose'")["AVAL"],
+    cmax.query("TRT01A == 'Xanomeline High Dose'")["AVAL"],
+    cmax.query("TRT01A == 'Xanomeline Low Dose'")["AVAL"],
     confidence=0.90,
 )
 ```
@@ -203,7 +203,7 @@ ts.stat.normality(placebo)
 All tests, for the weight and for the days of treatment on the high dose:
 
 ```python
-days = adsl.query("TRT01A == 'High Dose'")["TRTDURD"]
+days = adsl.query("TRT01A == 'Xanomeline High Dose'")["TRTDURD"]
 methods = ["shapiro-wilk", "anderson-darling", "cramer-von mises", "kolmogorov-smirnov"]
 answers = [ts.stat.normality(placebo, name) for name in methods]
 answers += [ts.stat.normality(days, name) for name in methods]

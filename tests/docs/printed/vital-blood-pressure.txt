@@ -1,32 +1,32 @@
-                            Table 14.3.5.21
-                     Blood pressure after baseline
-                           Safety population
-───────────────────────────────────────────────────────────────────────
-                        High Dose       Placebo          High Dose
-                         (N=72)         (N=86)         minus Placebo
-                         n/N (%)        n/N (%)          (95% CI)
-───────────────────────────────────────────────────────────────────────
+                                Table 14.3.5.21
+                         Blood pressure after baseline
+                               Safety population
+───────────────────────────────────────────────────────────────────────────────
+                      Xanomeline High Dose     Placebo     Xanomeline High Dose
+                              N=72              N=86          minus Placebo
+                            n/N (%)            n/N (%)           (95% CI)
+───────────────────────────────────────────────────────────────────────────────
 Highest systolic value (mmHg)
-  Below 90             0/56           0/73            0.0 ( -5.0,  6.4)
-  90 or higher        56/56 (100)    73/73 (100)      0.0 ( -6.4,  5.0)
-  120 or higher       52/56 ( 92.9)  67/73 ( 91.8)    1.1 ( -9.7, 10.7)
-  140 or higher       24/56 ( 42.9)  38/73 ( 52.1)   -9.2 (-25.6,  8.0)
-  160 or higher        3/56 (  5.4)  12/73 ( 16.4)  -11.1 (-21.8,  0.4)
-  180 or higher        1/56 (  1.8)   2/73 (  2.7)   -1.0 ( -7.8,  7.0)
+  Below 90                0/56               0/73            0.0 ( -5.0,  6.4)
+  90 or higher           56/56 (100)        73/73 (100)      0.0 ( -6.4,  5.0)
+  120 or higher          52/56 ( 92.9)      67/73 ( 91.8)    1.1 ( -9.7, 10.7)
+  140 or higher          24/56 ( 42.9)      38/73 ( 52.1)   -9.2 (-25.6,  8.0)
+  160 or higher           3/56 (  5.4)      12/73 ( 16.4)  -11.1 (-21.8,  0.4)
+  180 or higher           1/56 (  1.8)       2/73 (  2.7)   -1.0 ( -7.8,  7.0)
 
 Highest diastolic value (mmHg)
-  Below 60             0/56           2/73 (  2.7)   -2.7 ( -9.5,  4.0)
-  60 or higher        56/56 (100)    71/73 ( 97.3)    2.7 ( -4.0,  9.5)
-  80 or higher        33/56 ( 58.9)  39/73 ( 53.4)    5.5 (-11.6, 21.9)
-  90 or higher         8/56 ( 14.3)   7/73 (  9.6)    4.7 ( -6.5, 17.1)
-  110 or higher        0/56           0/73            0.0 ( -5.0,  6.4)
-  120 or higher        0/56           0/73            0.0 ( -5.0,  6.4)
+  Below 60                0/56               2/73 (  2.7)   -2.7 ( -9.5,  4.0)
+  60 or higher           56/56 (100)        71/73 ( 97.3)    2.7 ( -4.0,  9.5)
+  80 or higher           33/56 ( 58.9)      39/73 ( 53.4)    5.5 (-11.6, 21.9)
+  90 or higher            8/56 ( 14.3)       7/73 (  9.6)    4.7 ( -6.5, 17.1)
+  110 or higher           0/56               0/73            0.0 ( -5.0,  6.4)
+  120 or higher           0/56               0/73            0.0 ( -5.0,  6.4)
 
 Any low value (mmHg)
-  Systolic below 90    0/56           1/73 (  1.4)   -1.4 ( -7.4,  5.1)
-  Diastolic below 60   3/56 (  5.4)   5/73 (  6.8)   -1.5 (-10.4,  8.5)
-───────────────────────────────────────────────────────────────────────
+  Systolic below 90       0/56               1/73 (  1.4)   -1.4 ( -7.4,  5.1)
+  Diastolic below 60      3/56 (  5.4)       5/73 (  6.8)   -1.5 (-10.4,  8.5)
+───────────────────────────────────────────────────────────────────────────────
 Difference in proportions (percentage points): Newcombe interval.
-Highest systolic value (mmHg) and Highest diastolic value (mmHg): 100 %
-is the subjects with a record for the label above the rows.
+Highest systolic value (mmHg) and Highest diastolic value (mmHg): 100 % is the
+subjects with a record for the label above the rows.
 Any low value (mmHg): 100 % is the subjects with a record.

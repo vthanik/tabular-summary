@@ -58,7 +58,8 @@ plot.layout(width=1)
 
 **Examples**
 
-The look of an article, with the title below the figure. `"clinical"` is the default:
+The look of an article, with the title below the figure. `"clinical"` is the default. `"fda"` prints number and title on
+one line above the figure, as in the FDA safety guide:
 
 ```python
 plot.theme("journal").title("Figure 1", "Survival by sex")
@@ -100,8 +101,8 @@ safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A").plot_theme(
     "journal",
     colors={
         "Placebo": "gray",
-        "Low Dose": "#56B4E9",
-        "High Dose": "#0072B2",
+        "Xanomeline Low Dose": "#56B4E9",
+        "Xanomeline High Dose": "#0072B2",
     },
 )
 safety.plot.boxplot(y="AGE")

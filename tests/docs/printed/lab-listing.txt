@@ -1,62 +1,62 @@
-                         Listing 16.2.8.1
-              ALT values of patients who became high
-                         Safety population
-───────────────────────────────────────────────────────────────────
-Patient      Treatment  Visit     Day  Upper limit  ALT (U/L)  Flag
-───────────────────────────────────────────────────────────────────
-01-704-1445  Placebo    Baseline  -10      35           34
-                        Week 8     60      35           48     H
-                        Week 16   116      35           48     H
+                               Listing 16.2.8.1
+                    ALT values of patients who became high
+                              Safety population
+──────────────────────────────────────────────────────────────────────────────
+Patient      Treatment             Visit     Day  Upper limit  ALT (U/L)  Flag
+──────────────────────────────────────────────────────────────────────────────
+01-704-1445  Placebo               Baseline  -10      35           34
+                                   Week 8     60      35           48     H
+                                   Week 16   116      35           48     H
 
-01-705-1292  Low Dose   Baseline   -4      34           33
-                        Week 8     81      34           25
-                        Week 16   141      34           41     H
-                        Week 24   197      34           48     H
+01-705-1292  Xanomeline Low Dose   Baseline   -4      34           33
+                                   Week 8     81      34           25
+                                   Week 16   141      34           41     H
+                                   Week 24   197      34           48     H
 
-01-705-1310  High Dose  Baseline   -7      32           10
-                        Week 8     55      32          129     H
+01-705-1310  Xanomeline High Dose  Baseline   -7      32           10
+                                   Week 8     55      32          129     H
 
-01-705-1349  Placebo    Baseline  -14      32           29
-                        Week 8     53      32           31
-                        Week 16   108      32           25
-                        Week 24   169      32           33     H
+01-705-1349  Placebo               Baseline  -14      32           29
+                                   Week 8     53      32           31
+                                   Week 16   108      32           25
+                                   Week 24   169      32           33     H
 
-01-708-1286  Placebo    Baseline  -16      32           13
-                        Week 8     55      32           12
-                        Week 16   111      32           14
-                        Week 24   167      32          124     H
+01-708-1286  Placebo               Baseline  -16      32           13
+                                   Week 8     55      32           12
+                                   Week 16   111      32           14
+                                   Week 24   167      32          124     H
 
-01-710-1354  High Dose  Baseline  -13      35           34
-                        Week 8     57      35           34
-                        Week 16   112      35           38     H
-                        Week 24   162      35           34
+01-710-1354  Xanomeline High Dose  Baseline  -13      35           34
+                                   Week 8     57      35           34
+                                   Week 16   112      35           38     H
+                                   Week 24   162      35           34
 
-01-710-1385  Low Dose   Baseline   -8      35           15
-                        Week 8     58      35           25
-                        Week 16   113      35           43     H
+01-710-1385  Xanomeline Low Dose   Baseline   -8      35           15
+                                   Week 8     58      35           25
+                                   Week 16   113      35           43     H
 
-01-713-1106  High Dose  Baseline  -28      35           20
-                        Week 8     58      35           17
-                        Week 16   120      35           37     H
-                        Week 24   174      35           35
+01-713-1106  Xanomeline High Dose  Baseline  -28      35           20
+                                   Week 8     58      35           17
+                                   Week 16   120      35           37     H
+                                   Week 24   174      35           35
 
-01-714-1195  Low Dose   Baseline  -15      35           28
-                        Week 8     56      35           29
-                        Week 16   106      35           35
-                        Week 24   168      35           39     H
+01-714-1195  Xanomeline Low Dose   Baseline  -15      35           28
+                                   Week 8     56      35           29
+                                   Week 16   106      35           35
+                                   Week 24   168      35           39     H
 
-01-716-1151  Low Dose   Baseline  -14      32           18
-                        Week 8     61      32           40     H
-                        Week 16   127      32           22
+01-716-1151  Xanomeline Low Dose   Baseline  -14      32           18
+                                   Week 8     61      32           40     H
+                                   Week 16   127      32           22
 
-01-717-1174  High Dose  Baseline  -13      35           22
-                        Week 8     57      35           37     H
-                        Week 16   117      35           23
-                        Week 24   167      35           19
+01-717-1174  Xanomeline High Dose  Baseline  -13      35           22
+                                   Week 8     57      35           37     H
+                                   Week 16   117      35           23
+                                   Week 24   167      35           19
 
-01-718-1150  Placebo    Baseline   -7      32           30
-                        Week 8     58      32           44     H
-                        Week 16   112      32           27
-                        Week 24   170      32           29
-───────────────────────────────────────────────────────────────────
+01-718-1150  Placebo               Baseline   -7      32           30
+                                   Week 8     58      32           44     H
+                                   Week 16   112      32           27
+                                   Week 24   170      32           29
+──────────────────────────────────────────────────────────────────────────────
 H = above the normal range. Day 1 is the day of the first dose.

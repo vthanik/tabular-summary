@@ -4,9 +4,13 @@ import tabsummary as ts
 
 adsl = pl.read_csv("data/adsl.csv")
 adlb = pl.read_csv("data/adlb.csv")
-after = adlb.filter(pl.col("AVISITN") > 1, pl.col("AVAL").is_not_null())
+after = adlb.join(adsl.select("USUBJID", "TRTDURD"), on="USUBJID").filter(
+    pl.col("AVISITN") > 1,
+    pl.col("ADY") <= pl.col("TRTDURD"),
+    pl.col("AVAL").is_not_null(),
+)
 last = after.sort("AVISITN").unique(["USUBJID", "PARAMCD"], keep="last")
-arms = ["High Dose", "Placebo"]
+arms = ["Xanomeline High Dose", "Placebo"]
 safety = ts.subject_data(
     adsl,
     id="USUBJID",

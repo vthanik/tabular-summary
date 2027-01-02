@@ -173,7 +173,7 @@ ts.plot.hazard(
     event={"DCSREAS": "Adverse event"},
     empty="no",
     by="TRT01A",
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     time_unit="days",
     width=28,
 )

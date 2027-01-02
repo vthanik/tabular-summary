@@ -221,7 +221,7 @@ def test_the_cells_of_the_groups_stay_in_their_order(name):
     plot, page = ts.plot.forest(table), table.pages[0]
     for i, (head,) in enumerate(page.columns):
         key = head.split("\n")[0]
-        if "\n(N=" in head or key in ("n", "Events"):
+        if "\nN=" in head or key in ("n", "Events"):
             for panel in plot._spec.panels:
                 printed = iter([" ".join(r[i].split()) for _, r in page.rows])
                 for text in column(plot, key, panel.name):

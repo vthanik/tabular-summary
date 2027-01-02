@@ -2,7 +2,7 @@
       Restart of the treatment: times
          Subjects who started again
 ────────────────────────────────────────────
-                                   (N=11)
+                                    N=11
 ────────────────────────────────────────────
 Days without treatment
   n                             11

@@ -32,7 +32,7 @@ def said(made: Any) -> tuple[list[str], list[str]]:
     """The labels of the new columns, and the notes on the test."""
     page = only_page(made)
     flat = [" ".join(" ".join(one).split()) for one in page.columns]
-    labels = [one for one in flat if "(N=" not in one]
+    labels = [one for one in flat if "N=" not in one]
     return labels, [note for note in page.notes if note.startswith("p-value")]
 
 

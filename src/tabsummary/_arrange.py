@@ -1198,7 +1198,7 @@ class Arranged:
             n = self._first_n()
             raise InputError(
                 f"{DENOMINATOR}: 100 % is the number of subjects of each column, and "
-                f"the column header shows it already, (N={n}). Leave it out. The step "
+                f"the column header shows it already, N={n}. Leave it out. The step "
                 f"is for another 100 %, such as denominator={RECORD}."
             )
         columns = self.asked.columns
@@ -1268,7 +1268,7 @@ class Arranged:
                 )  # fmt: skip
                 continue
             size = self.size(page + self.subjects_only(leaf.splits))
-            n = f"(N={size})"
+            n = f"N={size}"
             path = [*leaf.path]
             plain, at = tuple(path), last
             if last is None:
@@ -1542,7 +1542,7 @@ class Arranged:
         """The table of a page, its first part, and whether its row groups fold."""
         board = Board(self.look)
         board.mark = self.mark
-        board.count_text = "(N={n})"
+        board.count_text = "N={n}"
         board.columns = self.columns(page)
         for step in self.beside:
             step.page(board, page)

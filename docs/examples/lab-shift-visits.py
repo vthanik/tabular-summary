@@ -11,7 +11,7 @@ import tabsummary as ts
 
 adsl = pd.read_csv("data/adsl.csv")
 adlb = pd.read_csv("data/adlb.csv")
-arms = ["Placebo", "Low Dose", "High Dose"]
+arms = ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]
 safety = ts.subject_data(
     adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"}, levels={"TRT01A": arms}
 )

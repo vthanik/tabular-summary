@@ -1,0 +1,11 @@
+Table 1. Clinical trials submitted in support of safety
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Trial                                                                                                            Subjects  Centers and
+identifier   Trial population                Trial design               Regimen (number randomized), duration  randomized  countries
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Pilot study  Subjects with mild to moderate  Randomized, double-blind,  Xanomeline 81 mg (N=84), 26 weeks             254  Centers: 17
+             Alzheimer's disease             placebo-controlled         Xanomeline 54 mg (N=84), 26 weeks                  Countries: 1
+                                                                        Placebo (N=86), 26 weeks
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Source: ADSL.
+Abbreviation: N, number of subjects in the treatment arm.

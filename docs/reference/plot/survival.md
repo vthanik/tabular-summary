@@ -392,7 +392,7 @@ ts.plot.survival(
     event={"DCSREAS": reasons},
     empty="no",
     by="TRT01A",
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     time_unit="days",
 ).y_axis(label="Still in treatment (%)")
 ```

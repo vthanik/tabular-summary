@@ -1,22 +1,22 @@
-                          Table 14.3.4.22
-                   High liver tests by quadrant
-                         Safety population
-───────────────────────────────────────────────────────────────────
-                           Placebo       Low Dose       High Dose
-                           (N=86)         (N=96)         (N=72)
-                           n/N (%)        n/N (%)        n/N (%)
-───────────────────────────────────────────────────────────────────
+                                Table 14.3.4.22
+                          High liver tests by quadrant
+                               Safety population
+────────────────────────────────────────────────────────────────────────────────
+                           Placebo     Xanomeline Low Dose  Xanomeline High Dose
+                            N=86              N=96                  N=72
+                           n/N (%)           n/N (%)              n/N (%)
+────────────────────────────────────────────────────────────────────────────────
 ALT or AST at least 3 x ULN, bilirubin at least 2 x ULN
-  Both high              1/84 (  1.2)   0/90           0/72
-  Only bilirubin high    0/84           0/90           1/72 (  1.4)
-  Only the enzyme high   1/84 (  1.2)   1/90 (  1.1)   1/72 (  1.4)
-  Total                 84/84 (100)    90/90 (100)    72/72 (100)
+  Both high              1/84 (  1.2)      0/90                 0/72
+  Only bilirubin high    0/84              0/90                 1/72 (  1.4)
+  Only the enzyme high   1/84 (  1.2)      1/90 (  1.1)         1/72 (  1.4)
+  Total                 84/84 (100)       90/90 (100)          72/72 (100)
 
 Alkaline phosphatase at least 2 x ULN, bilirubin at least 2 x ULN
-  Both high              1/84 (  1.2)   0/90           0/72
-  Only bilirubin high    0/84           0/90           1/72 (  1.4)
-  Only the enzyme high   2/84 (  2.4)   0/90           1/72 (  1.4)
-  Total                 84/84 (100)    90/90 (100)    72/72 (100)
-───────────────────────────────────────────────────────────────────
+  Both high              1/84 (  1.2)      0/90                 0/72
+  Only bilirubin high    0/84              0/90                 1/72 (  1.4)
+  Only the enzyme high   2/84 (  2.4)      0/90                 1/72 (  1.4)
+  Total                 84/84 (100)       90/90 (100)          72/72 (100)
+────────────────────────────────────────────────────────────────────────────────
 Percentages: 100 % is the subjects with a record.
 Abbreviation: ULN, upper limit of normal.

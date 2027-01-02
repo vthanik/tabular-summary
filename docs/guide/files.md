@@ -15,7 +15,7 @@ safety = ts.subject_data(
     by="TRT01A",
     where={"SAFFL": "Y"},
     levels={
-        "TRT01A": ["Placebo", "Low Dose", "High Dose"],
+        "TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
         "SEX": {"Women": "F", "Men": "M"},
     },
     labels={
@@ -195,7 +195,7 @@ smaller margins, `.page(margins=0.5)`, or fewer decimals.
 To choose the columns of each page, list the labels:
 
 ```{.python .pages}
-events.page_breaks(column_groups=[["Placebo", "Low Dose"], ["High Dose"]])
+events.page_breaks(column_groups=[["Placebo", "Xanomeline Low Dose"], ["Xanomeline High Dose"]])
 ```
 
 [A complete example](../examples/wide-table.md) has three columns for each treatment. The website of `tabreport`
@@ -243,7 +243,7 @@ In `python` or `ipython`, enter the name of the table. It is shown as text:
     >>> table
     ────────────────────────────────────
                    Men          Women
-    age          (N=138)       (N=90)
+    age           N=138         N=90
     ────────────────────────────────────
     n          138           90
     Mean (SD)   63.3 (9.14)  61.1 (8.85)
@@ -267,7 +267,7 @@ In `python` or `ipython`, enter the name of the table. It is shown as text:
     Out[5]:
     ────────────────────────────────────
                    Men          Women
-    age          (N=138)       (N=90)
+    age           N=138         N=90
     ────────────────────────────────────
     n          138           90
     Mean (SD)   63.3 (9.14)  61.1 (8.85)

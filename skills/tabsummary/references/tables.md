@@ -112,14 +112,21 @@ table = (
 ```python
 table = safety.table(
     adae, columns="TRT01A", stats_in_columns=True, where={"TRTEMFL": "Y"}
-).add_count("AEDECOD", stats=["n (%)", "events"], at_least="10%", sort_by="High Dose")
+).add_count(
+    "AEDECOD", stats=["n (%)", "events"], at_least="10%", sort_by="Xanomeline High Dose"
+)
 ```
 
 One header over several columns is a dictionary inside the dictionary:
 
 ```python
 table = table.column_headers(
-    {"Active treatment": {"Low Dose": "54 mg", "High Dose": "81 mg"}}
+    {
+        "Active treatment": {
+            "Xanomeline Low Dose": "54 mg",
+            "Xanomeline High Dose": "81 mg",
+        }
+    }
 )
 ```
 
@@ -185,7 +192,7 @@ table = (
 table = (
     safety.table(adae, where={"TRTEMFL": "Y"})
     .add_count("AEDECOD", at_least="10%")
-    .add_comparison("difference (ci)", "p-value", reference="Placebo", groups="High Dose", tests="fisher")
+    .add_comparison("difference (ci)", "p-value", reference="Placebo", groups="Xanomeline High Dose", tests="fisher")
 )
 ```
 
@@ -262,7 +269,7 @@ table = (
     .title("Table 14.3.4.1", "{PARAM}")
     .row_labels(header="Statistic")
     .page_breaks(
-        column_groups=[["Placebo", "Low Dose"], ["High Dose"]],
+        column_groups=[["Placebo", "Xanomeline Low Dose"], ["Xanomeline High Dose"]],
         keep_together="AVISIT",
     )
 )
@@ -334,7 +341,7 @@ efficacy = ts.subject_data(
     id="USUBJID",
     by="TRT01P",
     where={"EFFFL": "Y"},
-    levels={"TRT01P": ["Placebo", "Low Dose", "High Dose"], "AVISIT": visits},
+    levels={"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"], "AVISIT": visits},
     labels={"CHG": "Change from baseline", "BASE": "baseline score", "AVISIT": "Visit"},
 )
 table = (

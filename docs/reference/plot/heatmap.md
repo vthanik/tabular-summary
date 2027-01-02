@@ -79,7 +79,7 @@
 
     - `True`: smallest number first, or A to Z.
     - `False`: largest number first, or Z to A.
-    - A list with one value for each name, if `sort_by` is a list: `sort_by=["Placebo", "High Dose"],
+    - A list with one value for each name, if `sort_by` is a list: `sort_by=["Placebo", "Xanomeline High Dose"],
       ascending=[False, True]`.
 
     For percentages only.
@@ -117,7 +117,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AEBODSYS": "System organ class", "AEDECOD": "Adverse event"},
 )
 ```
@@ -156,7 +156,7 @@ safety.plot.heatmap(
 By default, the groups are the columns, as above. Here, the visits are the columns:
 
 ```python
-high = {"TRT01A": "High Dose", "AVISITN": ">1"}
+high = {"TRT01A": "Xanomeline High Dose", "AVISITN": ">1"}
 ts.plot.heatmap(
     adlb.merge(adsl[["USUBJID", "TRT01A"]]),
     "PCHG",
@@ -177,7 +177,7 @@ ts.plot.heatmap(
     columns="AVISIT",
     panels="TRT01A",
     where={"AVISITN": ">1"},
-    levels={"TRT01A": ["Placebo", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline High Dose"]},
     labels={**names, "TRT01A": "Treatment"},
 )
 ```

@@ -99,7 +99,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline High Dose"]},
 )
 ```
 
@@ -146,7 +146,7 @@ for the color of a group:
 ```python
 (
     plot.data_labels(fontsize=8)
-    .group("High Dose", color="firebrick", marker="circle")
+    .group("Xanomeline High Dose", color="firebrick", marker="circle")
     .x_axis(label="High dose minus placebo (percentage points)", limits=(-10, 30))
     .y_axis(label="Fisher exact test, p-value")
 )
@@ -214,7 +214,7 @@ three = safety.plot.volcano(
     adae,
     "AEDECOD",
     where=began,
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     reference="Placebo",
     label_points=3,
 )
@@ -238,7 +238,7 @@ safety.plot.volcano(
     "AEDECOD",
     where=began,
     levels={
-        "TRT01A": {"Placebo": "Placebo", "Any dose": ["Low Dose", "High Dose"]}
+        "TRT01A": {"Placebo": "Placebo", "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"]}
     },
     reference="Placebo",
     label_points=5,

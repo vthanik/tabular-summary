@@ -1,39 +1,39 @@
-                  Table 14.3.4.20
-                    Liver events
-                 Safety population
-────────────────────────────────────────────────────
-                           Low Dose      High Dose
-                            (N=96)        (N=72)
-                           n/N (%)        n/N (%)
-────────────────────────────────────────────────────
+                         Table 14.3.4.20
+                           Liver events
+                        Safety population
+──────────────────────────────────────────────────────────────────
+                         Xanomeline Low Dose  Xanomeline High Dose
+                                N=96                  N=72
+                               n/N (%)              n/N (%)
+──────────────────────────────────────────────────────────────────
 Subjects with an event
-  Any liver event        36/96 (37.5)  18/72 ( 25.0)
-  Stopping event         16/96 (16.7)   8/72 ( 11.1)
-  Monitoring event only  20/96 (20.8)  10/72 ( 13.9)
+  Any liver event           36/96 (37.5)         18/72 ( 25.0)
+  Stopping event            16/96 (16.7)          8/72 ( 11.1)
+  Monitoring event only     20/96 (20.8)         10/72 ( 13.9)
 
 Stopping events
   Start of the event
-    On treatment         13/16 (81.3)   7/ 8 ( 87.5)
-    After treatment       3/16 (18.8)   1/ 8 ( 12.5)
+    On treatment            13/16 (81.3)          7/ 8 ( 87.5)
+    After treatment          3/16 (18.8)          1/ 8 ( 12.5)
 
   Resolved
-    Yes                  12/16 (75.0)   8/ 8 (100)
-    No                    3/16 (18.8)   0/8
-    No follow-up          1/16 ( 6.3)   0/8
+    Yes                     12/16 (75.0)          8/ 8 (100)
+    No                       3/16 (18.8)          0/8
+    No follow-up             1/16 ( 6.3)          0/8
 
   Treatment started again
-    Yes                   6/16 (37.5)   5/ 8 ( 62.5)
-    No                   10/16 (62.5)   3/ 8 ( 37.5)
+    Yes                      6/16 (37.5)          5/ 8 ( 62.5)
+    No                      10/16 (62.5)          3/ 8 ( 37.5)
 
 Monitoring events
   Start of the event
-    On treatment         16/20 (80.0)   7/10 ( 70.0)
-    After treatment       4/20 (20.0)   3/10 ( 30.0)
+    On treatment            16/20 (80.0)          7/10 ( 70.0)
+    After treatment          4/20 (20.0)          3/10 ( 30.0)
 
   Resolved
-    Yes                  14/20 (70.0)   6/10 ( 60.0)
-    No                    3/20 (15.0)   3/10 ( 30.0)
-    No follow-up          3/20 (15.0)   1/10 ( 10.0)
-────────────────────────────────────────────────────
+    Yes                     14/20 (70.0)          6/10 ( 60.0)
+    No                       3/20 (15.0)          3/10 ( 30.0)
+    No follow-up             3/20 (15.0)          1/10 ( 10.0)
+──────────────────────────────────────────────────────────────────
 Stopping events and Monitoring events: 100 % is the subjects with a
 value for the label above the rows.

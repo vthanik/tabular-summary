@@ -1,35 +1,35 @@
-                                                  Table 14.3.4.11
-                                         Laboratory: increase of the grade
-                                                 Safety population
-────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                                                      Increase of the grade
-                                             ───────────────────────────────────────────────────────────────────────
-                                              No increase   Any increase  To grade 2 or higher  To grade 3 or higher
-Test                              Treatment     n/N (%)       n/N (%)           n/N (%)               n/N (%)
-────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-Alanine Aminotransferase (U/L)    Placebo    77/84 ( 91.7)   7/84 ( 8.3)       2/84 (2.4)            0/84
-                                  Low Dose   83/91 ( 91.2)   8/91 ( 8.8)       0/91                  0/91
-                                  High Dose  65/72 ( 90.3)   7/72 ( 9.7)       1/72 (1.4)            0/72
+                                                        Table 14.3.4.11
+                                               Laboratory: increase of the grade
+                                                       Safety population
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                 Increase of the grade
+                                                        ───────────────────────────────────────────────────────────────────────
+                                                         No increase   Any increase  To grade 2 or higher  To grade 3 or higher
+Test                              Treatment                n/N (%)       n/N (%)           n/N (%)               n/N (%)
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Alanine Aminotransferase (U/L)    Placebo               77/84 ( 91.7)   7/84 ( 8.3)       2/84 (2.4)            0/84
+                                  Xanomeline Low Dose   83/91 ( 91.2)   8/91 ( 8.8)       0/91                  0/91
+                                  Xanomeline High Dose  65/72 ( 90.3)   7/72 ( 9.7)       1/72 (1.4)            0/72
 
-Aspartate Aminotransferase (U/L)  Placebo    75/84 ( 89.3)   9/84 (10.7)       2/84 (2.4)            0/84
-                                  Low Dose   81/91 ( 89.0)  10/91 (11.0)       1/91 (1.1)            0/91
-                                  High Dose  67/72 ( 93.1)   5/72 ( 6.9)       1/72 (1.4)            0/72
+Aspartate Aminotransferase (U/L)  Placebo               75/84 ( 89.3)   9/84 (10.7)       2/84 (2.4)            0/84
+                                  Xanomeline Low Dose   81/91 ( 89.0)  10/91 (11.0)       1/91 (1.1)            0/91
+                                  Xanomeline High Dose  67/72 ( 93.1)   5/72 ( 6.9)       1/72 (1.4)            0/72
 
-Bilirubin (umol/L)                Placebo    79/84 ( 94.0)   5/84 ( 6.0)       1/84 (1.2)            1/84 (1.2)
-                                  Low Dose   88/90 ( 97.8)   2/90 ( 2.2)       1/90 (1.1)            0/90
-                                  High Dose  68/72 ( 94.4)   4/72 ( 5.6)       2/72 (2.8)            0/72
+Bilirubin (umol/L)                Placebo               79/84 ( 94.0)   5/84 ( 6.0)       1/84 (1.2)            1/84 (1.2)
+                                  Xanomeline Low Dose   88/90 ( 97.8)   2/90 ( 2.2)       1/90 (1.1)            0/90
+                                  Xanomeline High Dose  68/72 ( 94.4)   4/72 ( 5.6)       2/72 (2.8)            0/72
 
-Leukocytes (10^9/L)               Placebo    77/84 ( 91.7)   7/84 ( 8.3)       0/84                  0/84
-                                  Low Dose   84/91 ( 92.3)   7/91 ( 7.7)       2/91 (2.2)            0/91
-                                  High Dose  70/72 ( 97.2)   2/72 ( 2.8)       1/72 (1.4)            0/72
+Leukocytes (10^9/L)               Placebo               77/84 ( 91.7)   7/84 ( 8.3)       0/84                  0/84
+                                  Xanomeline Low Dose   84/91 ( 92.3)   7/91 ( 7.7)       2/91 (2.2)            0/91
+                                  Xanomeline High Dose  70/72 ( 97.2)   2/72 ( 2.8)       1/72 (1.4)            0/72
 
-Lymphocytes Abs (10^9/L)          Placebo    76/82 ( 92.7)   6/82 ( 7.3)       1/82 (1.2)            0/82
-                                  Low Dose   86/90 ( 95.6)   4/90 ( 4.4)       1/90 (1.1)            0/90
-                                  High Dose  66/70 ( 94.3)   4/70 ( 5.7)       0/70                  0/70
+Lymphocytes Abs (10^9/L)          Placebo               76/82 ( 92.7)   6/82 ( 7.3)       1/82 (1.2)            0/82
+                                  Xanomeline Low Dose   86/90 ( 95.6)   4/90 ( 4.4)       1/90 (1.1)            0/90
+                                  Xanomeline High Dose  66/70 ( 94.3)   4/70 ( 5.7)       0/70                  0/70
 
-Platelet (10^9/L)                 Placebo    84/84 (100)     0/84              0/84                  0/84
-                                  Low Dose   90/90 (100)     0/90              0/90                  0/90
-                                  High Dose  71/72 ( 98.6)   1/72 ( 1.4)       0/72                  0/72
-────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Platelet (10^9/L)                 Placebo               84/84 (100)     0/84              0/84                  0/84
+                                  Xanomeline Low Dose   90/90 (100)     0/90              0/90                  0/90
+                                  Xanomeline High Dose  71/72 ( 98.6)   1/72 ( 1.4)       0/72                  0/72
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Treatment: only the subjects with a record are counted, 247 of 254.
 Percentages: 100 % is the total of the row over all values of Increase of the grade.

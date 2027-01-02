@@ -337,7 +337,9 @@ def test_one_country_is_one_page_and_n_is_that_of_the_study():
     table = pilot_safety().table(pilot("adae"), pages="COUNTRY").add_count(rows="Any")
     page = only_page(table)
     assert page.label.endswith("United States")
-    assert n_of(page) == {"Placebo": 86, "Low Dose": 96, "High Dose": 72}
+    assert n_of(page) == {
+        "Placebo": 86, "Xanomeline Low Dose": 96, "Xanomeline High Dose": 72,
+    }
 
 
 def test_each_site_has_its_own_n():
@@ -363,7 +365,8 @@ def test_the_laboratory_shift_of_the_pilot_study():
                                  levels={"BTOXGR": [0, 1, 2, 3]})  # fmt: skip
     table = table.add_count("BTOXGR").add_denominator()
     full = data[data["PARAMCD"] == "WBC"].merge(pilot("adsl")[["USUBJID", "TRT01A"]])
-    assert sorted(ends(table)) == ["High Dose", "Low Dose", "Placebo"]
+    arms = ["Placebo", "Xanomeline High Dose", "Xanomeline Low Dose"]
+    assert sorted(ends(table)) == arms
     for page in table.pages:
         arm = page.label.split(": ")[-1].partition(" (N=")[0]
         own = full[full["TRT01A"] == arm]
@@ -375,7 +378,8 @@ def test_the_laboratory_shift_of_the_pilot_study():
 
 def test_a_treatment_with_a_number_column_beside_it_follows_this_number():
     table = pilot_safety().table(pilot("adae"), pages="TRT01A").add_count(rows="Any")
-    assert ends(table) == ["Placebo", "Low Dose", "High Dose"]  # TRT01AN 1 2 3
+    # TRT01AN 1 2 3
+    assert ends(table) == ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]
 
 
 def test_a_page_column_that_nobody_has_stops():

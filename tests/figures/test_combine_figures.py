@@ -123,7 +123,9 @@ def test_a_note_of_all_figures_stands_there_once(means):
 def test_one_legend_if_all_would_show_the_same(means):
     small = means.legend("bottom")
     page, placed = ts.plot.combine([small, small])._sheet()
-    assert [k.entry.label for k in page.keys] == ["Placebo", "Low Dose", "High Dose"]
+    assert [k.entry.label for k in page.keys] == [
+        "Placebo", "Xanomeline Low Dose", "Xanomeline High Dose",
+    ]
     assert not any(one.page.keys for one in placed)
 
 
@@ -136,7 +138,7 @@ def test_different_legends_stay_with_their_figures(means):
 
 def test_names_at_the_lines_need_no_legend(means):
     named = means.legend("lines")
-    page, placed = ts.plot.combine([named, named]).layout(width=11)._sheet()
+    page, placed = ts.plot.combine([named, named]).layout(width=13)._sheet()
     assert not page.keys
     assert not any(one.page.keys for one in placed)
 

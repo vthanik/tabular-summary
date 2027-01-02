@@ -125,7 +125,7 @@ patients = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"HOUR": "Hours after the dose", "AVAL": "Concentration (ug/mL)"},
 )
 half = patients.plot.concentration(

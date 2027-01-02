@@ -1,25 +1,24 @@
-                             Table 14.3.5.8
-                     Increase in QTcF from baseline
-                            Safety population
-─────────────────────────────────────────────────────────────────────────
-                                      Increase in QTcF
-                    ─────────────────────────────────────────────────────
-                    30 ms or less  More than 30 to 60 ms  More than 60 ms
-Visit    Treatment     n/N (%)            n/N (%)             n/N (%)
-─────────────────────────────────────────────────────────────────────────
-Week 8   Placebo    71/72 (98.6)        1/72 ( 1.4)         0/72
-         Low Dose   56/60 (93.3)        3/60 ( 5.0)         1/60 (1.7)
-         High Dose  49/56 (87.5)        7/56 (12.5)         0/56
+                                   Table 14.3.5.8
+                           Increase in QTcF from baseline
+                                 Safety population
+────────────────────────────────────────────────────────────────────────────────────
+                                                 Increase in QTcF
+                               ─────────────────────────────────────────────────────
+                               30 ms or less  More than 30 to 60 ms  More than 60 ms
+Visit    Treatment                n/N (%)            n/N (%)             n/N (%)
+────────────────────────────────────────────────────────────────────────────────────
+Week 8   Placebo               71/72 (98.6)        1/72 ( 1.4)         0/72
+         Xanomeline Low Dose   56/60 (93.3)        3/60 ( 5.0)         1/60 (1.7)
+         Xanomeline High Dose  49/56 (87.5)        7/56 (12.5)         0/56
 
-Week 16  Placebo    65/67 (97.0)        2/67 ( 3.0)         0/67
-         Low Dose   41/42 (97.6)        0/42                1/42 (2.4)
-         High Dose  35/37 (94.6)        2/37 ( 5.4)         0/37
+Week 16  Placebo               65/67 (97.0)        2/67 ( 3.0)         0/67
+         Xanomeline Low Dose   41/42 (97.6)        0/42                1/42 (2.4)
+         Xanomeline High Dose  35/37 (94.6)        2/37 ( 5.4)         0/37
 
-Week 24  Placebo    56/58 (96.6)        2/58 ( 3.4)         0/58
-         Low Dose   24/27 (88.9)        3/27 (11.1)         0/27
-         High Dose  28/30 (93.3)        2/30 ( 6.7)         0/30
-─────────────────────────────────────────────────────────────────────────
+Week 24  Placebo               56/58 (96.6)        2/58 ( 3.4)         0/58
+         Xanomeline Low Dose   24/27 (88.9)        3/27 (11.1)         0/27
+         Xanomeline High Dose  28/30 (93.3)        2/30 ( 6.7)         0/30
+────────────────────────────────────────────────────────────────────────────────────
 Treatment: only the subjects with a record are counted, 188 of 254.
-Percentages: 100 % is the total of the row over all values of Increase in
-QTcF.
+Percentages: 100 % is the total of the row over all values of Increase in QTcF.
 QTcF = QT interval corrected for heart rate by Fridericia's formula.

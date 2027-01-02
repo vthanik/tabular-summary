@@ -14,7 +14,7 @@ adsl = adsl.join(onset, on="USUBJID", how="left").with_columns(
     LANE=pl.lit("Time on treatment")
 )
 arms = {}
-for arm in ["Placebo", "Low Dose", "High Dose"]:
+for arm in ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]:
     had = adsl.filter(pl.col("TRT01A") == arm)["ONSET"].is_not_null()
     arms[f"{arm}\n{had.sum()} of {len(had)} ({had.mean():.1%})"] = arm
 safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})

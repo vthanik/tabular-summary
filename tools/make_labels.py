@@ -36,7 +36,7 @@ data = pd.read_csv(DATA / "adsl.csv")
 pyreadstat.write_xport(
     data,
     DATA / "adsl.xpt",
-    column_headers=[LABELS[c] for c in data.columns],
+    column_labels=[LABELS[c] for c in data.columns],
     file_format_version=5,
     table_name="ADSL",
 )

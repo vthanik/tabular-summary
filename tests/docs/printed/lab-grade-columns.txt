@@ -23,7 +23,7 @@ Metabolism
   Sodium (mmol/L)                   84  68 ( 81.0)  15 (17.9)  0        1 (1.2)     0
 ────────────────────────────────────────────────────────────────────────────────────────
 
-Treatment: Low Dose (N=96)
+Treatment: Xanomeline Low Dose (N=96)
 ───────────────────────────────────────────────────────────────────────────────────────
 Panel                                    Grade 0    Grade 1   Grade 2  Grade 3  Grade 4
   Laboratory test                   N     n (%)      n (%)     n (%)    n (%)    n (%)
@@ -45,7 +45,7 @@ Metabolism
   Sodium (mmol/L)                   90  78 (86.7)  12 (13.3)  0           0        0
 ───────────────────────────────────────────────────────────────────────────────────────
 
-Treatment: High Dose (N=72)
+Treatment: Xanomeline High Dose (N=72)
 ───────────────────────────────────────────────────────────────────────────────────────
 Panel                                    Grade 0    Grade 1   Grade 2  Grade 3  Grade 4
   Laboratory test                   N     n (%)      n (%)     n (%)    n (%)    n (%)

@@ -104,7 +104,7 @@ safety.plot.dots(
     adae,
     "AEDECOD",
     where={"TRTEMFL": "Y"},
-    levels={"TRT01A": ["Placebo", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline High Dose"]},
     at_least="8%",
     labels={"AEDECOD": "Adverse event"},
 ).add_comparison("difference (ci)", reference="Placebo")
@@ -119,7 +119,7 @@ Each point is an adverse event. Events that are more frequent with the high dose
 those that are more frequent with placebo on the left. A higher point means a smaller p-value:
 
 ```python
-two_groups = {"TRT01A": ["Placebo", "High Dose"]}
+two_groups = {"TRT01A": ["Placebo", "Xanomeline High Dose"]}
 safety.plot.volcano(
     adae,
     "AEDECOD",

@@ -57,7 +57,7 @@ treated = ts.subject_data(
     pd.read_csv("data/adsl.csv"),
     id="USUBJID",
     by="TRT01A",
-    where={"TRT01A": ["Low Dose", "High Dose"]},
+    where={"TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AVAL": "Concentration (ug/mL)", "HOUR": "Hours"},
 )
 linear = treated.plot.concentration(adpc, "AVAL", x="HOUR")

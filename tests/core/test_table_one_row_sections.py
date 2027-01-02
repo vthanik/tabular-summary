@@ -55,4 +55,4 @@ def test_a_page_without_data_does_not_change_the_others():
     found = lines(table(["Rash"] * 5, pages="sex", only=[3, 5]))
     assert "No data" in found
     assert "mild 0 1 (100)" in found
-    assert found.count("Rash (N=1) (N=1)") == 1
+    assert found.count("Rash N=1 N=1") == 1

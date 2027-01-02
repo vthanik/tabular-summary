@@ -44,149 +44,149 @@ subject | panel | part | group | text | start | end
 5 of 86 (5.8%) | mark | First day of a rash |  | 112 | 112
 01-713-1269 | Placebo
 5 of 86 (5.8%) | mark | First day of a rash |  | 165 | 165
-01-704-1009 | Low Dose
+01-704-1009 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 30
-01-704-1120 | Low Dose
+01-704-1120 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 62
-01-704-1323 | Low Dose
+01-704-1323 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 29
-01-705-1031 | Low Dose
+01-705-1031 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 22
-01-704-1325 | Low Dose
+01-704-1325 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 73
-01-710-1053 | Low Dose
+01-710-1053 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 47
-01-717-1446 | Low Dose
+01-717-1446 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 184
-01-704-1135 | Low Dose
+01-704-1135 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 198
-01-710-1045 | Low Dose
+01-710-1045 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 72
-01-704-1114 | Low Dose
+01-704-1114 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 166
-01-710-1385 | Low Dose
+01-710-1385 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 113
-01-709-1081 | Low Dose
+01-709-1081 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 100
-01-710-1358 | Low Dose
+01-710-1358 | Xanomeline Low Dose
 13 of 96 (13.5%) | bar | Time on treatment |  | 0 | 146
-01-704-1009 | Low Dose
+01-704-1009 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 18 | 30
-01-704-1120 | Low Dose
+01-704-1120 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Moderate |  | 21 | 62
-01-704-1120 | Low Dose
+01-704-1120 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 21 | 62
-01-704-1323 | Low Dose
+01-704-1323 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 27 | 29
-01-705-1031 | Low Dose
+01-705-1031 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 28 | 29
-01-704-1325 | Low Dose
+01-704-1325 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 30 | 73
-01-710-1053 | Low Dose
+01-710-1053 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Moderate |  | 33 | 48
-01-710-1053 | Low Dose
+01-710-1053 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Moderate |  | 33 | 48
-01-717-1446 | Low Dose
+01-717-1446 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 36 | 41
-01-717-1446 | Low Dose
+01-717-1446 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 36 | 41
-01-704-1135 | Low Dose
+01-704-1135 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Severe |  | 38 | 198
-01-704-1135 | Low Dose
+01-704-1135 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 38 | 198
-01-710-1045 | Low Dose
+01-710-1045 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 49 | 76
-01-710-1045 | Low Dose
+01-710-1045 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 49 | 76
-01-704-1114 | Low Dose
+01-704-1114 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 59 | 166
-01-710-1385 | Low Dose
+01-710-1385 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 59 | 113
-01-709-1081 | Low Dose
+01-709-1081 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Moderate |  | 79 | 100
-01-710-1358 | Low Dose
+01-710-1358 | Xanomeline Low Dose
 13 of 96 (13.5%) | inner bar | Mild |  | 96 | 146
-01-704-1009 | Low Dose
+01-704-1009 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 19 | 19
-01-704-1114 | Low Dose
+01-704-1114 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 60 | 60
-01-704-1120 | Low Dose
+01-704-1120 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 22 | 22
-01-704-1135 | Low Dose
+01-704-1135 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 39 | 39
-01-704-1323 | Low Dose
+01-704-1323 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 28 | 28
-01-704-1325 | Low Dose
+01-704-1325 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 31 | 31
-01-705-1031 | Low Dose
+01-705-1031 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 29 | 29
-01-709-1081 | Low Dose
+01-709-1081 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 80 | 80
-01-710-1045 | Low Dose
+01-710-1045 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 50 | 50
-01-710-1053 | Low Dose
+01-710-1053 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 34 | 34
-01-710-1358 | Low Dose
+01-710-1358 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 97 | 97
-01-710-1385 | Low Dose
+01-710-1385 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 60 | 60
-01-717-1446 | Low Dose
+01-717-1446 | Xanomeline Low Dose
 13 of 96 (13.5%) | mark | First day of a rash |  | 37 | 37
-01-704-1332 | High Dose
+01-704-1332 | Xanomeline High Dose
 8 of 72 (11.1%) | bar | Time on treatment |  | 0 | 68
-01-704-1065 | High Dose
+01-704-1065 | Xanomeline High Dose
 8 of 72 (11.1%) | bar | Time on treatment |  | 0 | 60
-01-704-1017 | High Dose
+01-704-1017 | Xanomeline High Dose
 8 of 72 (11.1%) | bar | Time on treatment |  | 0 | 44
-01-709-1168 | High Dose
+01-709-1168 | Xanomeline High Dose
 8 of 72 (11.1%) | bar | Time on treatment |  | 0 | 56
-01-710-1278 | High Dose
+01-710-1278 | Xanomeline High Dose
 8 of 72 (11.1%) | bar | Time on treatment |  | 0 | 65
-01-704-1093 | High Dose
+01-704-1093 | Xanomeline High Dose
 8 of 72 (11.1%) | bar | Time on treatment |  | 0 | 95
-01-717-1174 | High Dose
+01-717-1174 | Xanomeline High Dose
 8 of 72 (11.1%) | bar | Time on treatment |  | 0 | 184
-01-710-1070 | High Dose
+01-710-1070 | Xanomeline High Dose
 8 of 72 (11.1%) | bar | Time on treatment |  | 0 | 137
-01-704-1332 | High Dose
+01-704-1332 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Moderate |  | 1 | 78
-01-704-1332 | High Dose
+01-704-1332 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Moderate |  | 1 | 78
-01-704-1332 | High Dose
+01-704-1332 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Mild |  | 1 | 78
-01-704-1065 | High Dose
+01-704-1065 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Mild |  | 3 | 60
-01-704-1017 | High Dose
+01-704-1017 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Mild |  | 30 | 48
-01-704-1017 | High Dose
+01-704-1017 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Mild |  | 30 | 48
-01-709-1168 | High Dose
+01-709-1168 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Moderate |  | 35 | 71
-01-709-1168 | High Dose
+01-709-1168 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Moderate |  | 35 | 71
-01-710-1278 | High Dose
+01-710-1278 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Mild |  | 45 | 70
-01-710-1278 | High Dose
+01-710-1278 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Mild |  | 45 | 70
-01-704-1093 | High Dose
+01-704-1093 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Mild |  | 50 | 95
-01-717-1174 | High Dose
+01-717-1174 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Severe |  | 93 | 95
-01-710-1070 | High Dose
+01-710-1070 | Xanomeline High Dose
 8 of 72 (11.1%) | inner bar | Mild |  | 95 | 137
-01-704-1017 | High Dose
+01-704-1017 | Xanomeline High Dose
 8 of 72 (11.1%) | mark | First day of a rash |  | 31 | 31
-01-704-1065 | High Dose
+01-704-1065 | Xanomeline High Dose
 8 of 72 (11.1%) | mark | First day of a rash |  | 4 | 4
-01-704-1093 | High Dose
+01-704-1093 | Xanomeline High Dose
 8 of 72 (11.1%) | mark | First day of a rash |  | 51 | 51
-01-704-1332 | High Dose
+01-704-1332 | Xanomeline High Dose
 8 of 72 (11.1%) | mark | First day of a rash |  | 2 | 2
-01-709-1168 | High Dose
+01-709-1168 | Xanomeline High Dose
 8 of 72 (11.1%) | mark | First day of a rash |  | 36 | 36
-01-710-1070 | High Dose
+01-710-1070 | Xanomeline High Dose
 8 of 72 (11.1%) | mark | First day of a rash |  | 96 | 96
-01-710-1278 | High Dose
+01-710-1278 | Xanomeline High Dose
 8 of 72 (11.1%) | mark | First day of a rash |  | 46 | 46
-01-717-1174 | High Dose
+01-717-1174 | Xanomeline High Dose
 8 of 72 (11.1%) | mark | First day of a rash |  | 94 | 94

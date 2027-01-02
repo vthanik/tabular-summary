@@ -1,0 +1,16 @@
+Table 5. Predictors of death
+────────────────────────────────────────────────────────
+              n   Events  Hazard ratio (95% CI)  p-value
+────────────────────────────────────────────────────────
+Treatment
+  Drug A      91    46          reference
+  Drug B      98    57      1.30 (0.88, 1.92)     0.18
+Grade
+  I           66    31          reference
+  II          62    31      1.21 (0.73, 1.99)     0.46
+  III         61    41      1.79 (1.12, 2.86)     0.014
+Age (years)  189   103      1.01 (0.99, 1.02)     0.35
+────────────────────────────────────────────────────────
+Model: 189 of 200 subjects. Missing values: Age (years) (11).
+Cox model, Efron method for ties, Wald confidence limits, Wald tests,
+type 3.

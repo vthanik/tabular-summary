@@ -16,6 +16,7 @@ import hashlib
 import inspect
 import io
 import json
+import os
 import re
 import runpy
 import shutil
@@ -142,8 +143,11 @@ EXAMPLES = {
         "figure-pairs",
         "Regression": "models-beside factors-yes-no figure-odds",
         "Survival": "survival-article factors-survival figure-survival-article",
+        "One trial, from start to end": "trial-characteristics trial-difference "
+        "trial-cross trial-response trial-death trial-survival",
         "Agreement and diagnosis": "diagnosis figure-roc figure-agreement",
         "Reviews and existing results": "review-studies finished-numbers figure-review",
+        "Other data": "sales cars",
     },
     "More": {
         "Page and layout": "page-header one-page-each wide-table no-data "
@@ -350,6 +354,12 @@ MENU = {
     "survival-article": "By sex",
     "factors-survival": "Cox model",
     "figure-survival-article": "Curves of two groups",
+    "trial-characteristics": "Characteristics",
+    "trial-difference": "Difference",
+    "trial-cross": "Cross table",
+    "trial-response": "Logistic model",
+    "trial-death": "Cox model",
+    "trial-survival": "Survival",
     "figure-roc": "ROC curves",
     "figure-agreement": "Bland-Altman plot",
     "finished-numbers": "Numbers from another program",
@@ -384,7 +394,7 @@ REFERENCE = {
             "Decimals and results",
             "Steps and properties that set the decimals, give the numbers behind the "
             "table, or pass it on.",
-            "precision numbers explain to_gt pipe",
+            "precision frame numbers explain to_gt pipe",
         ),
         "table/look": (
             "Titles, borders and files",
@@ -642,36 +652,20 @@ def sheets(report: tr.Report, stem: Path) -> str:
 
 def example(name: str) -> tuple[str, list[list[str]], str, Made] | str:
     """Run one file, and write its page. Gives title, outputs, warnings and HTML."""
-    source = EXAMPLES_OF / f"{name}.py"
-    code = source.read_text("utf-8")
-    title, _, words = (ast.get_docstring(ast.parse(code)) or "").partition("\n\n")
-    code = code.split('"""', 2)[2].strip()
+    source, guide = (EXAMPLES_OF / f"{folder}{name}.py" for folder in ("", "fda/"))
+    title, words, code = _parts(source)
     into, made = OUT / "examples", Made()
-    saved: list[tr.Report] = []
-    save = tr.Report.save
-
-    def keep(self: tr.Report, *files: str, **words: Any) -> tr.Report:
-        saved.append(self)
-        return save(self, *files, **words)
-
-    with contextlib.chdir(into), warnings.catch_warnings(record=True) as seen:
-        warnings.simplefilter("always")
-        try:
-            with mock.patch.object(tr.Report, "save", keep):
-                all_of_it = runpy.run_path(str(source), run_name=name)
-        except Exception as error:
-            if DRAFT:
-                return f"{name}: {type(error).__name__}: {error}"
-            raise
-    told = [str(w.message) for w in seen]
+    try:
+        saved, all_of_it, told = _ran(source)
+        again = _ran(guide) if guide.exists() else None
+    except Exception as error:
+        if DRAFT:
+            return f"{name}: {type(error).__name__}: {error}"
+        raise
     plot = saved[0]._ready()[0].figure is not None
     links = made.put(_links_of(name, code), f"files-{name}")
-    if name in AS_PAGES:
-        show = small_pages(name, into)
-    elif plot:
-        show = shown(all_of_it["figure"])
-    else:
-        show = table(saved[0], WIDE_PAGE)
+    pages = name in AS_PAGES
+    show = small_pages(name, into) if pages else _result(saved[0], all_of_it)
     show = made.put(show, f"examples-{name}")
     if has_tabs(name):
         with contextlib.chdir(into):
@@ -684,10 +678,68 @@ def example(name: str) -> tuple[str, list[list[str]], str, Made] | str:
         show,
         links,
     ]
+    if again:
+        parts.insert(1, f"Below it is also [in the layout of the FDA guide]({FDA}).")
+        parts += _as_in_the_guide(name, guide, again, made)
+        told += again[2]
     (into / f"{name}.md").write_text("\n\n".join(parts), "utf-8")
     rows = [_row(name, title, one) for report in saved for one in report._ready()]
     rows = [row for i, row in enumerate(rows) if row[0] not in [r[0] for r in rows[:i]]]
     return title, rows, "; ".join(told), made
+
+
+def _parts(source: Path) -> tuple[str, str, str]:
+    """The title of a program, the words below it, and the program without them."""
+    code = source.read_text("utf-8")
+    title, _, words = (ast.get_docstring(ast.parse(code)) or "").partition("\n\n")
+    return title, words, code.split('"""', 2)[2].strip()
+
+
+def _ran(source: Path) -> tuple[list[tr.Report], dict[str, Any], list[str]]:
+    """What a program saves, all that it makes, and its warnings."""
+    saved: list[tr.Report] = []
+    save = tr.Report.save
+
+    def keep(self: tr.Report, *files: str, **words: Any) -> tr.Report:
+        saved.append(self)
+        return save(self, *files, **words)
+
+    into = OUT / "examples"
+    with contextlib.chdir(into), warnings.catch_warnings(record=True) as seen:
+        warnings.simplefilter("always")
+        with mock.patch.object(tr.Report, "save", keep):
+            all_of_it = runpy.run_path(str(source), run_name=source.stem)
+    return saved, all_of_it, [str(w.message) for w in seen]
+
+
+def _result(report: tr.Report, all_of_it: dict[str, Any]) -> str:
+    """The figure of a program, or its table."""
+    if report._ready()[0].figure is not None:
+        return shown(all_of_it["figure"])
+    return table(report, WIDE_PAGE)
+
+
+FDA = "#in-the-layout-of-the-fda-guide"
+
+
+def _as_in_the_guide(name: str, source: Path, run: Any, made: Made) -> list[str]:
+    """The same table with the layout of the FDA guide: program, result and files."""
+    title, words, code = _parts(source)
+    shutil.copy(source, OUT / f"examples/{name}-fda.py")
+    files = [(f"{name}-fda.{kind}", label, "") for kind, label in KINDS.items()]
+    files += [(f"data/{file}", file, "") for file in _data_of(code)]
+    steps = (EXAMPLES_OF / f"polars/{name}.py").exists()
+    return [
+        "## In the layout of the FDA guide",
+        f"**{title}.** {words} All tables of the guide: [Tables of the FDA safety "
+        "guide](../guide/fda-tables.md).",
+        f"```python\n{code}\n```",
+        "The tab Polars above shows how to write data steps like these in Polars."
+        if steps
+        else polars_words(code),
+        made.put(_result(run[0][0], run[1]), f"fda-{name}"),
+        made.put(_files(files), f"files-fda-{name}"),
+    ]
 
 
 def _look_on(source: Path, code: str, reports: list[tr.Report]) -> list[see_data.File]:
@@ -737,8 +789,17 @@ def _links_of(name: str, code: str) -> str:
         shutil.copy(polars, OUT / f"examples/{name}-polars.py")
         files[-1] = (f"{name}.py", "Python", ' class="in-pandas"')
         files.append((f"{name}-polars.py", "Python", ' class="in-polars"'))
-    data = dict.fromkeys(re.findall(r"data/([\w.]+)", code))
-    files += [(f"data/{file}", file, "") for file in data]
+    files += [(f"data/{file}", file, "") for file in _data_of(code)]
+    return _files(files)
+
+
+def _data_of(code: str) -> list[str]:
+    """The data files that a program reads."""
+    return list(dict.fromkeys(re.findall(r"data/([\w.]+)", code)))
+
+
+def _files(files: list[tuple[str, str, str]]) -> str:
+    """The links of some files: the file, its label, and the class if it has one."""
     links = "".join(
         f'<a{look} href="{file}" download>{label}</a>\n' for file, label, look in files
     )
@@ -1784,7 +1845,7 @@ def main() -> None:
     names = [name for name in names if name in there]
     pages = [path.relative_to(DOCS) for path in DOCS.rglob("*.md")]
     made, late = Made(), []
-    with ProcessPoolExecutor(2) as pool:
+    with ProcessPoolExecutor(max(2, (os.cpu_count() or 2) // 2)) as pool:
         done = pool.map(page, pages)
         ran = dict(zip(names, pool.map(example, names), strict=True))
         for more, not_yet in done:

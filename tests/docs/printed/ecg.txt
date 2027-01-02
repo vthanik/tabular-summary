@@ -1,17 +1,17 @@
-                           Table 14.3.5.5
-                    QTc interval above the limits
-                          Safety population
-─────────────────────────────────────────────────────────────────────
-                                Placebo      Low Dose     High Dose
-                                 (N=86)       (N=96)        (N=72)
-Test                            n/N (%)      n/N (%)       n/N (%)
-─────────────────────────────────────────────────────────────────────
+                                   Table 14.3.5.5
+                           QTc interval above the limits
+                                 Safety population
+────────────────────────────────────────────────────────────────────────────────────
+                                Placebo    Xanomeline Low Dose  Xanomeline High Dose
+                                  N=86            N=96                  N=72
+Test                            n/N (%)          n/N (%)              n/N (%)
+────────────────────────────────────────────────────────────────────────────────────
 QTcF (ms)
-  Longer than 450 ms           5/73 (6.8)  11/60 (18.3)  10/56 (17.9)
-  Longer than 480 ms           1/73 (1.4)   3/60 ( 5.0)   0/56
-  Longer than 500 ms           0/73         1/60 ( 1.7)   0/56
-  Increase of more than 30 ms  5/73 (6.8)   7/60 (11.7)  10/56 (17.9)
-  Increase of more than 60 ms  0/73         2/60 ( 3.3)   0/56
-─────────────────────────────────────────────────────────────────────
+  Longer than 450 ms           5/73 (6.8)     11/60 (18.3)          10/56 (17.9)
+  Longer than 480 ms           1/73 (1.4)      3/60 ( 5.0)           0/56
+  Longer than 500 ms           0/73            1/60 ( 1.7)           0/56
+  Increase of more than 30 ms  5/73 (6.8)      7/60 (11.7)          10/56 (17.9)
+  Increase of more than 60 ms  0/73            2/60 ( 3.3)           0/56
+────────────────────────────────────────────────────────────────────────────────────
 Percentages: 100 % is the subjects with a record of the same Test.
 QTcF = QT interval corrected for heart rate by Fridericia's formula.

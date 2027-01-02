@@ -30,6 +30,12 @@ related = {"AEREL": ["PROBABLE", "POSSIBLE", None]}
             "Any adverse event leading to death": {"AEOUT": "FATAL"},
         }
     )
+    .column_headers(
+        {
+            "Xanomeline Low Dose": "Xanomeline\nLow Dose",
+            "Xanomeline High Dose": "Xanomeline\nHigh Dose",
+        }
+    )
     .title(
         "Table 14.3.1.2", "Overview of adverse events by severity", "Safety population"
     )

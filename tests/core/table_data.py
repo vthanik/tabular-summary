@@ -182,10 +182,10 @@ def n_of(page: Any) -> dict[Any, int]:
     """N of each column that has one: ``{"Placebo": 4}``, two headings as a pair."""
     found = {}
     for column in page.columns:
-        numbers = re.findall(r"^\(N=(\d+)\)$", "\n".join(column), re.M)
+        numbers = re.findall(r"^N=(\d+)$", "\n".join(column), re.M)
         if numbers:
             assert len(numbers) == 1, f"N twice above one column: {column}"
-            names = tuple(h for h in heading(column) if not h.startswith("(N="))
+            names = tuple(h for h in heading(column) if not h.startswith("N="))
             found[names[0] if len(names) == 1 else names] = int(numbers[0])
     return found
 

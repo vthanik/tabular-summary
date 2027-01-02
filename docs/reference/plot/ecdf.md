@@ -111,7 +111,7 @@ efficacy = ts.subject_data(
     id="USUBJID",
     by="TRT01P",
     where={"EFFFL": "Y"},
-    levels={"TRT01P": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"CHG": "Change in cognitive score"},
 )
 week_24 = {"AVISIT": "Week 24"}
@@ -138,7 +138,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"TRTDURD": "Days on treatment"},
 )
 safety.plot.ecdf("TRTDURD", count="at or above", at={"12 weeks": 84}).x_axis(
@@ -191,8 +191,8 @@ For a print without colors, each group can have its own kind of line:
 (
     efficacy.plot.ecdf(adqs, "CHG", where=week_24)
     .group("Placebo", color="gray", linestyle="dotted")
-    .group("Low Dose", color="#4c8bbf", linestyle="dashed")
-    .group("High Dose", color="#1b3f7a", linestyle="solid")
+    .group("Xanomeline Low Dose", color="#4c8bbf", linestyle="dashed")
+    .group("Xanomeline High Dose", color="#1b3f7a", linestyle="solid")
     .legend("right")
 )
 ```

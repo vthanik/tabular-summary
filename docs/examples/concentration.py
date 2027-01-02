@@ -12,7 +12,10 @@ import tabsummary as ts
 adsl = pd.read_csv("data/adsl.csv")
 adpp = pd.read_csv("data/adpp.csv")
 treated = ts.subject_data(
-    adsl, id="USUBJID", by="TRT01A", where={"TRT01A": ["Low Dose", "High Dose"]}
+    adsl,
+    id="USUBJID",
+    by="TRT01A",
+    where={"TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 (
     treated.table(

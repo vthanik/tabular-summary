@@ -120,7 +120,7 @@ A rate is a fair comparison if the treatments were observed for different length
     Default: the order of `levels`, or the order of the data.
 
 `sort_by`
-:   The name of one treatment, for example `sort_by="High Dose"`: the row with the most subjects there first. Write it in
+:   The name of one treatment, for example `sort_by="Xanomeline High Dose"`: the row with the most subjects there first. Write it in
     place of `sort`, not beside it.
 
 `data`
@@ -368,7 +368,7 @@ events.add_rate(
     time="TRTDURD",
     time_unit="days",
     at_least="12%",
-    sort_by="High Dose",
+    sort_by="Xanomeline High Dose",
 )
 ```
 

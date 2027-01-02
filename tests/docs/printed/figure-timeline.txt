@@ -2,7 +2,7 @@
   Figure 14.3.1.6
   Adverse events of one patient
 
-Timeline of Subject 01-718-1427, High Dose: 12 bars, 7.2 x 2.8 inches
+Timeline of Subject 01-718-1427, Xanomeline High Dose: 12 bars, 7.2 x 2.8 inches
 Arrow at the end of a bar = no end recorded.
 subject | row_group | part | text | group | start | end
 01-718-1427 | Adverse events | bar | Back pain | MILD | 1 | 2

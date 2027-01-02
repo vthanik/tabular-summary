@@ -28,7 +28,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 safety
 ```
@@ -50,7 +50,7 @@ efficacy = ts.subject_data(
     id="USUBJID",
     by="TRT01P",
     where={"EFFFL": "Y"},
-    levels={"TRT01P": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 women = ts.subject_data(
     adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y", "SEX": "F"}
@@ -134,9 +134,9 @@ doses = ts.subject_data(
     levels={
         "TRT01A": {
             "Placebo": "Placebo",
-            "Low dose": "Low Dose",
-            "High dose": "High Dose",
-            "Any dose": ["Low Dose", "High Dose"],
+            "Low dose": "Xanomeline Low Dose",
+            "High dose": "Xanomeline High Dose",
+            "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
         }
     },
 )
@@ -148,7 +148,7 @@ doses.table(adae, total=True).add_count("AEDECOD", at_least="20%")
 **Only some groups.** List the ones that you want. A note says who is left out:
 
 ```python
-safety.table(levels={"TRT01A": ["Placebo", "High Dose"]}).add_count("SEX")
+safety.table(levels={"TRT01A": ["Placebo", "Xanomeline High Dose"]}).add_count("SEX")
 ```
 
 ## One page for each value
@@ -354,7 +354,7 @@ planned = ts.subject_data(
     id="USUBJID",
     by="TRT01P",
     where={"SAFFL": "Y"},
-    levels={"TRT01P": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 planned.table(adae, where=itch).add_count("AEDECOD")
 ```
@@ -421,7 +421,7 @@ finished = pd.DataFrame({
 })
 (
     tr.Report(finished, row_labels="row", pages="SEX")
-    .column_headers({"pbo": "Placebo", "high": "High Dose"}, n=safety)
+    .column_headers({"pbo": "Placebo", "high": "Xanomeline High Dose"}, n=safety)
 )
 ```
 
@@ -431,9 +431,9 @@ Each column header must be the name of a treatment in the subject data, such as 
 |---|---|
 | One group of subjects | `n=safety` or `n=efficacy` |
 | Pages by one or more variables | The same. N is counted for each combination |
-| Numbers from a paper | `n={"Placebo": 86, "High Dose": 72}` |
+| Numbers from a paper | `n={"Placebo": 86, "Xanomeline High Dose": 72}` |
 | Numbers from a paper, with pages | The page first: `n={("F", "Placebo"): 53, ("M", "Placebo"): 33}` |
-| The same N on every page, for example one page for each laboratory test | `n={("all", "Placebo"): 86, ("all", "High Dose"): 72}` |
+| The same N on every page, for example one page for each laboratory test | `n={("all", "Placebo"): 86, ("all", "Xanomeline High Dose"): 72}` |
 | Your own count | `n=adsl.groupby(["SEX", "TRT01A"]).size()` |
 | No N, or another text | `n=False`, or `n_text="{n} subjects"` |
 

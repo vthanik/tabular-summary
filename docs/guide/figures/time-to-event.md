@@ -97,7 +97,7 @@ stopped = ts.plot.cumulative_incidence(
     trial,
     id="USUBJID",
     by="TRT01A",
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     time="TRTDURD",
     event={"Discontinued due to an adverse event": {"DCSREAS": "Adverse event"}},
     competing={"discontinued for another reason": {"DCSREAS": other}},

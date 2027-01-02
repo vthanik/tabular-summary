@@ -11,13 +11,13 @@ import tabsummary as ts
 
 adsl = pd.read_csv("data/cancer_adsl.csv")
 adae = pd.read_csv("data/cancer_adae.csv")
-safety = ts.subject_data(adsl, id="USUBJID", by="TRT01P")
+safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
 blood = adae["AEBODSYS"].str.startswith("Blood")
 adae["CATEGORY"] = adae["AESI"].mask(blood, "Low blood count")
 (
     safety.table(
         adae,
-        columns="TRT01P",
+        columns="TRT01A",
         stats_in_columns=True,
         where={"CATEGORY": ["Immune-mediated", "Low blood count"]},
         labels={

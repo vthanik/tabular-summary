@@ -23,6 +23,12 @@ safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
     )
     .add_count(rows="Any adverse event")
     .add_count("AEDECOD", inside="AEBODSYS", at_least="8%", sort="frequency")
+    .column_headers(
+        {
+            "Xanomeline Low Dose": "Xanomeline\nLow Dose",
+            "Xanomeline High Dose": "Xanomeline\nHigh Dose",
+        }
+    )
     .title("Table 14.3.1.3", "Adverse events: patients and events", "Safety population")
     .save(
         "adverse-events-columns.pdf",

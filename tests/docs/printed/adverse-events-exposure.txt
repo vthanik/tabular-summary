@@ -1,34 +1,35 @@
-                             Table 14.3.1.8
-                  Adverse events per 100 patient-years
-                            Safety population
-─────────────────────────────────────────────────────────────────────────
-                                         Placebo    Low Dose   High Dose
-                                         (N=86)      (N=96)      (N=72)
-                                        ─────────  ──────────  ──────────
+                                       Table 14.3.1.8
+                            Adverse events per 100 patient-years
+                                     Safety population
+────────────────────────────────────────────────────────────────────────────────────────────
+                                         Placebo   Xanomeline Low Dose  Xanomeline High Dose
+                                          N=86            N=96                  N=72
+                                        ─────────  ───────────────────  ────────────────────
 System organ class
-  Preferred term                        n   Rate   n    Rate   n    Rate
-─────────────────────────────────────────────────────────────────────────
-Any adverse event                       65  456.5  84  1202.2  68  1343.3
+  Preferred term                        n   Rate   n        Rate        n         Rate
+────────────────────────────────────────────────────────────────────────────────────────────
+Any adverse event                       65  456.5  84      1202.2       68       1343.3
 
-General disorders and administration    21   75.3  51   366.3  36   260.6
+General disorders and administration    21   75.3  51       366.3       36        260.6
 site conditions
-  Application site pruritus              6   18.4  23   128.0  21   122.9
-  Application site erythema              3    8.9  13    64.6  14    72.8
-  Application site irritation            3    8.9   9    41.7   9    44.8
+  Application site pruritus              6   18.4  23       128.0       21        122.9
+  Application site erythema              3    8.9  13        64.6       14         72.8
+  Application site irritation            3    8.9   9        41.7        9         44.8
 
-Skin and subcutaneous tissue disorders  20   65.8  39   250.5  39   292.4
-  Pruritus                               8   24.7  21   108.1  25   145.4
-  Erythema                               8   23.7  14    71.7  14    77.3
-  Rash                                   5   14.6  13    62.6   8    37.8
+Skin and subcutaneous tissue disorders  20   65.8  39       250.5       39        292.4
+  Pruritus                               8   24.7  21       108.1       25        145.4
+  Erythema                               8   23.7  14        71.7       14         77.3
+  Rash                                   5   14.6  13        62.6        8         37.8
 
-Nervous system disorders                 8   24.4  22   110.7  23   127.0
-  Dizziness                              2    5.9   9    41.4  10    51.0
-─────────────────────────────────────────────────────────────────────────
-Rate = subjects with the event per 100 subject-years at risk. Time at
-risk ends at the first event.
+Nervous system disorders                 8   24.4  22       110.7       23        127.0
+  Dizziness                              2    5.9   9        41.4       10         51.0
+────────────────────────────────────────────────────────────────────────────────────────────
+Rate = subjects with the event per 100 subject-years at risk. Time at risk ends at the first
+event.
 1 year = 365.25 days.
 Preferred term: rows with at least 12% in any group are shown.
+System organ class: not shown without such a row.
 Each subject is counted once in each row and can be in more than one row.
 Excluded from the rates: 2 subjects with missing time on treatment.
-36 events after the end of time on treatment: included. They do not
-shorten the time at risk.
+36 events after the end of time on treatment: included. They do not shorten the time at
+risk.

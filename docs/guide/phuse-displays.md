@@ -52,10 +52,10 @@ safety = ts.subject_data(
     where={"SAFFL": "Y"},
     levels={
         "TRT01A": {
-            "Low Dose": "Low Dose",
-            "High Dose": "High Dose",
+            "Xanomeline Low Dose": "Xanomeline Low Dose",
+            "Xanomeline High Dose": "Xanomeline High Dose",
             "Placebo": "Placebo",
-            "Any dose": ["Low Dose", "High Dose"],
+            "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
         }
     },
     labels={"AEDECOD": "Preferred term"},
@@ -65,7 +65,7 @@ safety = ts.subject_data(
     .add_count(rows="Any adverse event")
     .add_count("AEDECOD", at_least="15%", sort_by="Any dose")
     .add_comparison(
-        "difference (ci)", reference="Placebo", groups=["Low Dose", "High Dose", "Any dose"]
+        "difference (ci)", reference="Placebo", groups=["Xanomeline Low Dose", "Xanomeline High Dose", "Any dose"]
     )
     .title("Table 11.4", "Common adverse events", "Safety population")
 )
@@ -134,8 +134,8 @@ study = ts.subject_data(
     adsl,
     id="USUBJID",
     by="TRT01A",
-    where={"SAFFL": "Y", "TRT01A": ["High Dose", "Placebo"]},
-    levels={"TRT01A": ["High Dose", "Placebo"]},
+    where={"SAFFL": "Y", "TRT01A": ["Xanomeline High Dose", "Placebo"]},
+    levels={"TRT01A": ["Xanomeline High Dose", "Placebo"]},
     labels={"AEDECOD": "Preferred term", "AESEV": "Maximum severity"},
 )
 (

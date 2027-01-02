@@ -1,161 +1,161 @@
-"USUBJID","TRT01P","AGE","SEX","ECOG","STAGE","ITTFL","BOR","BESTCHG","TRTDURM","EOTSTT","DTHMONTH"
-"C-001","Chemotherapy",73,"F",0,"III","Y","SD",-22.8,23.8,"STOPPED",
-"C-002","New drug",75,"M",1,"IV","Y","PR",-43.5,3.9,"STOPPED",
-"C-003","Chemotherapy",71,"M",0,"IV","Y","SD",-17.5,2.2,"STOPPED",9.2
-"C-004","New drug",69,"F",1,"IV","Y","PD",62.7,1.4,"STOPPED",
-"C-005","Chemotherapy",56,"F",0,"III","Y","PR",-66,19.4,"STOPPED",
-"C-006","New drug",64,"M",2,"III","Y","PD",59.7,4.5,"STOPPED",10.8
-"C-007","Chemotherapy",55,"F",0,"III","Y","SD",-21.9,7.3,"STOPPED",
-"C-008","New drug",61,"M",1,"IV","Y","CR",-100,22.8,"STOPPED",
-"C-009","Chemotherapy",71,"F",0,"IV","Y","PD",67.8,1.3,"STOPPED",
-"C-010","New drug",71,"F",1,"III","Y","PD",43.5,4,"STOPPED",
-"C-011","Chemotherapy",79,"M",1,"IV","Y","PR",-33.1,2,"STOPPED",8.1
-"C-012","New drug",60,"M",0,"IV","Y","PR",-42.1,4.8,"STOPPED",14.2
-"C-013","Chemotherapy",69,"M",1,"III","Y","PD",8,5.1,"STOPPED",6.4
-"C-014","New drug",60,"F",1,"IV","Y","CR",-100,29,"ONGOING",
-"C-015","Chemotherapy",47,"M",0,"IV","Y","NE",,6.8,"STOPPED",
-"C-016","New drug",58,"M",1,"III","Y","SD",15.3,2,"STOPPED",3.4
-"C-017","Chemotherapy",73,"F",0,"III","Y","PD",63.9,2,"STOPPED",
-"C-018","New drug",56,"F",0,"III","Y","NE",,12.1,"ONGOING",
-"C-019","Chemotherapy",65,"M",2,"IV","Y","SD",-5.7,9.9,"ONGOING",
-"C-020","New drug",65,"M",0,"III","Y","PR",-36.2,15.6,"ONGOING",
-"C-021","Chemotherapy",50,"M",1,"IV","Y","PD",37.5,1.8,"STOPPED",3.1
-"C-022","New drug",49,"M",2,"IV","Y","PR",-50.4,13.3,"STOPPED",21.6
-"C-023","Chemotherapy",82,"M",1,"IV","Y","PR",-33.1,5.2,"STOPPED",11.5
-"C-024","New drug",66,"F",0,"III","Y","PR",-76.9,17.8,"ONGOING",
-"C-025","Chemotherapy",66,"F",0,"IV","Y","PD",-6.8,9.8,"STOPPED",11.2
-"C-026","New drug",66,"F",0,"III","Y","PD",45.5,3.2,"STOPPED",21.2
-"C-027","Chemotherapy",65,"M",0,"IV","Y","SD",11.1,19.1,"STOPPED",
-"C-028","New drug",60,"M",1,"III","Y","CR",-100,10.7,"ONGOING",
-"C-029","Chemotherapy",61,"F",0,"III","Y","NE",,1.7,"STOPPED",
-"C-030","New drug",67,"F",0,"IV","Y","PR",-53.2,5.5,"STOPPED",
-"C-031","Chemotherapy",60,"F",1,"III","Y","PD",24.5,6,"STOPPED",
-"C-032","New drug",63,"F",2,"IV","Y","NE",,9.7,"STOPPED",
-"C-033","Chemotherapy",74,"F",1,"IV","Y","PR",-86.1,2.4,"STOPPED",10.2
-"C-034","New drug",64,"M",0,"III","Y","PR",-53.4,16.7,"ONGOING",
-"C-035","Chemotherapy",64,"F",0,"III","Y","PR",-81.7,14.7,"STOPPED",
-"C-036","New drug",61,"F",1,"IV","Y","SD",-25.9,12.6,"ONGOING",
-"C-037","Chemotherapy",54,"F",0,"III","Y","PD",2.5,2.7,"STOPPED",
-"C-038","New drug",56,"F",1,"IV","Y","SD",9.9,4.1,"STOPPED",7
-"C-039","Chemotherapy",58,"M",1,"IV","Y","SD",-3.6,6.1,"STOPPED",10.1
-"C-040","New drug",58,"F",0,"IV","Y","PD",28.9,1.3,"STOPPED",
-"C-041","Chemotherapy",69,"F",0,"III","Y","PD",22.4,2.8,"STOPPED",
-"C-042","New drug",76,"M",2,"IV","Y","CR",-100,7.3,"STOPPED",
-"C-043","Chemotherapy",54,"M",1,"IV","Y","PD",15.1,7.4,"STOPPED",
-"C-044","New drug",57,"F",0,"III","Y","SD",5.2,12.4,"ONGOING",
-"C-045","Chemotherapy",40,"F",0,"IV","Y","PD",-6.8,3.5,"STOPPED",
-"C-046","New drug",51,"M",0,"III","Y","PR",-84,17.9,"ONGOING",
-"C-047","Chemotherapy",58,"F",1,"IV","Y","SD",-19.2,15.8,"STOPPED",
-"C-048","New drug",83,"M",0,"IV","Y","SD",1,5,"STOPPED",
-"C-049","Chemotherapy",65,"F",0,"IV","Y","PD",43.1,2.2,"STOPPED",12.8
-"C-050","New drug",62,"M",2,"IV","Y","SD",-1.3,4.5,"STOPPED",
-"C-051","Chemotherapy",71,"M",0,"IV","Y","PD",44.6,4.6,"STOPPED",
-"C-052","New drug",82,"M",1,"IV","Y","PR",-31.4,28.3,"ONGOING",
-"C-053","Chemotherapy",67,"F",0,"IV","Y","PR",-52,2.3,"STOPPED",
-"C-054","New drug",61,"M",2,"IV","Y","CR",-100,21.5,"STOPPED",29.7
-"C-055","Chemotherapy",57,"F",0,"IV","Y","PD",32.3,4.3,"STOPPED",
-"C-056","New drug",60,"M",0,"IV","Y","PR",-39,4.3,"STOPPED",
-"C-057","Chemotherapy",50,"M",1,"IV","Y","PD",-8.1,5.2,"STOPPED",9.1
-"C-058","New drug",65,"F",0,"III","Y","PR",-68.2,11.8,"ONGOING",
-"C-059","Chemotherapy",68,"M",1,"III","Y","PR",-82,13,"STOPPED",
-"C-060","New drug",63,"F",1,"IV","Y","PR",-48.7,9.3,"ONGOING",
-"C-061","Chemotherapy",54,"F",1,"IV","Y","NE",,8.3,"STOPPED",10.7
-"C-062","New drug",74,"M",0,"III","Y","PR",-76.5,14.4,"ONGOING",
-"C-063","Chemotherapy",58,"M",1,"IV","Y","PD",54.6,1.6,"STOPPED",13.9
-"C-064","New drug",65,"M",0,"IV","Y","CR",-100,6.2,"STOPPED",11.5
-"C-065","Chemotherapy",75,"F",0,"III","Y","SD",-23.1,8.6,"STOPPED",11.1
-"C-066","New drug",54,"F",1,"III","Y","SD",-11.3,11.6,"STOPPED",
-"C-067","Chemotherapy",56,"F",0,"III","Y","SD",-26.2,1.9,"STOPPED",14.8
-"C-068","New drug",60,"M",1,"III","Y","SD",-11,1.9,"STOPPED",
-"C-069","Chemotherapy",61,"M",0,"IV","Y","PD",4.8,11.2,"STOPPED",
-"C-070","New drug",78,"F",0,"III","Y","CR",-100,13.6,"ONGOING",
-"C-071","Chemotherapy",58,"M",0,"IV","Y","PR",-39.1,8.2,"STOPPED",15.7
-"C-072","New drug",62,"M",0,"IV","Y","PD",-5.6,1.1,"STOPPED",18.4
-"C-073","Chemotherapy",67,"M",2,"III","Y","PD",6.8,1.2,"STOPPED",3.1
-"C-074","New drug",58,"M",0,"IV","Y","PR",-61.2,6,"STOPPED",
-"C-075","Chemotherapy",48,"M",2,"III","Y","PD",59.2,9.2,"STOPPED",18.7
-"C-076","New drug",61,"F",0,"III","Y","SD",-1.4,7.3,"STOPPED",
-"C-077","Chemotherapy",65,"F",0,"IV","Y","NE",,4.4,"STOPPED",
-"C-078","New drug",59,"F",0,"IV","Y","SD",-26.2,12.2,"STOPPED",
-"C-079","Chemotherapy",60,"M",0,"III","Y","SD",0.2,12.8,"ONGOING",
-"C-080","New drug",67,"M",0,"IV","Y","PR",-56.6,11.8,"ONGOING",
-"C-081","Chemotherapy",67,"F",1,"III","Y","SD",-3.6,12.6,"STOPPED",15.7
-"C-082","New drug",52,"M",0,"III","Y","PR",-67.9,4.3,"STOPPED",
-"C-083","Chemotherapy",73,"M",1,"III","Y","NE",,5.5,"STOPPED",8
-"C-084","New drug",68,"F",0,"IV","Y","PD",45.7,10.7,"ONGOING",
-"C-085","Chemotherapy",61,"M",1,"IV","Y","PR",-81.3,5.2,"STOPPED",6.2
-"C-086","New drug",59,"F",0,"IV","Y","SD",13.4,13.7,"STOPPED",17.5
-"C-087","Chemotherapy",77,"M",2,"IV","Y","SD",18,2.1,"STOPPED",4.5
-"C-088","New drug",70,"M",0,"IV","Y","PR",-72.6,29.9,"ONGOING",
-"C-089","Chemotherapy",67,"M",0,"IV","Y","PD",8.8,2,"STOPPED",
-"C-090","New drug",52,"F",0,"IV","Y","PD",25.3,2.1,"STOPPED",
-"C-091","Chemotherapy",73,"F",2,"IV","Y","PR",-51.3,14.8,"STOPPED",
-"C-092","New drug",61,"M",0,"IV","Y","PR",-85.3,18.7,"STOPPED",
-"C-093","Chemotherapy",77,"M",1,"III","Y","NE",,3.3,"STOPPED",5.2
-"C-094","New drug",78,"F",0,"III","Y","SD",-22.5,19.9,"ONGOING",
-"C-095","Chemotherapy",64,"F",0,"IV","Y","NE",,2.2,"STOPPED",7.3
-"C-096","New drug",81,"F",1,"IV","Y","SD",-26.4,27.4,"ONGOING",
-"C-097","Chemotherapy",69,"F",1,"III","Y","SD",10.9,2,"STOPPED",
-"C-098","New drug",59,"F",1,"IV","Y","PD",68,2,"STOPPED",4.3
-"C-099","Chemotherapy",66,"M",0,"III","Y","PD",5.6,7.4,"STOPPED",
-"C-100","New drug",53,"M",1,"III","Y","SD",7.8,6.1,"STOPPED",
-"C-101","Chemotherapy",46,"F",1,"IV","Y","PR",-86.4,19.5,"STOPPED",
-"C-102","New drug",62,"M",0,"IV","Y","NE",,1.6,"STOPPED",19.8
-"C-103","Chemotherapy",65,"F",0,"IV","Y","PD",8.4,1,"STOPPED",2.4
-"C-104","New drug",57,"F",2,"IV","Y","PD",63.5,5.5,"STOPPED",
-"C-105","Chemotherapy",67,"F",0,"III","Y","CR",-100,10.9,"ONGOING",
-"C-106","New drug",66,"F",1,"IV","Y","PR",-53.5,22.1,"STOPPED",
-"C-107","Chemotherapy",53,"M",1,"IV","Y","PD",46.2,2.7,"STOPPED",6.7
-"C-108","New drug",68,"M",2,"IV","Y","SD",-13.8,16.2,"STOPPED",21.3
-"C-109","Chemotherapy",46,"F",1,"III","Y","PD",2.9,2.4,"STOPPED",7.4
-"C-110","New drug",52,"M",0,"III","Y","PR",-33.8,4.2,"STOPPED",
-"C-111","Chemotherapy",78,"M",1,"III","Y","SD",-18.7,18,"STOPPED",
-"C-112","New drug",62,"M",0,"IV","Y","SD",-20.3,5.2,"STOPPED",
-"C-113","Chemotherapy",60,"F",0,"III","Y","PD",10.9,2,"STOPPED",
-"C-114","New drug",60,"M",2,"III","Y","SD",-1.6,23.3,"STOPPED",
-"C-115","Chemotherapy",69,"M",1,"IV","Y","PD",9.2,3.1,"STOPPED",
-"C-116","New drug",39,"F",0,"IV","Y","SD",-21.7,24,"ONGOING",
-"C-117","Chemotherapy",78,"F",1,"IV","Y","PD",25.8,3,"STOPPED",11
-"C-118","New drug",47,"M",1,"IV","Y","SD",13.2,4.3,"STOPPED",7.5
-"C-119","Chemotherapy",56,"F",0,"IV","Y","PD",12.1,4.3,"STOPPED",22.8
-"C-120","New drug",64,"F",1,"IV","Y","CR",-100,14.6,"ONGOING",
-"C-121","Chemotherapy",50,"M",1,"IV","Y","PR",-40.1,13.3,"STOPPED",
-"C-122","New drug",53,"M",1,"IV","Y","PR",-45.9,15.2,"ONGOING",
-"C-123","Chemotherapy",64,"M",1,"III","Y","PR",-76,10.4,"STOPPED",
-"C-124","New drug",75,"F",1,"IV","Y","SD",-27.3,5.1,"STOPPED",
-"C-125","Chemotherapy",47,"F",1,"IV","Y","PR",-65.7,15,"STOPPED",21
-"C-126","New drug",52,"F",0,"III","Y","CR",-100,15.9,"ONGOING",
-"C-127","Chemotherapy",53,"F",0,"III","Y","NE",,17.5,"STOPPED",
-"C-128","New drug",70,"F",1,"IV","Y","SD",4.5,17.4,"STOPPED",23.3
-"C-129","Chemotherapy",75,"F",0,"III","Y","PR",-85.8,9.7,"STOPPED",
-"C-130","New drug",84,"F",1,"III","Y","PR",-37.9,3.8,"STOPPED",
-"C-131","Chemotherapy",67,"F",1,"IV","Y","SD",-15.4,4.6,"STOPPED",6.1
-"C-132","New drug",60,"F",0,"IV","Y","PD",-5,4,"STOPPED",11.6
-"C-133","Chemotherapy",65,"F",0,"IV","Y","PD",28.4,13,"STOPPED",15.8
-"C-134","New drug",66,"M",0,"IV","Y","NE",,1.2,"STOPPED",11.2
-"C-135","Chemotherapy",70,"F",2,"IV","Y","PD",30.8,3.6,"STOPPED",7.2
-"C-136","New drug",70,"F",1,"III","Y","PD",17.9,15.3,"STOPPED",28.4
-"C-137","Chemotherapy",67,"M",1,"IV","Y","PD",-0.7,8.1,"STOPPED",21.4
-"C-138","New drug",66,"F",1,"IV","Y","SD",-14.8,6.3,"STOPPED",
-"C-139","Chemotherapy",52,"F",2,"III","Y","PR",-34.6,3.1,"STOPPED",14
-"C-140","New drug",58,"F",0,"IV","Y","PR",-52.2,7.7,"STOPPED",16.4
-"C-141","Chemotherapy",70,"M",1,"IV","Y","SD",-11.9,5.6,"STOPPED",17.1
-"C-142","New drug",69,"M",0,"IV","Y","PR",-78.9,15.9,"STOPPED",27.9
-"C-143","Chemotherapy",52,"F",2,"IV","Y","SD",-8,13.9,"STOPPED",
-"C-144","New drug",70,"M",1,"III","Y","SD",-0.7,13.4,"STOPPED",17.6
-"C-145","Chemotherapy",61,"M",0,"III","Y","SD",-5.5,5.5,"STOPPED",18.7
-"C-146","New drug",59,"F",0,"IV","Y","SD",15.3,1.2,"STOPPED",7.7
-"C-147","Chemotherapy",65,"M",1,"III","Y","PR",-55.9,10.6,"STOPPED",
-"C-148","New drug",34,"F",0,"IV","Y","SD",13.8,14.3,"STOPPED",
-"C-149","Chemotherapy",61,"M",1,"IV","Y","SD",-2.7,1.1,"STOPPED",9.1
-"C-150","New drug",57,"F",1,"IV","Y","SD",-28,9.5,"STOPPED",
-"C-151","Chemotherapy",65,"M",1,"III","Y","PR",-40.5,18.1,"ONGOING",
-"C-152","New drug",64,"M",1,"III","Y","SD",-26.6,11.3,"STOPPED",
-"C-153","Chemotherapy",62,"M",1,"IV","Y","SD",10,1,"STOPPED",18.5
-"C-154","New drug",61,"F",1,"III","Y","SD",-13.4,13.8,"ONGOING",
-"C-155","Chemotherapy",73,"M",0,"IV","Y","SD",6,10.4,"ONGOING",
-"C-156","New drug",52,"F",0,"IV","Y","SD",0.1,10.8,"ONGOING",
-"C-157","Chemotherapy",75,"F",0,"IV","Y","SD",-27.2,3.4,"STOPPED",15.5
-"C-158","New drug",70,"F",1,"IV","Y","PR",-64.7,5.6,"STOPPED",21.6
-"C-159","Chemotherapy",71,"M",0,"IV","Y","SD",-2.6,9,"STOPPED",10.7
-"C-160","New drug",61,"F",1,"IV","Y","NE",,9.1,"STOPPED",13.4
+"USUBJID","TRT01P","TRT01A","AGE","SEX","ECOG","STAGE","ITTFL","SAFFL","BOR","BESTCHG","TRTDURM","EOTSTT","DTHMONTH"
+"C-001","Chemotherapy","Chemotherapy",73,"F",0,"III","Y","Y","SD",-22.8,23.8,"STOPPED",
+"C-002","New drug","New drug",75,"M",1,"IV","Y","Y","PR",-43.5,3.9,"STOPPED",
+"C-003","Chemotherapy","Chemotherapy",71,"M",0,"IV","Y","Y","SD",-17.5,2.2,"STOPPED",9.2
+"C-004","New drug","New drug",69,"F",1,"IV","Y","Y","PD",62.7,1.4,"STOPPED",
+"C-005","Chemotherapy","Chemotherapy",56,"F",0,"III","Y","Y","PR",-66,19.4,"STOPPED",
+"C-006","New drug","New drug",64,"M",2,"III","Y","Y","PD",59.7,4.5,"STOPPED",10.8
+"C-007","Chemotherapy","Chemotherapy",55,"F",0,"III","Y","Y","SD",-21.9,7.3,"STOPPED",
+"C-008","New drug","New drug",61,"M",1,"IV","Y","Y","CR",-100,22.8,"STOPPED",
+"C-009","Chemotherapy","Chemotherapy",71,"F",0,"IV","Y","Y","PD",67.8,1.3,"STOPPED",
+"C-010","New drug","New drug",71,"F",1,"III","Y","Y","PD",43.5,4,"STOPPED",
+"C-011","Chemotherapy","Chemotherapy",79,"M",1,"IV","Y","Y","PR",-33.1,2,"STOPPED",8.1
+"C-012","New drug","New drug",60,"M",0,"IV","Y","Y","PR",-42.1,4.8,"STOPPED",14.2
+"C-013","Chemotherapy","Chemotherapy",69,"M",1,"III","Y","Y","PD",8,5.1,"STOPPED",6.4
+"C-014","New drug","New drug",60,"F",1,"IV","Y","Y","CR",-100,29,"ONGOING",
+"C-015","Chemotherapy","Chemotherapy",47,"M",0,"IV","Y","Y","NE",,6.8,"STOPPED",
+"C-016","New drug","New drug",58,"M",1,"III","Y","Y","SD",15.3,2,"STOPPED",3.4
+"C-017","Chemotherapy","Chemotherapy",73,"F",0,"III","Y","Y","PD",63.9,2,"STOPPED",
+"C-018","New drug","New drug",56,"F",0,"III","Y","Y","NE",,12.1,"ONGOING",
+"C-019","Chemotherapy","Chemotherapy",65,"M",2,"IV","Y","Y","SD",-5.7,9.9,"ONGOING",
+"C-020","New drug","New drug",65,"M",0,"III","Y","Y","PR",-36.2,15.6,"ONGOING",
+"C-021","Chemotherapy","Chemotherapy",50,"M",1,"IV","Y","Y","PD",37.5,1.8,"STOPPED",3.1
+"C-022","New drug","New drug",49,"M",2,"IV","Y","Y","PR",-50.4,13.3,"STOPPED",21.6
+"C-023","Chemotherapy","Chemotherapy",82,"M",1,"IV","Y","Y","PR",-33.1,5.2,"STOPPED",11.5
+"C-024","New drug","New drug",66,"F",0,"III","Y","Y","PR",-76.9,17.8,"ONGOING",
+"C-025","Chemotherapy","Chemotherapy",66,"F",0,"IV","Y","Y","PD",-6.8,9.8,"STOPPED",11.2
+"C-026","New drug","New drug",66,"F",0,"III","Y","Y","PD",45.5,3.2,"STOPPED",21.2
+"C-027","Chemotherapy","Chemotherapy",65,"M",0,"IV","Y","Y","SD",11.1,19.1,"STOPPED",
+"C-028","New drug","New drug",60,"M",1,"III","Y","Y","CR",-100,10.7,"ONGOING",
+"C-029","Chemotherapy","Chemotherapy",61,"F",0,"III","Y","Y","NE",,1.7,"STOPPED",
+"C-030","New drug","New drug",67,"F",0,"IV","Y","Y","PR",-53.2,5.5,"STOPPED",
+"C-031","Chemotherapy","Chemotherapy",60,"F",1,"III","Y","Y","PD",24.5,6,"STOPPED",
+"C-032","New drug","New drug",63,"F",2,"IV","Y","Y","NE",,9.7,"STOPPED",
+"C-033","Chemotherapy","Chemotherapy",74,"F",1,"IV","Y","Y","PR",-86.1,2.4,"STOPPED",10.2
+"C-034","New drug","New drug",64,"M",0,"III","Y","Y","PR",-53.4,16.7,"ONGOING",
+"C-035","Chemotherapy","Chemotherapy",64,"F",0,"III","Y","Y","PR",-81.7,14.7,"STOPPED",
+"C-036","New drug","New drug",61,"F",1,"IV","Y","Y","SD",-25.9,12.6,"ONGOING",
+"C-037","Chemotherapy","Chemotherapy",54,"F",0,"III","Y","Y","PD",2.5,2.7,"STOPPED",
+"C-038","New drug","New drug",56,"F",1,"IV","Y","Y","SD",9.9,4.1,"STOPPED",7
+"C-039","Chemotherapy","Chemotherapy",58,"M",1,"IV","Y","Y","SD",-3.6,6.1,"STOPPED",10.1
+"C-040","New drug","New drug",58,"F",0,"IV","Y","Y","PD",28.9,1.3,"STOPPED",
+"C-041","Chemotherapy","Chemotherapy",69,"F",0,"III","Y","Y","PD",22.4,2.8,"STOPPED",
+"C-042","New drug","New drug",76,"M",2,"IV","Y","Y","CR",-100,7.3,"STOPPED",
+"C-043","Chemotherapy","Chemotherapy",54,"M",1,"IV","Y","Y","PD",15.1,7.4,"STOPPED",
+"C-044","New drug","New drug",57,"F",0,"III","Y","Y","SD",5.2,12.4,"ONGOING",
+"C-045","Chemotherapy","Chemotherapy",40,"F",0,"IV","Y","Y","PD",-6.8,3.5,"STOPPED",
+"C-046","New drug","New drug",51,"M",0,"III","Y","Y","PR",-84,17.9,"ONGOING",
+"C-047","Chemotherapy","Chemotherapy",58,"F",1,"IV","Y","Y","SD",-19.2,15.8,"STOPPED",
+"C-048","New drug","New drug",83,"M",0,"IV","Y","Y","SD",1,5,"STOPPED",
+"C-049","Chemotherapy","Chemotherapy",65,"F",0,"IV","Y","Y","PD",43.1,2.2,"STOPPED",12.8
+"C-050","New drug","New drug",62,"M",2,"IV","Y","Y","SD",-1.3,4.5,"STOPPED",
+"C-051","Chemotherapy","Chemotherapy",71,"M",0,"IV","Y","Y","PD",44.6,4.6,"STOPPED",
+"C-052","New drug","New drug",82,"M",1,"IV","Y","Y","PR",-31.4,28.3,"ONGOING",
+"C-053","Chemotherapy","Chemotherapy",67,"F",0,"IV","Y","Y","PR",-52,2.3,"STOPPED",
+"C-054","New drug","New drug",61,"M",2,"IV","Y","Y","CR",-100,21.5,"STOPPED",29.7
+"C-055","Chemotherapy","Chemotherapy",57,"F",0,"IV","Y","Y","PD",32.3,4.3,"STOPPED",
+"C-056","New drug","New drug",60,"M",0,"IV","Y","Y","PR",-39,4.3,"STOPPED",
+"C-057","Chemotherapy","Chemotherapy",50,"M",1,"IV","Y","Y","PD",-8.1,5.2,"STOPPED",9.1
+"C-058","New drug","New drug",65,"F",0,"III","Y","Y","PR",-68.2,11.8,"ONGOING",
+"C-059","Chemotherapy","Chemotherapy",68,"M",1,"III","Y","Y","PR",-82,13,"STOPPED",
+"C-060","New drug","New drug",63,"F",1,"IV","Y","Y","PR",-48.7,9.3,"ONGOING",
+"C-061","Chemotherapy","Chemotherapy",54,"F",1,"IV","Y","Y","NE",,8.3,"STOPPED",10.7
+"C-062","New drug","New drug",74,"M",0,"III","Y","Y","PR",-76.5,14.4,"ONGOING",
+"C-063","Chemotherapy","Chemotherapy",58,"M",1,"IV","Y","Y","PD",54.6,1.6,"STOPPED",13.9
+"C-064","New drug","New drug",65,"M",0,"IV","Y","Y","CR",-100,6.2,"STOPPED",11.5
+"C-065","Chemotherapy","Chemotherapy",75,"F",0,"III","Y","Y","SD",-23.1,8.6,"STOPPED",11.1
+"C-066","New drug","New drug",54,"F",1,"III","Y","Y","SD",-11.3,11.6,"STOPPED",
+"C-067","Chemotherapy","Chemotherapy",56,"F",0,"III","Y","Y","SD",-26.2,1.9,"STOPPED",14.8
+"C-068","New drug","New drug",60,"M",1,"III","Y","Y","SD",-11,1.9,"STOPPED",
+"C-069","Chemotherapy","Chemotherapy",61,"M",0,"IV","Y","Y","PD",4.8,11.2,"STOPPED",
+"C-070","New drug","New drug",78,"F",0,"III","Y","Y","CR",-100,13.6,"ONGOING",
+"C-071","Chemotherapy","Chemotherapy",58,"M",0,"IV","Y","Y","PR",-39.1,8.2,"STOPPED",15.7
+"C-072","New drug","New drug",62,"M",0,"IV","Y","Y","PD",-5.6,1.1,"STOPPED",18.4
+"C-073","Chemotherapy","Chemotherapy",67,"M",2,"III","Y","Y","PD",6.8,1.2,"STOPPED",3.1
+"C-074","New drug","New drug",58,"M",0,"IV","Y","Y","PR",-61.2,6,"STOPPED",
+"C-075","Chemotherapy","Chemotherapy",48,"M",2,"III","Y","Y","PD",59.2,9.2,"STOPPED",18.7
+"C-076","New drug","New drug",61,"F",0,"III","Y","Y","SD",-1.4,7.3,"STOPPED",
+"C-077","Chemotherapy","Chemotherapy",65,"F",0,"IV","Y","Y","NE",,4.4,"STOPPED",
+"C-078","New drug","New drug",59,"F",0,"IV","Y","Y","SD",-26.2,12.2,"STOPPED",
+"C-079","Chemotherapy","Chemotherapy",60,"M",0,"III","Y","Y","SD",0.2,12.8,"ONGOING",
+"C-080","New drug","New drug",67,"M",0,"IV","Y","Y","PR",-56.6,11.8,"ONGOING",
+"C-081","Chemotherapy","Chemotherapy",67,"F",1,"III","Y","Y","SD",-3.6,12.6,"STOPPED",15.7
+"C-082","New drug","New drug",52,"M",0,"III","Y","Y","PR",-67.9,4.3,"STOPPED",
+"C-083","Chemotherapy","Chemotherapy",73,"M",1,"III","Y","Y","NE",,5.5,"STOPPED",8
+"C-084","New drug","New drug",68,"F",0,"IV","Y","Y","PD",45.7,10.7,"ONGOING",
+"C-085","Chemotherapy","Chemotherapy",61,"M",1,"IV","Y","Y","PR",-81.3,5.2,"STOPPED",6.2
+"C-086","New drug","New drug",59,"F",0,"IV","Y","Y","SD",13.4,13.7,"STOPPED",17.5
+"C-087","Chemotherapy","Chemotherapy",77,"M",2,"IV","Y","Y","SD",18,2.1,"STOPPED",4.5
+"C-088","New drug","New drug",70,"M",0,"IV","Y","Y","PR",-72.6,29.9,"ONGOING",
+"C-089","Chemotherapy","Chemotherapy",67,"M",0,"IV","Y","Y","PD",8.8,2,"STOPPED",
+"C-090","New drug","New drug",52,"F",0,"IV","Y","Y","PD",25.3,2.1,"STOPPED",
+"C-091","Chemotherapy","Chemotherapy",73,"F",2,"IV","Y","Y","PR",-51.3,14.8,"STOPPED",
+"C-092","New drug","New drug",61,"M",0,"IV","Y","Y","PR",-85.3,18.7,"STOPPED",
+"C-093","Chemotherapy","Chemotherapy",77,"M",1,"III","Y","Y","NE",,3.3,"STOPPED",5.2
+"C-094","New drug","New drug",78,"F",0,"III","Y","Y","SD",-22.5,19.9,"ONGOING",
+"C-095","Chemotherapy","Chemotherapy",64,"F",0,"IV","Y","Y","NE",,2.2,"STOPPED",7.3
+"C-096","New drug","New drug",81,"F",1,"IV","Y","Y","SD",-26.4,27.4,"ONGOING",
+"C-097","Chemotherapy","Chemotherapy",69,"F",1,"III","Y","Y","SD",10.9,2,"STOPPED",
+"C-098","New drug","New drug",59,"F",1,"IV","Y","Y","PD",68,2,"STOPPED",4.3
+"C-099","Chemotherapy","Chemotherapy",66,"M",0,"III","Y","Y","PD",5.6,7.4,"STOPPED",
+"C-100","New drug","New drug",53,"M",1,"III","Y","Y","SD",7.8,6.1,"STOPPED",
+"C-101","Chemotherapy","Chemotherapy",46,"F",1,"IV","Y","Y","PR",-86.4,19.5,"STOPPED",
+"C-102","New drug","New drug",62,"M",0,"IV","Y","Y","NE",,1.6,"STOPPED",19.8
+"C-103","Chemotherapy","Chemotherapy",65,"F",0,"IV","Y","Y","PD",8.4,1,"STOPPED",2.4
+"C-104","New drug","New drug",57,"F",2,"IV","Y","Y","PD",63.5,5.5,"STOPPED",
+"C-105","Chemotherapy","Chemotherapy",67,"F",0,"III","Y","Y","CR",-100,10.9,"ONGOING",
+"C-106","New drug","New drug",66,"F",1,"IV","Y","Y","PR",-53.5,22.1,"STOPPED",
+"C-107","Chemotherapy","Chemotherapy",53,"M",1,"IV","Y","Y","PD",46.2,2.7,"STOPPED",6.7
+"C-108","New drug","New drug",68,"M",2,"IV","Y","Y","SD",-13.8,16.2,"STOPPED",21.3
+"C-109","Chemotherapy","Chemotherapy",46,"F",1,"III","Y","Y","PD",2.9,2.4,"STOPPED",7.4
+"C-110","New drug","New drug",52,"M",0,"III","Y","Y","PR",-33.8,4.2,"STOPPED",
+"C-111","Chemotherapy","Chemotherapy",78,"M",1,"III","Y","Y","SD",-18.7,18,"STOPPED",
+"C-112","New drug","New drug",62,"M",0,"IV","Y","Y","SD",-20.3,5.2,"STOPPED",
+"C-113","Chemotherapy","Chemotherapy",60,"F",0,"III","Y","Y","PD",10.9,2,"STOPPED",
+"C-114","New drug","New drug",60,"M",2,"III","Y","Y","SD",-1.6,23.3,"STOPPED",
+"C-115","Chemotherapy","Chemotherapy",69,"M",1,"IV","Y","Y","PD",9.2,3.1,"STOPPED",
+"C-116","New drug","New drug",39,"F",0,"IV","Y","Y","SD",-21.7,24,"ONGOING",
+"C-117","Chemotherapy","Chemotherapy",78,"F",1,"IV","Y","Y","PD",25.8,3,"STOPPED",11
+"C-118","New drug","New drug",47,"M",1,"IV","Y","Y","SD",13.2,4.3,"STOPPED",7.5
+"C-119","Chemotherapy","Chemotherapy",56,"F",0,"IV","Y","Y","PD",12.1,4.3,"STOPPED",22.8
+"C-120","New drug","New drug",64,"F",1,"IV","Y","Y","CR",-100,14.6,"ONGOING",
+"C-121","Chemotherapy","Chemotherapy",50,"M",1,"IV","Y","Y","PR",-40.1,13.3,"STOPPED",
+"C-122","New drug","New drug",53,"M",1,"IV","Y","Y","PR",-45.9,15.2,"ONGOING",
+"C-123","Chemotherapy","Chemotherapy",64,"M",1,"III","Y","Y","PR",-76,10.4,"STOPPED",
+"C-124","New drug","New drug",75,"F",1,"IV","Y","Y","SD",-27.3,5.1,"STOPPED",
+"C-125","Chemotherapy","Chemotherapy",47,"F",1,"IV","Y","Y","PR",-65.7,15,"STOPPED",21
+"C-126","New drug","New drug",52,"F",0,"III","Y","Y","CR",-100,15.9,"ONGOING",
+"C-127","Chemotherapy","Chemotherapy",53,"F",0,"III","Y","Y","NE",,17.5,"STOPPED",
+"C-128","New drug","New drug",70,"F",1,"IV","Y","Y","SD",4.5,17.4,"STOPPED",23.3
+"C-129","Chemotherapy","Chemotherapy",75,"F",0,"III","Y","Y","PR",-85.8,9.7,"STOPPED",
+"C-130","New drug","New drug",84,"F",1,"III","Y","Y","PR",-37.9,3.8,"STOPPED",
+"C-131","Chemotherapy","Chemotherapy",67,"F",1,"IV","Y","Y","SD",-15.4,4.6,"STOPPED",6.1
+"C-132","New drug","New drug",60,"F",0,"IV","Y","Y","PD",-5,4,"STOPPED",11.6
+"C-133","Chemotherapy","Chemotherapy",65,"F",0,"IV","Y","Y","PD",28.4,13,"STOPPED",15.8
+"C-134","New drug","New drug",66,"M",0,"IV","Y","Y","NE",,1.2,"STOPPED",11.2
+"C-135","Chemotherapy","Chemotherapy",70,"F",2,"IV","Y","Y","PD",30.8,3.6,"STOPPED",7.2
+"C-136","New drug","New drug",70,"F",1,"III","Y","Y","PD",17.9,15.3,"STOPPED",28.4
+"C-137","Chemotherapy","Chemotherapy",67,"M",1,"IV","Y","Y","PD",-0.7,8.1,"STOPPED",21.4
+"C-138","New drug","New drug",66,"F",1,"IV","Y","Y","SD",-14.8,6.3,"STOPPED",
+"C-139","Chemotherapy","Chemotherapy",52,"F",2,"III","Y","Y","PR",-34.6,3.1,"STOPPED",14
+"C-140","New drug","New drug",58,"F",0,"IV","Y","Y","PR",-52.2,7.7,"STOPPED",16.4
+"C-141","Chemotherapy","Chemotherapy",70,"M",1,"IV","Y","Y","SD",-11.9,5.6,"STOPPED",17.1
+"C-142","New drug","New drug",69,"M",0,"IV","Y","Y","PR",-78.9,15.9,"STOPPED",27.9
+"C-143","Chemotherapy","Chemotherapy",52,"F",2,"IV","Y","Y","SD",-8,13.9,"STOPPED",
+"C-144","New drug","New drug",70,"M",1,"III","Y","Y","SD",-0.7,13.4,"STOPPED",17.6
+"C-145","Chemotherapy","Chemotherapy",61,"M",0,"III","Y","Y","SD",-5.5,5.5,"STOPPED",18.7
+"C-146","New drug","New drug",59,"F",0,"IV","Y","Y","SD",15.3,1.2,"STOPPED",7.7
+"C-147","Chemotherapy","Chemotherapy",65,"M",1,"III","Y","Y","PR",-55.9,10.6,"STOPPED",
+"C-148","New drug","New drug",34,"F",0,"IV","Y","Y","SD",13.8,14.3,"STOPPED",
+"C-149","Chemotherapy","Chemotherapy",61,"M",1,"IV","Y","Y","SD",-2.7,1.1,"STOPPED",9.1
+"C-150","New drug","New drug",57,"F",1,"IV","Y","Y","SD",-28,9.5,"STOPPED",
+"C-151","Chemotherapy","Chemotherapy",65,"M",1,"III","Y","Y","PR",-40.5,18.1,"ONGOING",
+"C-152","New drug","New drug",64,"M",1,"III","Y","Y","SD",-26.6,11.3,"STOPPED",
+"C-153","Chemotherapy","Chemotherapy",62,"M",1,"IV","Y","Y","SD",10,1,"STOPPED",18.5
+"C-154","New drug","New drug",61,"F",1,"III","Y","Y","SD",-13.4,13.8,"ONGOING",
+"C-155","Chemotherapy","Chemotherapy",73,"M",0,"IV","Y","Y","SD",6,10.4,"ONGOING",
+"C-156","New drug","New drug",52,"F",0,"IV","Y","Y","SD",0.1,10.8,"ONGOING",
+"C-157","Chemotherapy","Chemotherapy",75,"F",0,"IV","Y","Y","SD",-27.2,3.4,"STOPPED",15.5
+"C-158","New drug","New drug",70,"F",1,"IV","Y","Y","PR",-64.7,5.6,"STOPPED",21.6
+"C-159","Chemotherapy","Chemotherapy",71,"M",0,"IV","Y","Y","SD",-2.6,9,"STOPPED",10.7
+"C-160","New drug","New drug",61,"F",1,"IV","Y","Y","NE",,9.1,"STOPPED",13.4

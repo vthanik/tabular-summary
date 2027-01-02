@@ -107,7 +107,7 @@ def test_a_label_above_other_columns() -> None:
     table = table.add_summary("score", stats=["mean", "sd"])
     lines = str(table.column_headers({"Drug": "New drug"})).splitlines()
     assert lines[1].split() == ["New", "drug", "Placebo"]
-    assert lines[2].split() == ["(N=5)", "(N=4)"]
+    assert lines[2].split() == ["N=5", "N=4"]
 
 
 def test_the_word_marks_the_column_of_each_model() -> None:
@@ -137,7 +137,7 @@ def test_one_header_above_headers_over_columns() -> None:
     """Low and High each stand above two columns, and one header above both."""
     table = beside(stats_in_columns=True)
     new = {"Active": {"Low": "54 mg", "High": "81 mg"}}
-    want = ["Placebo", "(N=2) Active", "54 mg 81 mg", "(N=2) (N=2)", "n Mean " * 3]
+    want = ["Placebo", "N=2 Active", "54 mg 81 mg", "N=2 N=2", "n Mean " * 3]
     want[-1] = want[-1].strip()
     assert heads(table.column_headers(new)) == want
     names = ["Low", "High"]

@@ -238,7 +238,7 @@ efficacy = ts.subject_data(
     id="USUBJID",
     by="TRT01P",
     where={"EFFFL": "Y"},
-    levels={"TRT01P": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 scores = efficacy.table(
     adqs, where={"AVISIT": ["Week 16", "Week 24"]}, labels={"BASE": "Baseline score"}

@@ -12,17 +12,19 @@ safety = ts.subject_data(
     where={"SAFFL": "Y"},
     labels={"TRT01A": "Treatment"},
 )
-# One row for each patient and planned visit, as long as the patient is on treatment
+# One row for each patient and planned visit: still on treatment, or with a result
 planned = pl.DataFrame(
     {"AVISIT": ["Week 8", "Week 16", "Week 24"], "DAY": [56, 112, 168]}
 )
 visits = adsl.select("USUBJID", "TRTDURD").join(planned, how="cross")
-visits = visits.filter(pl.col("TRTDURD") >= pl.col("DAY"))
 tested = adlb.filter(pl.col("PARAMCD") == "ALT", pl.col("AVAL").is_not_null()).select(
     "USUBJID", "AVISIT", RESULT=pl.lit("Yes")
 )
 visits = visits.join(tested, on=["USUBJID", "AVISIT"], how="left").with_columns(
     pl.col("RESULT").fill_null("No")
+)
+visits = visits.filter(
+    (pl.col("RESULT") == "Yes") | (pl.col("TRTDURD") >= pl.col("DAY"))
 )
 
 figure = safety.plot.bars(
@@ -32,7 +34,7 @@ figure = safety.plot.bars(
     panels="TRT01A",
     levels={"AVISIT": list(planned["AVISIT"]), "RESULT": ["Yes", "No"]},
     labels={"AVISIT": "Visit", "RESULT": "ALT result"},
-).y_axis(label="Patients on treatment (%)", limits=(0, 100))
+).y_axis(label="Patients at the visit (%)", limits=(0, 100))
 
 (
     tr.Report(figure)

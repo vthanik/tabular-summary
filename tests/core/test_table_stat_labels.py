@@ -99,7 +99,7 @@ def test_below_a_treatment_it_goes() -> None:
     table = safety().table().add_count("sex")
     assert "n (%)" in str(table)
     assert "n (%)" not in str(table.stat_labels(**NO))
-    assert "(N=4)" in str(table.stat_labels(**NO))
+    assert "N=4" in str(table.stat_labels(**NO))
 
 
 def test_above_columns_with_statistics_it_stays() -> None:

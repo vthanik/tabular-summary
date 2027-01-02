@@ -1,45 +1,45 @@
-                    Table 14.4.3
-     Pharmacokinetic parameters: all statistics
-             Pharmacokinetic population
-─────────────────────────────────────────────────────
-                           Low Dose       High Dose
-Parameter                   (N=96)         (N=72)
-─────────────────────────────────────────────────────
+                           Table 14.4.3
+            Pharmacokinetic parameters: all statistics
+                    Pharmacokinetic population
+──────────────────────────────────────────────────────────────────
+                         Xanomeline Low Dose  Xanomeline High Dose
+Parameter                       N=96                  N=72
+──────────────────────────────────────────────────────────────────
 AUC to the last value (h*ug/mL)
-  n                      96             72
-  Mean                   19.0           28.4
-  Mean 95% CI            (18.9, 19.1)   (28.2, 28.6)
-  SD                      0.557          0.876
-  Median                 18.9           28.5
-  Min, Max               18.0, 20.0     26.9, 30.0
-  Geometric mean         19.0           28.4
-  Geometric mean 95% CI  (18.8, 19.1)   (28.2, 28.6)
-  Geometric CV %          2.93           3.09
-  SD of logs              0.0293         0.0309
+  n                         96                   72
+  Mean                      19.0                 28.4
+  Mean 95% CI               (18.9, 19.1)         (28.2, 28.6)
+  SD                         0.557                0.876
+  Median                    18.9                 28.5
+  Min, Max                  18.0, 20.0           26.9, 30.0
+  Geometric mean            19.0                 28.4
+  Geometric mean 95% CI     (18.8, 19.1)         (28.2, 28.6)
+  Geometric CV %             2.93                 3.09
+  SD of logs                 0.0293               0.0309
 
 Cmax (ug/mL)
-  n                      96             72
-  Mean                    1.84           2.76
-  Mean 95% CI            ( 1.83, 1.85)  ( 2.74, 2.78)
-  SD                      0.0548         0.0818
-  Median                  1.84           2.76
-  Min, Max                1.75, 1.94     2.64, 2.91
-  Geometric mean          1.84           2.76
-  Geometric mean 95% CI  ( 1.83, 1.85)  ( 2.74, 2.78)
-  Geometric CV %          2.97           2.96
-  SD of logs              0.0297         0.0296
+  n                         96                   72
+  Mean                       1.84                 2.76
+  Mean 95% CI               ( 1.83, 1.85)        ( 2.74, 2.78)
+  SD                         0.0548               0.0818
+  Median                     1.84                 2.76
+  Min, Max                   1.75, 1.94           2.64, 2.91
+  Geometric mean             1.84                 2.76
+  Geometric mean 95% CI     ( 1.83, 1.85)        ( 2.74, 2.78)
+  Geometric CV %             2.97                 2.96
+  SD of logs                 0.0297               0.0296
 
 Half-life (h)
-  n                      96             72
-  Mean                    2.29           2.29
-  Mean 95% CI            ( 2.27, 2.31)  ( 2.27, 2.32)
-  SD                      0.0941         0.0986
-  Median                  2.28           2.29
-  Min, Max                2.14, 2.45     2.14, 2.45
-  Geometric mean          2.28           2.29
-  Geometric mean 95% CI  ( 2.27, 2.30)  ( 2.27, 2.32)
-  Geometric CV %          4.11           4.30
-  SD of logs              0.0411         0.0430
-─────────────────────────────────────────────────────
+  n                         96                   72
+  Mean                       2.29                 2.29
+  Mean 95% CI               ( 2.27, 2.31)        ( 2.27, 2.32)
+  SD                         0.0941               0.0986
+  Median                     2.28                 2.29
+  Min, Max                   2.14, 2.45           2.14, 2.45
+  Geometric mean             2.28                 2.29
+  Geometric mean 95% CI     ( 2.27, 2.30)        ( 2.27, 2.32)
+  Geometric CV %             4.11                 4.30
+  SD of logs                 0.0411               0.0430
+──────────────────────────────────────────────────────────────────
 95% CI for means: t interval.
 95% CI for geometric means: t interval on the log scale.

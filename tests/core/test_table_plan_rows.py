@@ -225,7 +225,7 @@ def test_subjects_and_events_in_one_table():
     table = safety().table(EVENTS, columns="arm", stats_in_columns=True)
     page = only_page(table.add_count("term", **said))
     assert row(page, "Rash") == ["1 (25.0)", "2", "2 (40.0)", "3"]
-    assert [c[0] for c in page.columns] == ["Placebo\n(N=4)"] * 2 + ["Drug\n(N=5)"] * 2
+    assert [c[0] for c in page.columns] == ["Placebo\nN=4"] * 2 + ["Drug\nN=5"] * 2
     assert [c[-1].lower() for c in page.columns] == ["n (%)", "events"] * 2
 
 
@@ -457,7 +457,11 @@ def test_deaths_of_the_pilot_study():
         pilot_safety().table().add_count(rows="Death", where={"DTHFL": "Y"})
     )
     have = {arm: cell(page, "Death", arm) for arm in n_of(page)}
-    assert have == {"Placebo": "2 (2.3)", "Low Dose": "1 (1.0)", "High Dose": "0"}
+    assert have == {
+        "Placebo": "2 (2.3)",
+        "Xanomeline Low Dose": "1 (1.0)",
+        "Xanomeline High Dose": "0",
+    }
 
 
 def test_ages_of_the_pilot_study():

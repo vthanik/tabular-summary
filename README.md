@@ -63,26 +63,25 @@ print(table)
 ```
 
 ```text
-                          Table 1
-                  Frequent adverse events
-────────────────────────────────────────────────────────────
-                              Placebo   Low Dose   High Dose
-                              (N=86)     (N=96)     (N=72)
-Preferred term                 n (%)      n (%)      n (%)
-────────────────────────────────────────────────────────────
-Any adverse event            65 (75.6)  84 (87.5)  68 (94.4)
+                                     Table 1
+                             Frequent adverse events
+─────────────────────────────────────────────────────────────────────────────────
+                              Placebo   Xanomeline Low Dose  Xanomeline High Dose
+                               N=86            N=96                  N=72
+Preferred term                 n (%)           n (%)                n (%)
+─────────────────────────────────────────────────────────────────────────────────
+Any adverse event            65 (75.6)       84 (87.5)            68 (94.4)
 
-Pruritus                      8 ( 9.3)  21 (21.9)  25 (34.7)
-Application site pruritus     6 ( 7.0)  23 (24.0)  21 (29.2)
-Erythema                      8 ( 9.3)  14 (14.6)  14 (19.4)
-Application site erythema     3 ( 3.5)  13 (13.5)  14 (19.4)
-Rash                          5 ( 5.8)  13 (13.5)   8 (11.1)
-Application site irritation   3 ( 3.5)   9 ( 9.4)   9 (12.5)
-Dizziness                     2 ( 2.3)   9 ( 9.4)  10 (13.9)
-────────────────────────────────────────────────────────────
+Pruritus                      8 ( 9.3)       21 (21.9)            25 (34.7)
+Application site pruritus     6 ( 7.0)       23 (24.0)            21 (29.2)
+Erythema                      8 ( 9.3)       14 (14.6)            14 (19.4)
+Application site erythema     3 ( 3.5)       13 (13.5)            14 (19.4)
+Rash                          5 ( 5.8)       13 (13.5)             8 (11.1)
+Application site irritation   3 ( 3.5)        9 ( 9.4)             9 (12.5)
+Dizziness                     2 ( 2.3)        9 ( 9.4)            10 (13.9)
+─────────────────────────────────────────────────────────────────────────────────
 Rows with at least 12% in any group are shown.
-Each subject is counted once in each row and can be in more than one
-row.
+Each subject is counted once in each row and can be in more than one row.
 Safety population.
 ```
 

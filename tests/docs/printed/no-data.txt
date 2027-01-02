@@ -1,11 +1,10 @@
-            Table 14.3.1.12
-Deaths more than 30 days after the last
-                 dose
-           Safety population
-───────────────────────────────────────
-           Placebo  Low Dose  High Dose
-           (N=86)    (N=96)    (N=72)
-            n (%)    n (%)      n (%)
-───────────────────────────────────────
-Any death     0        0          0
-───────────────────────────────────────
+                       Table 14.3.1.12
+        Deaths more than 30 days after the last dose
+                      Safety population
+─────────────────────────────────────────────────────────────
+           Placebo  Xanomeline Low Dose  Xanomeline High Dose
+            N=86           N=96                  N=72
+            n (%)          n (%)                n (%)
+─────────────────────────────────────────────────────────────
+Any death     0              0                    0
+─────────────────────────────────────────────────────────────

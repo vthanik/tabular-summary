@@ -19,10 +19,10 @@ safety = ts.subject_data(
     where={"SAFFL": "Y"},
     levels={
         "TRT01A": {
-            "Low Dose": "Low Dose",
-            "High Dose": "High Dose",
+            "Xanomeline Low Dose": "Xanomeline Low Dose",
+            "Xanomeline High Dose": "Xanomeline High Dose",
             "Placebo": "Placebo",
-            "Any dose": ["Low Dose", "High Dose"],
+            "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
         }
     },
     labels={"AEBODSYS": "System organ class", "AEDECOD": "Preferred term"},
@@ -32,7 +32,9 @@ safety = ts.subject_data(
     .add_count(rows="Any adverse event")
     .add_count("AEDECOD", inside="AEBODSYS", at_least="10%", sort_by="Any dose")
     .add_comparison(
-        "difference (ci)", reference="Placebo", groups=["Low Dose", "High Dose", "Any dose"]
+        "difference (ci)",
+        reference="Placebo",
+        groups=["Xanomeline Low Dose", "Xanomeline High Dose", "Any dose"],
     )
     .page(fontsize=8, margins=0.75)
     .row_labels(width=1.9)

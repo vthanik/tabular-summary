@@ -1,34 +1,33 @@
-                                            Table 14.3.4.24
-                               Laboratory values that became low or high
-                                           Safety population
-───────────────────────────────────────────────────────────────────────────────────────────────────────
-Group of tests                  Low Dose   High Dose    Placebo        Low Dose           High Dose
-  Test                           (N=96)      (N=72)      (N=86)      minus Placebo      minus Placebo
-    Shift                       n/N (%)     n/N (%)     n/N (%)        (95% CI)           (95% CI)
-───────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                        Table 14.3.4.24
+                                           Laboratory values that became low or high
+                                                       Safety population
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Group of tests                 Xanomeline Low Dose  Xanomeline High Dose   Placebo    Xanomeline Low Dose  Xanomeline High Dose
+  Test                                N=96                  N=72             N=86        minus Placebo        minus Placebo
+    Shift                            n/N (%)              n/N (%)          n/N (%)         (95% CI)              (95% CI)
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Electrolytes
   Calcium (mmol/L)
-    Low or normal, later high  2/59 (3.4)  1/56 (1.8)  1/73 (1.4)   2.0 (-4.5, 10.3)   0.4 (-5.8,  8.2)
-    Normal or high, later low  4/59 (6.8)  5/56 (8.9)  3/72 (4.2)   2.6 (-5.8, 12.4)   4.8 (-4.2, 15.4)
+    Low or normal, later high      2/59 (3.4)            1/56 (1.8)       1/73 (1.4)    2.0 (-4.5, 10.3)     0.4 (-5.8,  8.2)
+    Normal or high, later low      4/59 (6.8)            5/56 (8.9)       3/72 (4.2)    2.6 (-5.8, 12.4)     4.8 (-4.2, 15.4)
 
   Potassium (mmol/L)
-    Low or normal, later high  0/60        0/56        0/72         0.0 (-5.1,  6.0)   0.0 (-5.1,  6.4)
-    Normal or high, later low  0/60        0/56        2/73 (2.7)  -2.7 (-9.5,  3.6)  -2.7 (-9.5,  4.0)
+    Low or normal, later high      0/60                  0/56             0/72          0.0 (-5.1,  6.0)     0.0 (-5.1,  6.4)
+    Normal or high, later low      0/60                  0/56             2/73 (2.7)   -2.7 (-9.5,  3.6)    -2.7 (-9.5,  4.0)
 
 Kidney function
   Creatinine (umol/L)
-    Low or normal, later high  0/55        2/52 (3.8)  1/72 (1.4)  -1.4 (-7.5,  5.2)   2.5 (-4.2, 11.7)
-    Normal or high, later low  1/60 (1.7)  0/55        0/71         1.7 (-3.6,  8.9)   0.0 (-5.1,  6.5)
+    Low or normal, later high      0/55                  2/52 (3.8)       1/72 (1.4)   -1.4 (-7.5,  5.2)     2.5 (-4.2, 11.7)
+    Normal or high, later low      1/60 (1.7)            0/55             0/71          1.7 (-3.6,  8.9)     0.0 (-5.1,  6.5)
 
 Liver function
   Alanine Aminotransferase (U/L)
-    Low or normal, later high  4/58 (6.9)  4/52 (7.7)  4/70 (5.7)   1.2 (-7.9, 11.3)   2.0 (-7.3, 13.0)
-    Normal or high, later low  1/60 (1.7)  0/56        1/73 (1.4)   0.3 (-5.8,  7.6)  -1.4 (-7.4,  5.1)
+    Low or normal, later high      4/58 (6.9)            4/52 (7.7)       4/70 (5.7)    1.2 (-7.9, 11.3)     2.0 (-7.3, 13.0)
+    Normal or high, later low      1/60 (1.7)            0/56             1/73 (1.4)    0.3 (-5.8,  7.6)    -1.4 (-7.4,  5.1)
 
   Bilirubin (umol/L)
-    Low or normal, later high  1/59 (1.7)  1/53 (1.9)  2/72 (2.8)  -1.1 (-8.0,  6.5)  -0.9 (-7.9,  7.4)
-    Normal or high, later low  0/60        0/56        0/73         0.0 (-5.0,  6.0)   0.0 (-5.0,  6.4)
-───────────────────────────────────────────────────────────────────────────────────────────────────────
+    Low or normal, later high      1/59 (1.7)            1/53 (1.9)       2/72 (2.8)   -1.1 (-8.0,  6.5)    -0.9 (-7.9,  7.4)
+    Normal or high, later low      0/60                  0/56             0/73          0.0 (-5.0,  6.0)     0.0 (-5.0,  6.4)
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Difference in proportions (percentage points): Newcombe interval.
-Percentages: 100 % is the subjects with a record of the same Group of tests, Test and Shift, with or
-without BECAME: True.
+Percentages: 100 % is the subjects with a record of the same Group of tests, Test and Shift, with or without BECAME: True.

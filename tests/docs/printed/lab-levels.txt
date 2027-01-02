@@ -1,31 +1,31 @@
-                               Table 14.3.4.21
-                       Laboratory values beyond limits
-                              Safety population
-──────────────────────────────────────────────────────────────────────────────
-                                     High Dose    Placebo        High Dose
-                                       (N=72)      (N=86)      minus Placebo
-                                      n/N (%)     n/N (%)        (95% CI)
-──────────────────────────────────────────────────────────────────────────────
+                                      Table 14.3.4.21
+                              Laboratory values beyond limits
+                                     Safety population
+───────────────────────────────────────────────────────────────────────────────────────────
+                                     Xanomeline High Dose   Placebo    Xanomeline High Dose
+                                             N=72             N=86        minus Placebo
+                                           n/N (%)          n/N (%)          (95% CI)
+───────────────────────────────────────────────────────────────────────────────────────────
 Creatinine, high
-  Level 1 (at least 1.5 x baseline)  0/56        0/73         0.0 (-5.0,  6.4)
-  Level 2 (at least 2 x baseline)    0/56        0/73         0.0 (-5.0,  6.4)
-  Level 3 (at least 3 x baseline)    0/56        0/73         0.0 (-5.0,  6.4)
+  Level 1 (at least 1.5 x baseline)       0/56             0/73          0.0 (-5.0,  6.4)
+  Level 2 (at least 2 x baseline)         0/56             0/73          0.0 (-5.0,  6.4)
+  Level 3 (at least 3 x baseline)         0/56             0/73          0.0 (-5.0,  6.4)
 
 Potassium, low (mmol/L)
-  Level 1 (below 3.6)                5/56 (8.9)  6/73 (8.2)   0.7 (-9.2, 11.9)
-  Level 2 (below 3.4)                0/56        2/73 (2.7)  -2.7 (-9.5,  4.0)
-  Level 3 (below 3.0)                0/56        0/73         0.0 (-5.0,  6.4)
+  Level 1 (below 3.6)                     5/56 (8.9)       6/73 (8.2)    0.7 (-9.2, 11.9)
+  Level 2 (below 3.4)                     0/56             2/73 (2.7)   -2.7 (-9.5,  4.0)
+  Level 3 (below 3.0)                     0/56             0/73          0.0 (-5.0,  6.4)
 
 Potassium, high (mmol/L)
-  Level 1 (above 5.5)                0/56        1/73 (1.4)  -1.4 (-7.4,  5.1)
-  Level 2 (above 6.0)                0/56        0/73         0.0 (-5.0,  6.4)
-  Level 3 (above 6.5)                0/56        0/73         0.0 (-5.0,  6.4)
+  Level 1 (above 5.5)                     0/56             1/73 (1.4)   -1.4 (-7.4,  5.1)
+  Level 2 (above 6.0)                     0/56             0/73          0.0 (-5.0,  6.4)
+  Level 3 (above 6.5)                     0/56             0/73          0.0 (-5.0,  6.4)
 
 ALT, high
-  Level 1 (above 3 x ULN)            1/56 (1.8)  1/73 (1.4)   0.4 (-5.8,  8.2)
-  Level 2 (above 5 x ULN)            0/56        0/73         0.0 (-5.0,  6.4)
-  Level 3 (above 10 x ULN)           0/56        0/73         0.0 (-5.0,  6.4)
-──────────────────────────────────────────────────────────────────────────────
+  Level 1 (above 3 x ULN)                 1/56 (1.8)       1/73 (1.4)    0.4 (-5.8,  8.2)
+  Level 2 (above 5 x ULN)                 0/56             0/73          0.0 (-5.0,  6.4)
+  Level 3 (above 10 x ULN)                0/56             0/73          0.0 (-5.0,  6.4)
+───────────────────────────────────────────────────────────────────────────────────────────
 Difference in proportions (percentage points): Newcombe interval.
 Percentages: 100 % is the subjects with a record for the label above the rows.
 Abbreviation: ULN, upper limit of normal.

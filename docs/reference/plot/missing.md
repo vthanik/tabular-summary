@@ -122,7 +122,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 safety.plot.missing(
     adeg, "AVAL", x="AVISIT", labels={"AVISIT": "Visit", "AVAL": "QTcF interval"}
@@ -156,9 +156,9 @@ safety.plot.missing(
     levels={
         "TRT01A": {
             "Placebo": "Placebo",
-            "Low Dose": "Low Dose",
-            "High Dose": "High Dose",
-            "Any dose": ["Low Dose", "High Dose"],
+            "Xanomeline Low Dose": "Xanomeline Low Dose",
+            "Xanomeline High Dose": "Xanomeline High Dose",
+            "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
         }
     },
     labels={"AVISIT": "Visit", "AVAL": "ADAS-Cog (11)"},

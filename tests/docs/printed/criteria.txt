@@ -1,22 +1,22 @@
-                                        Table 14.1.5.1
-                           Inclusion and exclusion criteria not met
-                                     All screened patients
-───────────────────────────────────────────────────────────────────────────────────────────────
-                                        Not randomized  Placebo  Low Dose  High Dose    Total
-                                            (N=52)      (N=86)    (N=84)    (N=84)     (N=306)
-                                            n (%)        n (%)    n (%)      n (%)      n (%)
-───────────────────────────────────────────────────────────────────────────────────────────────
-Any criterion                             52 (100)      5 (5.8)  3 (3.6)    1 (1.2)   61 (19.9)
+                                                   Table 14.1.5.1
+                                      Inclusion and exclusion criteria not met
+                                                All screened patients
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                        Not randomized  Placebo  Xanomeline Low Dose  Xanomeline High Dose    Total
+                                             N=52        N=86           N=84                  N=84            N=306
+                                            n (%)        n (%)          n (%)                n (%)            n (%)
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Any criterion                             52 (100)      5 (5.8)        3 (3.6)              1 (1.2)         61 (19.9)
 
 Inclusion criterion not met
-  Mini-Mental State score of 10 to 23     23 ( 44.2)    0        0          1 (1.2)   24 ( 7.8)
-  Probable Alzheimer's disease            10 ( 19.2)    0        0          0         10 ( 3.3)
-  Caregiver available                      6 ( 11.5)    0        0          0          6 ( 2.0)
+  Mini-Mental State score of 10 to 23     23 ( 44.2)    0              0                    1 (1.2)         24 ( 7.8)
+  Probable Alzheimer's disease            10 ( 19.2)    0              0                    0               10 ( 3.3)
+  Caregiver available                      6 ( 11.5)    0              0                    0                6 ( 2.0)
 
 Exclusion criterion met
-  Serious heart disease                   22 ( 42.3)    1 (1.2)  0          0         23 ( 7.5)
-  Medication that is not allowed          11 ( 21.2)    3 (3.5)  2 (2.4)    0         16 ( 5.2)
-  Skin disease at the application site     5 (  9.6)    1 (1.2)  1 (1.2)    0          7 ( 2.3)
-  Stroke in the last 3 months              3 (  5.8)    0        0          0          3 ( 1.0)
-───────────────────────────────────────────────────────────────────────────────────────────────
+  Serious heart disease                   22 ( 42.3)    1 (1.2)        0                    0               23 ( 7.5)
+  Medication that is not allowed          11 ( 21.2)    3 (3.5)        2 (2.4)              0               16 ( 5.2)
+  Skin disease at the application site     5 (  9.6)    1 (1.2)        1 (1.2)              0                7 ( 2.3)
+  Stroke in the last 3 months              3 (  5.8)    0              0                    0                3 ( 1.0)
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Each subject is counted once in each row and can be in more than one row.

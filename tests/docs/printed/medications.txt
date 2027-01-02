@@ -1,33 +1,33 @@
-                             Table 14.1.7
-   Concomitant medications taken by at least 3 patients in any group
-                           Safety population
-───────────────────────────────────────────────────────────────────────
-                                         Placebo   Low Dose   High Dose
-Class                                    (N=86)     (N=96)     (N=72)
-  Medication                              n (%)      n (%)      n (%)
-───────────────────────────────────────────────────────────────────────
-Any other medication                    44 (51.2)  48 (50.0)  30 (41.7)
+                                        Table 14.1.7
+             Concomitant medications taken by at least 3 patients in any group
+                                     Safety population
+────────────────────────────────────────────────────────────────────────────────────────────
+                                         Placebo   Xanomeline Low Dose  Xanomeline High Dose
+Class                                     N=86            N=96                  N=72
+  Medication                              n (%)           n (%)                n (%)
+────────────────────────────────────────────────────────────────────────────────────────────
+Any other medication                    44 (51.2)       48 (50.0)            30 (41.7)
 
-Nervous system                          23 (26.7)  14 (14.6)   8 (11.1)
-  Acetylsalicylic acid                  21 (24.4)  11 (11.5)   6 ( 8.3)
+Nervous system                          23 (26.7)       14 (14.6)             8 (11.1)
+  Acetylsalicylic acid                  21 (24.4)       11 (11.5)             6 ( 8.3)
 
-Alimentary tract and metabolism         12 (14.0)  12 (12.5)   8 (11.1)
-  Calcium                                7 ( 8.1)   6 ( 6.3)   3 ( 4.2)
-  Nizatidine                             1 ( 1.2)   1 ( 1.0)   4 ( 5.6)
+Alimentary tract and metabolism         12 (14.0)       12 (12.5)             8 (11.1)
+  Calcium                                7 ( 8.1)        6 ( 6.3)             3 ( 4.2)
+  Nizatidine                             1 ( 1.2)        1 ( 1.0)             4 ( 5.6)
 
-Cardiovascular system                   12 (14.0)  13 (13.5)   6 ( 8.3)
-  Amlodipine                             8 ( 9.3)   1 ( 1.0)   2 ( 2.8)
-  Digoxin                                0          4 ( 4.2)   1 ( 1.4)
+Cardiovascular system                   12 (14.0)       13 (13.5)             6 ( 8.3)
+  Amlodipine                             8 ( 9.3)        1 ( 1.0)             2 ( 2.8)
+  Digoxin                                0               4 ( 4.2)             1 ( 1.4)
 
-Systemic hormonal preparations           2 ( 2.3)  13 (13.5)   8 (11.1)
-  Hydrocortisone                         2 ( 2.3)  13 (13.5)   8 (11.1)
+Systemic hormonal preparations           2 ( 2.3)       13 (13.5)             8 (11.1)
+  Hydrocortisone                         2 ( 2.3)       13 (13.5)             8 (11.1)
 
-Genito urinary system and sex hormones   6 ( 7.0)  10 (10.4)   5 ( 6.9)
-  Estrogens conjugated                   6 ( 7.0)  10 (10.4)   5 ( 6.9)
+Genito urinary system and sex hormones   6 ( 7.0)       10 (10.4)             5 ( 6.9)
+  Estrogens conjugated                   6 ( 7.0)       10 (10.4)             5 ( 6.9)
 
-Respiratory system                       4 ( 4.7)   1 ( 1.0)   4 ( 5.6)
-  Naproxen sodium                        1 ( 1.2)   0          3 ( 4.2)
-───────────────────────────────────────────────────────────────────────
+Respiratory system                       4 ( 4.7)        1 ( 1.0)             4 ( 5.6)
+  Naproxen sodium                        1 ( 1.2)        0                    3 ( 4.2)
+────────────────────────────────────────────────────────────────────────────────────────────
 Medication: rows with at least 3 subjects in any group are shown.
-Each subject is counted once in each row and can be in more than one
-row.
+Class: not shown without such a row.
+Each subject is counted once in each row and can be in more than one row.

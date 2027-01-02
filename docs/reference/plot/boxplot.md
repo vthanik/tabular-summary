@@ -143,7 +143,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AGE": "Age (years)", "AVAL": "Value", "AVISIT": "Visit"},
 )
 safety.plot.boxplot(
@@ -201,7 +201,7 @@ tested
 The default is the Wilcoxon rank-sum test, which compares the ranks, as a box plot does. `tests="t test"`
 compares the means, without equal variances (Welch). The p-values are not adjusted for the number of tests.
 
-`.add_bracket()` prints each p-value above its boxes instead. `.add_bracket("Placebo", "High Dose")` does so
+`.add_bracket()` prints each p-value above its boxes instead. `.add_bracket("Placebo", "Xanomeline High Dose")` does so
 for these two only:
 
 ```python
@@ -459,9 +459,9 @@ A box for some of the groups together comes from `levels`:
 ```python
 doses = {
     "Placebo": "Placebo",
-    "Low Dose": "Low Dose",
-    "High Dose": "High Dose",
-    "Any dose": ["Low Dose", "High Dose"],
+    "Xanomeline Low Dose": "Xanomeline Low Dose",
+    "Xanomeline High Dose": "Xanomeline High Dose",
+    "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
 }
 safety.plot.boxplot("AGE", levels={"TRT01A": doses})
 ```
@@ -528,7 +528,7 @@ ts.plot.boxplot(liver, "albumin", by="stage", label_points="outliers")
 A bracket for two groups that were not compared:
 
 ```{.python .error}
-tested.add_bracket("Low Dose", "High Dose")
+tested.add_bracket("Xanomeline Low Dose", "Xanomeline High Dose")
 ```
 
 In a horizontal figure the visits stand at the y axis, so a line at a value needs `x`:

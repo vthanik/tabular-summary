@@ -19,7 +19,7 @@ each_event = ts.table(
     count_rows=True,  # one row for each event
     columns="TRT01A",
     levels={
-        "TRT01A": ["Placebo", "Low Dose", "High Dose"],
+        "TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
         "AESEV": {"Mild": "MILD", "Moderate": "MODERATE", "Severe": "SEVERE"},
         "DURATION": {
             "1 to 7 days": "<=7",

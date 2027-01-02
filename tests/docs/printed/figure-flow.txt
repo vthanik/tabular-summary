@@ -2,7 +2,7 @@
   Figure 14.1.1
   Patient flow
 
-Flow of 306 subjects: 52 excluded, 254 randomized (Placebo 86, Low Dose 84, High Dose 84), 7.2 x 4.7 inches
+Flow of 306 subjects: 52 excluded, 254 randomized (Placebo 86, Xanomeline Low Dose 84, Xanomeline High Dose 84), 7.2 x 4.84 inches
 step | group | reason | subjects
 Assessed for eligibility |  |  | 306
 Excluded |  |  | 52
@@ -11,12 +11,12 @@ Randomized |  |  | 254
 Allocated | Placebo |  | 86
 Received it | Placebo |  | 86
 Did not receive it | Placebo |  | 0
-Allocated | Low Dose |  | 84
-Received it | Low Dose |  | 84
-Did not receive it | Low Dose |  | 0
-Allocated | High Dose |  | 84
-Received it | High Dose |  | 84
-Did not receive it | High Dose |  | 0
+Allocated | Xanomeline Low Dose |  | 84
+Received it | Xanomeline Low Dose |  | 84
+Did not receive it | Xanomeline Low Dose |  | 0
+Allocated | Xanomeline High Dose |  | 84
+Received it | Xanomeline High Dose |  | 84
+Did not receive it | Xanomeline High Dose |  | 0
 Stopped treatment | Placebo |  | 28
 Stopped treatment | Placebo | Adverse event | 8
 Stopped treatment | Placebo | Withdrawal by subject | 9
@@ -26,23 +26,23 @@ Stopped treatment | Placebo | Lack of efficacy | 3
 Stopped treatment | Placebo | Death | 2
 Stopped treatment | Placebo | Physician decision | 1
 Stopped treatment | Placebo | Lost to follow-up | 1
-Stopped treatment | Low Dose |  | 59
-Stopped treatment | Low Dose | Adverse event | 44
-Stopped treatment | Low Dose | Withdrawal by subject | 10
-Stopped treatment | Low Dose | Study terminated by sponsor | 2
-Stopped treatment | Low Dose | Protocol violation | 1
-Stopped treatment | Low Dose | Death | 1
-Stopped treatment | Low Dose | Lost to follow-up | 1
-Stopped treatment | High Dose |  | 57
-Stopped treatment | High Dose | Adverse event | 40
-Stopped treatment | High Dose | Withdrawal by subject | 8
-Stopped treatment | High Dose | Study terminated by sponsor | 3
-Stopped treatment | High Dose | Protocol violation | 3
-Stopped treatment | High Dose | Lack of efficacy | 1
-Stopped treatment | High Dose | Physician decision | 2
+Stopped treatment | Xanomeline Low Dose |  | 59
+Stopped treatment | Xanomeline Low Dose | Adverse event | 44
+Stopped treatment | Xanomeline Low Dose | Withdrawal by subject | 10
+Stopped treatment | Xanomeline Low Dose | Study terminated by sponsor | 2
+Stopped treatment | Xanomeline Low Dose | Protocol violation | 1
+Stopped treatment | Xanomeline Low Dose | Death | 1
+Stopped treatment | Xanomeline Low Dose | Lost to follow-up | 1
+Stopped treatment | Xanomeline High Dose |  | 57
+Stopped treatment | Xanomeline High Dose | Adverse event | 40
+Stopped treatment | Xanomeline High Dose | Withdrawal by subject | 8
+Stopped treatment | Xanomeline High Dose | Study terminated by sponsor | 3
+Stopped treatment | Xanomeline High Dose | Protocol violation | 3
+Stopped treatment | Xanomeline High Dose | Lack of efficacy | 1
+Stopped treatment | Xanomeline High Dose | Physician decision | 2
 Analyzed | Placebo |  | 86
 Excluded from analysis | Placebo |  | 0
-Analyzed | Low Dose |  | 84
-Excluded from analysis | Low Dose |  | 0
-Analyzed | High Dose |  | 84
-Excluded from analysis | High Dose |  | 0
+Analyzed | Xanomeline Low Dose |  | 84
+Excluded from analysis | Xanomeline Low Dose |  | 0
+Analyzed | Xanomeline High Dose |  | 84
+Excluded from analysis | Xanomeline High Dose |  | 0

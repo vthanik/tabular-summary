@@ -3,7 +3,7 @@
                                Safety population
 ───────────────────────────────────────────────────────────────────────────────
                                      Chemotherapy    New drug        Total
-                                        (N=80)        (N=80)        (N=160)
+                                         N=80          N=80          N=160
 ───────────────────────────────────────────────────────────────────────────────
 Subjects with a dose delay, n/N (%)  40/80 (50.0)  46/80 (57.5)   86/160 (53.8)
 Dose delays, events                  60            69            129
@@ -32,7 +32,7 @@ Reason (% of subjects with a dose delay): 100 % is the subjects with a record.
                                 Safety population
 ──────────────────────────────────────────────────────────────────────────────────
                                         Chemotherapy    New drug        Total
-                                           (N=80)        (N=80)        (N=160)
+                                            N=80          N=80          N=160
 ──────────────────────────────────────────────────────────────────────────────────
 Subjects with a dose omission, n/N (%)  13/80 (16.3)  17/80 (21.3)   30/160 (18.8)
 Dose omissions, events                  15            20             35
@@ -56,7 +56,7 @@ Reason (% of subjects with a dose omission): 100 % is the subjects with a record
                                 Safety population
 ──────────────────────────────────────────────────────────────────────────────────
                                         Chemotherapy    New drug        Total
-                                           (N=80)        (N=80)        (N=160)
+                                            N=80          N=80          N=160
 ──────────────────────────────────────────────────────────────────────────────────
 Subjects with a dose interruption, n/N  18/80 (22.5)  27/80 (33.8)   45/160 (28.1)
 (%)
@@ -82,7 +82,7 @@ record.
                                  Safety population
 ───────────────────────────────────────────────────────────────────────────────────
                                          Chemotherapy    New drug        Total
-                                            (N=80)        (N=80)        (N=160)
+                                             N=80          N=80          N=160
 ───────────────────────────────────────────────────────────────────────────────────
 Subjects with a dose reduction, n/N (%)  27/80 (33.8)  29/80 (36.3)   56/160 (35.0)
 Dose reductions, events                  30            39             69

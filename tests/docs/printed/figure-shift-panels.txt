@@ -81,130 +81,130 @@ Placebo | All | 01-718-1139 | 17 | 20 | nan | 35 | 17 | 20 | nan | nan
 Placebo | All | 01-718-1150 | 30 | 44 | nan | 32 | 27 | 44 | nan | nan
 Placebo | All | 01-718-1172 | 13 | 13 | nan | 35 | 13 | 13 | nan | nan
 Placebo | All | 01-718-1355 | 12 | 12 | nan | 35 | 9 | 12 | nan | nan
-Low Dose | All | 01-701-1097 | 16 | 18 | nan | 43 | 15 | 18 | nan | nan
-Low Dose | All | 01-701-1115 | 18 | 16 | nan | 35 | 16 | 16 | nan | nan
-Low Dose | All | 01-701-1192 | 17 | 19 | nan | 32 | 13 | 19 | nan | nan
-Low Dose | All | 01-701-1211 | 19 | 21 | nan | 32 | 21 | 21 | nan | nan
-Low Dose | All | 01-701-1294 | 20 | 28 | nan | 43 | 28 | 28 | nan | nan
-Low Dose | All | 01-701-1317 | 9 | 11 | nan | 43 | 10 | 11 | nan | nan
-Low Dose | All | 01-701-1324 | 11 | 15 | nan | 35 | 7 | 15 | nan | nan
-Low Dose | All | 01-701-1442 | 23 | 33 | nan | 34 | 16 | 33 | nan | nan
-Low Dose | All | 01-702-1082 | 37 | 24 | nan | 32 | 24 | 24 | nan | nan
-Low Dose | All | 01-703-1086 | 20 | 25 | nan | 35 | 16 | 25 | nan | nan
-Low Dose | All | 01-703-1119 | 20 | 27 | nan | 32 | 18 | 27 | nan | nan
-Low Dose | All | 01-703-1182 | 16 | 15 | nan | 35 | 15 | 15 | nan | nan
-Low Dose | All | 01-703-1379 | 9 | 20 | nan | 32 | 6 | 20 | nan | nan
-Low Dose | All | 01-704-1114 | 17 | 17 | nan | 35 | 12 | 17 | nan | nan
-Low Dose | All | 01-704-1120 | 17 | 24 | nan | 32 | 24 | 24 | nan | nan
-Low Dose | All | 01-704-1135 | 16 | 19 | nan | 32 | 14 | 19 | nan | nan
-Low Dose | All | 01-704-1218 | 11 | 21 | nan | 32 | 19 | 21 | nan | nan
-Low Dose | All | 01-704-1325 | 17 | 12 | nan | 35 | 12 | 12 | nan | nan
-Low Dose | All | 01-705-1031 | 18 | 18 | nan | 34 | 14 | 18 | nan | nan
-Low Dose | All | 01-705-1292 | 33 | 48 | nan | 34 | 25 | 48 | nan | nan
-Low Dose | All | 01-705-1393 | 12 | 10 | nan | 32 | 4 | 10 | nan | nan
-Low Dose | All | 01-705-1431 | 16 | 21 | nan | 34 | 13 | 21 | nan | nan
-Low Dose | All | 01-708-1084 | 12 | 10 | nan | 32 | 8 | 10 | nan | nan
-Low Dose | All | 01-708-1272 | 16 | 11 | nan | 35 | 11 | 11 | nan | nan
-Low Dose | All | 01-708-1297 | 19 | 18 | nan | 43 | 17 | 18 | nan | nan
-Low Dose | All | 01-708-1348 | 15 | 14 | nan | 32 | 11 | 14 | nan | nan
-Low Dose | All | 01-708-1353 | 10 | 6 | nan | 32 | 6 | 6 | nan | nan
-Low Dose | All | 01-708-1428 | 11 | 14 | nan | 32 | 14 | 14 | nan | nan
-Low Dose | All | 01-709-1020 | 10 | 13 | nan | 32 | 8 | 13 | nan | nan
-Low Dose | All | 01-709-1081 | 14 | 17 | nan | 32 | 12 | 17 | nan | nan
-Low Dose | All | 01-709-1102 | 70 | 54 | nan | 32 | 54 | 54 | nan | nan
-Low Dose | All | 01-709-1217 | 19 | 19 | nan | 35 | 16 | 19 | nan | nan
-Low Dose | All | 01-709-1285 | 14 | 14 | nan | 35 | 14 | 14 | nan | nan
-Low Dose | All | 01-709-1326 | 16 | 20 | nan | 32 | 16 | 20 | nan | nan
-Low Dose | All | 01-710-1045 | 15 | 9 | nan | 32 | 9 | 9 | nan | nan
-Low Dose | All | 01-710-1053 | 13 | 21 | nan | 32 | 21 | 21 | nan | nan
-Low Dose | All | 01-710-1166 | 19 | 22 | nan | 32 | 19 | 22 | nan | nan
-Low Dose | All | 01-710-1235 | 19 | 18 | nan | 34 | 12 | 18 | nan | nan
-Low Dose | All | 01-710-1300 | 14 | 15 | nan | 32 | 15 | 15 | nan | nan
-Low Dose | All | 01-710-1358 | 14 | 16 | nan | 35 | 15 | 16 | nan | nan
-Low Dose | All | 01-710-1385 | 15 | 43 | nan | 35 | 25 | 43 | nan | nan
-Low Dose | All | 01-711-1143 | 19 | 16 | nan | 32 | 16 | 16 | nan | nan
-Low Dose | All | 01-713-1043 | 16 | 18 | nan | 32 | 16 | 18 | nan | nan
-Low Dose | All | 01-713-1073 | 10 | 15 | nan | 32 | 11 | 15 | nan | nan
-Low Dose | All | 01-713-1448 | 14 | 22 | nan | 32 | 18 | 22 | nan | nan
-Low Dose | All | 01-714-1068 | 12 | 18 | nan | 32 | 18 | 18 | nan | nan
-Low Dose | All | 01-714-1195 | 28 | 39 | nan | 35 | 29 | 39 | nan | nan
-Low Dose | All | 01-715-1085 | 12 | 19 | nan | 32 | 16 | 19 | nan | nan
-Low Dose | All | 01-715-1107 | 23 | 28 | nan | 43 | 28 | 28 | nan | nan
-Low Dose | All | 01-716-1063 | 22 | 22 | nan | 35 | 16 | 22 | nan | nan
-Low Dose | All | 01-716-1103 | 14 | 13 | nan | 35 | 8 | 13 | nan | nan
-Low Dose | All | 01-716-1151 | 18 | 40 | nan | 32 | 22 | 40 | nan | nan
-Low Dose | All | 01-716-1157 | 17 | 16 | nan | 35 | 15 | 16 | nan | nan
-Low Dose | All | 01-716-1167 | 17 | 16 | nan | 43 | 13 | 16 | nan | nan
-Low Dose | All | 01-716-1298 | 14 | 12 | nan | 32 | 12 | 12 | nan | nan
-Low Dose | All | 01-716-1311 | 20 | 20 | nan | 35 | 12 | 20 | nan | nan
-Low Dose | All | 01-717-1004 | 24 | 21 | nan | 32 | 17 | 21 | nan | nan
-Low Dose | All | 01-717-1446 | 20 | 20 | nan | 32 | 18 | 20 | nan | nan
-Low Dose | All | 01-718-1250 | 15 | 19 | nan | 32 | 17 | 19 | nan | nan
-Low Dose | All | 01-718-1254 | 14 | 17 | nan | 35 | 12 | 17 | nan | nan
-High Dose | All | 01-701-1028 | 26 | 33 | nan | 35 | 24 | 33 | nan | nan
-High Dose | All | 01-701-1034 | 15 | 24 | nan | 32 | 15 | 24 | nan | nan
-High Dose | All | 01-701-1133 | 23 | 18 | nan | 32 | 15 | 18 | nan | nan
-High Dose | All | 01-701-1148 | 34 | 37 | nan | 43 | 31 | 37 | nan | nan
-High Dose | All | 01-701-1239 | 61 | 71 | nan | 43 | 35 | 71 | nan | nan
-High Dose | All | 01-701-1275 | 19 | 21 | nan | 43 | 19 | 21 | nan | nan
-High Dose | All | 01-701-1287 | 21 | 24 | nan | 34 | 21 | 24 | nan | nan
-High Dose | All | 01-701-1302 | 62 | 33 | nan | 43 | 33 | 33 | nan | nan
-High Dose | All | 01-701-1383 | 17 | 19 | nan | 32 | 15 | 19 | nan | nan
-High Dose | All | 01-703-1076 | 19 | 26 | nan | 35 | 26 | 26 | nan | nan
-High Dose | All | 01-703-1258 | 43 | 27 | nan | 32 | 19 | 27 | nan | nan
-High Dose | All | 01-703-1295 | 14 | 19 | nan | 32 | 13 | 19 | nan | nan
-High Dose | All | 01-703-1439 | 23 | 24 | nan | 32 | 18 | 24 | nan | nan
-High Dose | All | 01-704-1065 | 16 | 16 | nan | 35 | 16 | 16 | nan | nan
-High Dose | All | 01-704-1074 | 14 | 11 | nan | 32 | 11 | 11 | nan | nan
-High Dose | All | 01-704-1093 | 14 | 17 | nan | 35 | 16 | 17 | nan | nan
-High Dose | All | 01-704-1241 | 15 | 17 | nan | 35 | 17 | 17 | nan | nan
-High Dose | All | 01-704-1266 | 12 | 19 | nan | 35 | 19 | 19 | nan | nan
-High Dose | All | 01-704-1332 | 15 | 12 | nan | 35 | 12 | 12 | nan | nan
-High Dose | All | 01-705-1280 | 12 | 16 | nan | 34 | 14 | 16 | nan | nan
-High Dose | All | 01-705-1281 | 14 | 12 | nan | 32 | 12 | 12 | nan | nan
-High Dose | All | 01-705-1303 | 17 | 17 | nan | 35 | 15 | 17 | nan | nan
-High Dose | All | 01-705-1310 | 10 | 129 | nan | 32 | 129 | 129 | nan | nan
-High Dose | All | 01-708-1178 | 8 | 11 | nan | 32 | 11 | 11 | nan | nan
-High Dose | All | 01-708-1336 | 16 | 16 | nan | 35 | 12 | 16 | nan | nan
-High Dose | All | 01-708-1347 | 21 | 20 | nan | 34 | 20 | 20 | nan | nan
-High Dose | All | 01-708-1406 | 13 | 15 | nan | 32 | 11 | 15 | nan | nan
-High Dose | All | 01-709-1029 | 17 | 17 | nan | 35 | 13 | 17 | nan | nan
-High Dose | All | 01-709-1099 | 20 | 29 | nan | 32 | 21 | 29 | nan | nan
-High Dose | All | 01-709-1168 | 14 | 15 | nan | 32 | 15 | 15 | nan | nan
-High Dose | All | 01-709-1238 | 19 | 26 | nan | 35 | 26 | 26 | nan | nan
-High Dose | All | 01-709-1309 | 38 | 37 | nan | 43 | 28 | 37 | nan | nan
-High Dose | All | 01-710-1006 | 14 | 18 | nan | 35 | 13 | 18 | nan | nan
-High Dose | All | 01-710-1070 | 8 | 12 | nan | 32 | 12 | 12 | nan | nan
-High Dose | All | 01-710-1187 | 11 | 16 | nan | 32 | 12 | 16 | nan | nan
-High Dose | All | 01-710-1249 | 14 | 10 | nan | 35 | 7 | 10 | nan | nan
-High Dose | All | 01-710-1278 | 16 | 20 | nan | 35 | 20 | 20 | nan | nan
-High Dose | All | 01-710-1354 | 34 | 38 | nan | 35 | 34 | 38 | nan | nan
-High Dose | All | 01-710-1408 | 23 | 22 | nan | 35 | 18 | 22 | nan | nan
-High Dose | All | 01-713-1106 | 20 | 37 | nan | 35 | 17 | 37 | nan | nan
-High Dose | All | 01-713-1209 | 13 | 20 | nan | 32 | 16 | 20 | nan | nan
-High Dose | All | 01-714-1288 | 14 | 24 | nan | 35 | 13 | 24 | nan | nan
-High Dose | All | 01-715-1321 | 14 | 23 | nan | 32 | 23 | 23 | nan | nan
-High Dose | All | 01-716-1071 | 16 | 18 | nan | 32 | 18 | 18 | nan | nan
-High Dose | All | 01-716-1189 | 18 | 28 | nan | 35 | 14 | 28 | nan | nan
-High Dose | All | 01-716-1364 | 16 | 30 | nan | 32 | 17 | 30 | nan | nan
-High Dose | All | 01-716-1373 | 38 | 30 | nan | 35 | 30 | 30 | nan | nan
-High Dose | All | 01-716-1418 | 10 | 13 | nan | 32 | 10 | 13 | nan | nan
-High Dose | All | 01-716-1447 | 18 | 21 | nan | 32 | 16 | 21 | nan | nan
-High Dose | All | 01-717-1109 | 16 | 30 | nan | 35 | 25 | 30 | nan | nan
-High Dose | All | 01-717-1174 | 22 | 37 | nan | 35 | 19 | 37 | nan | nan
-High Dose | All | 01-717-1357 | 11 | 22 | nan | 35 | 18 | 22 | nan | nan
-High Dose | All | 01-718-1101 | 6 | 16 | nan | 35 | 7 | 16 | nan | nan
-High Dose | All | 01-718-1328 | 18 | 14 | nan | 35 | 14 | 14 | nan | nan
-High Dose | All | 01-718-1371 | 23 | 29 | nan | 32 | 29 | 29 | nan | nan
-High Dose | All | 01-718-1427 | 14 | 12 | nan | 32 | 12 | 12 | nan | nan
+Xanomeline Low Dose | All | 01-701-1097 | 16 | 18 | nan | 43 | 15 | 18 | nan | nan
+Xanomeline Low Dose | All | 01-701-1115 | 18 | 16 | nan | 35 | 16 | 16 | nan | nan
+Xanomeline Low Dose | All | 01-701-1192 | 17 | 19 | nan | 32 | 13 | 19 | nan | nan
+Xanomeline Low Dose | All | 01-701-1211 | 19 | 21 | nan | 32 | 21 | 21 | nan | nan
+Xanomeline Low Dose | All | 01-701-1294 | 20 | 28 | nan | 43 | 28 | 28 | nan | nan
+Xanomeline Low Dose | All | 01-701-1317 | 9 | 11 | nan | 43 | 10 | 11 | nan | nan
+Xanomeline Low Dose | All | 01-701-1324 | 11 | 15 | nan | 35 | 7 | 15 | nan | nan
+Xanomeline Low Dose | All | 01-701-1442 | 23 | 33 | nan | 34 | 16 | 33 | nan | nan
+Xanomeline Low Dose | All | 01-702-1082 | 37 | 24 | nan | 32 | 24 | 24 | nan | nan
+Xanomeline Low Dose | All | 01-703-1086 | 20 | 25 | nan | 35 | 16 | 25 | nan | nan
+Xanomeline Low Dose | All | 01-703-1119 | 20 | 27 | nan | 32 | 18 | 27 | nan | nan
+Xanomeline Low Dose | All | 01-703-1182 | 16 | 15 | nan | 35 | 15 | 15 | nan | nan
+Xanomeline Low Dose | All | 01-703-1379 | 9 | 20 | nan | 32 | 6 | 20 | nan | nan
+Xanomeline Low Dose | All | 01-704-1114 | 17 | 17 | nan | 35 | 12 | 17 | nan | nan
+Xanomeline Low Dose | All | 01-704-1120 | 17 | 24 | nan | 32 | 24 | 24 | nan | nan
+Xanomeline Low Dose | All | 01-704-1135 | 16 | 19 | nan | 32 | 14 | 19 | nan | nan
+Xanomeline Low Dose | All | 01-704-1218 | 11 | 21 | nan | 32 | 19 | 21 | nan | nan
+Xanomeline Low Dose | All | 01-704-1325 | 17 | 12 | nan | 35 | 12 | 12 | nan | nan
+Xanomeline Low Dose | All | 01-705-1031 | 18 | 18 | nan | 34 | 14 | 18 | nan | nan
+Xanomeline Low Dose | All | 01-705-1292 | 33 | 48 | nan | 34 | 25 | 48 | nan | nan
+Xanomeline Low Dose | All | 01-705-1393 | 12 | 10 | nan | 32 | 4 | 10 | nan | nan
+Xanomeline Low Dose | All | 01-705-1431 | 16 | 21 | nan | 34 | 13 | 21 | nan | nan
+Xanomeline Low Dose | All | 01-708-1084 | 12 | 10 | nan | 32 | 8 | 10 | nan | nan
+Xanomeline Low Dose | All | 01-708-1272 | 16 | 11 | nan | 35 | 11 | 11 | nan | nan
+Xanomeline Low Dose | All | 01-708-1297 | 19 | 18 | nan | 43 | 17 | 18 | nan | nan
+Xanomeline Low Dose | All | 01-708-1348 | 15 | 14 | nan | 32 | 11 | 14 | nan | nan
+Xanomeline Low Dose | All | 01-708-1353 | 10 | 6 | nan | 32 | 6 | 6 | nan | nan
+Xanomeline Low Dose | All | 01-708-1428 | 11 | 14 | nan | 32 | 14 | 14 | nan | nan
+Xanomeline Low Dose | All | 01-709-1020 | 10 | 13 | nan | 32 | 8 | 13 | nan | nan
+Xanomeline Low Dose | All | 01-709-1081 | 14 | 17 | nan | 32 | 12 | 17 | nan | nan
+Xanomeline Low Dose | All | 01-709-1102 | 70 | 54 | nan | 32 | 54 | 54 | nan | nan
+Xanomeline Low Dose | All | 01-709-1217 | 19 | 19 | nan | 35 | 16 | 19 | nan | nan
+Xanomeline Low Dose | All | 01-709-1285 | 14 | 14 | nan | 35 | 14 | 14 | nan | nan
+Xanomeline Low Dose | All | 01-709-1326 | 16 | 20 | nan | 32 | 16 | 20 | nan | nan
+Xanomeline Low Dose | All | 01-710-1045 | 15 | 9 | nan | 32 | 9 | 9 | nan | nan
+Xanomeline Low Dose | All | 01-710-1053 | 13 | 21 | nan | 32 | 21 | 21 | nan | nan
+Xanomeline Low Dose | All | 01-710-1166 | 19 | 22 | nan | 32 | 19 | 22 | nan | nan
+Xanomeline Low Dose | All | 01-710-1235 | 19 | 18 | nan | 34 | 12 | 18 | nan | nan
+Xanomeline Low Dose | All | 01-710-1300 | 14 | 15 | nan | 32 | 15 | 15 | nan | nan
+Xanomeline Low Dose | All | 01-710-1358 | 14 | 16 | nan | 35 | 15 | 16 | nan | nan
+Xanomeline Low Dose | All | 01-710-1385 | 15 | 43 | nan | 35 | 25 | 43 | nan | nan
+Xanomeline Low Dose | All | 01-711-1143 | 19 | 16 | nan | 32 | 16 | 16 | nan | nan
+Xanomeline Low Dose | All | 01-713-1043 | 16 | 18 | nan | 32 | 16 | 18 | nan | nan
+Xanomeline Low Dose | All | 01-713-1073 | 10 | 15 | nan | 32 | 11 | 15 | nan | nan
+Xanomeline Low Dose | All | 01-713-1448 | 14 | 22 | nan | 32 | 18 | 22 | nan | nan
+Xanomeline Low Dose | All | 01-714-1068 | 12 | 18 | nan | 32 | 18 | 18 | nan | nan
+Xanomeline Low Dose | All | 01-714-1195 | 28 | 39 | nan | 35 | 29 | 39 | nan | nan
+Xanomeline Low Dose | All | 01-715-1085 | 12 | 19 | nan | 32 | 16 | 19 | nan | nan
+Xanomeline Low Dose | All | 01-715-1107 | 23 | 28 | nan | 43 | 28 | 28 | nan | nan
+Xanomeline Low Dose | All | 01-716-1063 | 22 | 22 | nan | 35 | 16 | 22 | nan | nan
+Xanomeline Low Dose | All | 01-716-1103 | 14 | 13 | nan | 35 | 8 | 13 | nan | nan
+Xanomeline Low Dose | All | 01-716-1151 | 18 | 40 | nan | 32 | 22 | 40 | nan | nan
+Xanomeline Low Dose | All | 01-716-1157 | 17 | 16 | nan | 35 | 15 | 16 | nan | nan
+Xanomeline Low Dose | All | 01-716-1167 | 17 | 16 | nan | 43 | 13 | 16 | nan | nan
+Xanomeline Low Dose | All | 01-716-1298 | 14 | 12 | nan | 32 | 12 | 12 | nan | nan
+Xanomeline Low Dose | All | 01-716-1311 | 20 | 20 | nan | 35 | 12 | 20 | nan | nan
+Xanomeline Low Dose | All | 01-717-1004 | 24 | 21 | nan | 32 | 17 | 21 | nan | nan
+Xanomeline Low Dose | All | 01-717-1446 | 20 | 20 | nan | 32 | 18 | 20 | nan | nan
+Xanomeline Low Dose | All | 01-718-1250 | 15 | 19 | nan | 32 | 17 | 19 | nan | nan
+Xanomeline Low Dose | All | 01-718-1254 | 14 | 17 | nan | 35 | 12 | 17 | nan | nan
+Xanomeline High Dose | All | 01-701-1028 | 26 | 33 | nan | 35 | 24 | 33 | nan | nan
+Xanomeline High Dose | All | 01-701-1034 | 15 | 24 | nan | 32 | 15 | 24 | nan | nan
+Xanomeline High Dose | All | 01-701-1133 | 23 | 18 | nan | 32 | 15 | 18 | nan | nan
+Xanomeline High Dose | All | 01-701-1148 | 34 | 37 | nan | 43 | 31 | 37 | nan | nan
+Xanomeline High Dose | All | 01-701-1239 | 61 | 71 | nan | 43 | 35 | 71 | nan | nan
+Xanomeline High Dose | All | 01-701-1275 | 19 | 21 | nan | 43 | 19 | 21 | nan | nan
+Xanomeline High Dose | All | 01-701-1287 | 21 | 24 | nan | 34 | 21 | 24 | nan | nan
+Xanomeline High Dose | All | 01-701-1302 | 62 | 33 | nan | 43 | 33 | 33 | nan | nan
+Xanomeline High Dose | All | 01-701-1383 | 17 | 19 | nan | 32 | 15 | 19 | nan | nan
+Xanomeline High Dose | All | 01-703-1076 | 19 | 26 | nan | 35 | 26 | 26 | nan | nan
+Xanomeline High Dose | All | 01-703-1258 | 43 | 27 | nan | 32 | 19 | 27 | nan | nan
+Xanomeline High Dose | All | 01-703-1295 | 14 | 19 | nan | 32 | 13 | 19 | nan | nan
+Xanomeline High Dose | All | 01-703-1439 | 23 | 24 | nan | 32 | 18 | 24 | nan | nan
+Xanomeline High Dose | All | 01-704-1065 | 16 | 16 | nan | 35 | 16 | 16 | nan | nan
+Xanomeline High Dose | All | 01-704-1074 | 14 | 11 | nan | 32 | 11 | 11 | nan | nan
+Xanomeline High Dose | All | 01-704-1093 | 14 | 17 | nan | 35 | 16 | 17 | nan | nan
+Xanomeline High Dose | All | 01-704-1241 | 15 | 17 | nan | 35 | 17 | 17 | nan | nan
+Xanomeline High Dose | All | 01-704-1266 | 12 | 19 | nan | 35 | 19 | 19 | nan | nan
+Xanomeline High Dose | All | 01-704-1332 | 15 | 12 | nan | 35 | 12 | 12 | nan | nan
+Xanomeline High Dose | All | 01-705-1280 | 12 | 16 | nan | 34 | 14 | 16 | nan | nan
+Xanomeline High Dose | All | 01-705-1281 | 14 | 12 | nan | 32 | 12 | 12 | nan | nan
+Xanomeline High Dose | All | 01-705-1303 | 17 | 17 | nan | 35 | 15 | 17 | nan | nan
+Xanomeline High Dose | All | 01-705-1310 | 10 | 129 | nan | 32 | 129 | 129 | nan | nan
+Xanomeline High Dose | All | 01-708-1178 | 8 | 11 | nan | 32 | 11 | 11 | nan | nan
+Xanomeline High Dose | All | 01-708-1336 | 16 | 16 | nan | 35 | 12 | 16 | nan | nan
+Xanomeline High Dose | All | 01-708-1347 | 21 | 20 | nan | 34 | 20 | 20 | nan | nan
+Xanomeline High Dose | All | 01-708-1406 | 13 | 15 | nan | 32 | 11 | 15 | nan | nan
+Xanomeline High Dose | All | 01-709-1029 | 17 | 17 | nan | 35 | 13 | 17 | nan | nan
+Xanomeline High Dose | All | 01-709-1099 | 20 | 29 | nan | 32 | 21 | 29 | nan | nan
+Xanomeline High Dose | All | 01-709-1168 | 14 | 15 | nan | 32 | 15 | 15 | nan | nan
+Xanomeline High Dose | All | 01-709-1238 | 19 | 26 | nan | 35 | 26 | 26 | nan | nan
+Xanomeline High Dose | All | 01-709-1309 | 38 | 37 | nan | 43 | 28 | 37 | nan | nan
+Xanomeline High Dose | All | 01-710-1006 | 14 | 18 | nan | 35 | 13 | 18 | nan | nan
+Xanomeline High Dose | All | 01-710-1070 | 8 | 12 | nan | 32 | 12 | 12 | nan | nan
+Xanomeline High Dose | All | 01-710-1187 | 11 | 16 | nan | 32 | 12 | 16 | nan | nan
+Xanomeline High Dose | All | 01-710-1249 | 14 | 10 | nan | 35 | 7 | 10 | nan | nan
+Xanomeline High Dose | All | 01-710-1278 | 16 | 20 | nan | 35 | 20 | 20 | nan | nan
+Xanomeline High Dose | All | 01-710-1354 | 34 | 38 | nan | 35 | 34 | 38 | nan | nan
+Xanomeline High Dose | All | 01-710-1408 | 23 | 22 | nan | 35 | 18 | 22 | nan | nan
+Xanomeline High Dose | All | 01-713-1106 | 20 | 37 | nan | 35 | 17 | 37 | nan | nan
+Xanomeline High Dose | All | 01-713-1209 | 13 | 20 | nan | 32 | 16 | 20 | nan | nan
+Xanomeline High Dose | All | 01-714-1288 | 14 | 24 | nan | 35 | 13 | 24 | nan | nan
+Xanomeline High Dose | All | 01-715-1321 | 14 | 23 | nan | 32 | 23 | 23 | nan | nan
+Xanomeline High Dose | All | 01-716-1071 | 16 | 18 | nan | 32 | 18 | 18 | nan | nan
+Xanomeline High Dose | All | 01-716-1189 | 18 | 28 | nan | 35 | 14 | 28 | nan | nan
+Xanomeline High Dose | All | 01-716-1364 | 16 | 30 | nan | 32 | 17 | 30 | nan | nan
+Xanomeline High Dose | All | 01-716-1373 | 38 | 30 | nan | 35 | 30 | 30 | nan | nan
+Xanomeline High Dose | All | 01-716-1418 | 10 | 13 | nan | 32 | 10 | 13 | nan | nan
+Xanomeline High Dose | All | 01-716-1447 | 18 | 21 | nan | 32 | 16 | 21 | nan | nan
+Xanomeline High Dose | All | 01-717-1109 | 16 | 30 | nan | 35 | 25 | 30 | nan | nan
+Xanomeline High Dose | All | 01-717-1174 | 22 | 37 | nan | 35 | 19 | 37 | nan | nan
+Xanomeline High Dose | All | 01-717-1357 | 11 | 22 | nan | 35 | 18 | 22 | nan | nan
+Xanomeline High Dose | All | 01-718-1101 | 6 | 16 | nan | 35 | 7 | 16 | nan | nan
+Xanomeline High Dose | All | 01-718-1328 | 18 | 14 | nan | 35 | 14 | 14 | nan | nan
+Xanomeline High Dose | All | 01-718-1371 | 23 | 29 | nan | 32 | 29 | 29 | nan | nan
+Xanomeline High Dose | All | 01-718-1427 | 14 | 12 | nan | 32 | 12 | 12 | nan | nan
 Placebo |  | None | nan | nan | nan | nan | nan | nan | 13 | 124
 Placebo |  | None | nan | nan | nan | nan | nan | nan | 21 | 33
 Placebo |  | None | nan | nan | nan | nan | nan | nan | 30 | 44
 Placebo |  | None | nan | nan | nan | nan | nan | nan | 34 | 48
-Low Dose |  | None | nan | nan | nan | nan | nan | nan | 15 | 43
-Low Dose |  | None | nan | nan | nan | nan | nan | nan | 18 | 40
-Low Dose |  | None | nan | nan | nan | nan | nan | nan | 28 | 39
-Low Dose |  | None | nan | nan | nan | nan | nan | nan | 33 | 48
-High Dose |  | None | nan | nan | nan | nan | nan | nan | 10 | 129
-High Dose |  | None | nan | nan | nan | nan | nan | nan | 20 | 37
-High Dose |  | None | nan | nan | nan | nan | nan | nan | 22 | 37
+Xanomeline Low Dose |  | None | nan | nan | nan | nan | nan | nan | 15 | 43
+Xanomeline Low Dose |  | None | nan | nan | nan | nan | nan | nan | 18 | 40
+Xanomeline Low Dose |  | None | nan | nan | nan | nan | nan | nan | 28 | 39
+Xanomeline Low Dose |  | None | nan | nan | nan | nan | nan | nan | 33 | 48
+Xanomeline High Dose |  | None | nan | nan | nan | nan | nan | nan | 10 | 129
+Xanomeline High Dose |  | None | nan | nan | nan | nan | nan | nan | 20 | 37
+Xanomeline High Dose |  | None | nan | nan | nan | nan | nan | nan | 22 | 37

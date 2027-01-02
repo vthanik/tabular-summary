@@ -30,7 +30,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 (
     safety.table()
@@ -43,7 +43,11 @@ safety = ts.subject_data(
         }
     )
     .add_comparison("difference (ci)", reference="Placebo")
-    .add_comparison("difference (ci)", reference="Low Dose", groups="High Dose")
+    .add_comparison(
+        "difference (ci)",
+        reference="Xanomeline Low Dose",
+        groups="Xanomeline High Dose",
+    )
     .add_footnote(
         "Limits: ALT and AST above 3 x ULN, bilirubin and alkaline phosphatase above 2 x ULN."
     )

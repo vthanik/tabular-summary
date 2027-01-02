@@ -1,37 +1,37 @@
-                               Table 14.3.1.12
-                    Adverse events by descending frequency
-                              Safety population
-──────────────────────────────────────────────────────────────────────────────
-                                    Placebo   Low Dose   High Dose    Total
-                                    (N=86)     (N=96)     (N=72)     (N=254)
-Preferred term                       n (%)      n (%)      n (%)      n (%)
-──────────────────────────────────────────────────────────────────────────────
-Any adverse event                  65 (75.6)  84 (87.5)  68 (94.4)  217 (85.4)
+                                          Table 14.3.1.12
+                              Adverse events by descending frequency
+                                         Safety population
+───────────────────────────────────────────────────────────────────────────────────────────────────
+                                    Placebo   Xanomeline Low Dose  Xanomeline High Dose    Total
+                                     N=86            N=96                  N=72            N=254
+Preferred term                       n (%)           n (%)                n (%)            n (%)
+───────────────────────────────────────────────────────────────────────────────────────────────────
+Any adverse event                  65 (75.6)       84 (87.5)            68 (94.4)        217 (85.4)
 
-Pruritus                            8 ( 9.3)  21 (21.9)  25 (34.7)   54 (21.3)
-Application site pruritus           6 ( 7.0)  23 (24.0)  21 (29.2)   50 (19.7)
-Erythema                            8 ( 9.3)  14 (14.6)  14 (19.4)   36 (14.2)
-Application site erythema           3 ( 3.5)  13 (13.5)  14 (19.4)   30 (11.8)
-Rash                                5 ( 5.8)  13 (13.5)   8 (11.1)   26 (10.2)
-Application site dermatitis         5 ( 5.8)   9 ( 9.4)   7 ( 9.7)   21 ( 8.3)
-Application site irritation         3 ( 3.5)   9 ( 9.4)   9 (12.5)   21 ( 8.3)
-Dizziness                           2 ( 2.3)   9 ( 9.4)  10 (13.9)   21 ( 8.3)
-Diarrhoea                           9 (10.5)   5 ( 5.2)   3 ( 4.2)   17 ( 6.7)
-Sinus bradycardia                   2 ( 2.3)   7 ( 7.3)   8 (11.1)   17 ( 6.7)
-Hyperhidrosis                       2 ( 2.3)   4 ( 4.2)   8 (11.1)   14 ( 5.5)
-Skin irritation                     3 ( 3.5)   6 ( 6.3)   5 ( 6.9)   14 ( 5.5)
-Vomiting                            3 ( 3.5)   4 ( 4.2)   6 ( 8.3)   13 ( 5.1)
-Nasopharyngitis                     2 ( 2.3)   4 ( 4.2)   6 ( 8.3)   12 ( 4.7)
-Nausea                              3 ( 3.5)   3 ( 3.1)   6 ( 8.3)   12 ( 4.7)
-Application site vesicles           1 ( 1.2)   5 ( 5.2)   5 ( 6.9)   11 ( 4.3)
-Cough                               1 ( 1.2)   5 ( 5.2)   5 ( 6.9)   11 ( 4.3)
-Fatigue                             1 ( 1.2)   5 ( 5.2)   5 ( 6.9)   11 ( 4.3)
-Headache                            3 ( 3.5)   3 ( 3.1)   5 ( 6.9)   11 ( 4.3)
-Myocardial infarction               4 ( 4.7)   2 ( 2.1)   4 ( 5.6)   10 ( 3.9)
-Upper respiratory tract infection   6 ( 7.0)   1 ( 1.0)   3 ( 4.2)   10 ( 3.9)
-Syncope                             0          5 ( 5.2)   2 ( 2.8)    7 ( 2.8)
-Blister                             0          5 ( 5.2)   1 ( 1.4)    6 ( 2.4)
-Salivary hypersecretion             0          0          4 ( 5.6)    4 ( 1.6)
-──────────────────────────────────────────────────────────────────────────────
+Pruritus                            8 ( 9.3)       21 (21.9)            25 (34.7)         54 (21.3)
+Application site pruritus           6 ( 7.0)       23 (24.0)            21 (29.2)         50 (19.7)
+Erythema                            8 ( 9.3)       14 (14.6)            14 (19.4)         36 (14.2)
+Application site erythema           3 ( 3.5)       13 (13.5)            14 (19.4)         30 (11.8)
+Rash                                5 ( 5.8)       13 (13.5)             8 (11.1)         26 (10.2)
+Application site dermatitis         5 ( 5.8)        9 ( 9.4)             7 ( 9.7)         21 ( 8.3)
+Application site irritation         3 ( 3.5)        9 ( 9.4)             9 (12.5)         21 ( 8.3)
+Dizziness                           2 ( 2.3)        9 ( 9.4)            10 (13.9)         21 ( 8.3)
+Diarrhoea                           9 (10.5)        5 ( 5.2)             3 ( 4.2)         17 ( 6.7)
+Sinus bradycardia                   2 ( 2.3)        7 ( 7.3)             8 (11.1)         17 ( 6.7)
+Hyperhidrosis                       2 ( 2.3)        4 ( 4.2)             8 (11.1)         14 ( 5.5)
+Skin irritation                     3 ( 3.5)        6 ( 6.3)             5 ( 6.9)         14 ( 5.5)
+Vomiting                            3 ( 3.5)        4 ( 4.2)             6 ( 8.3)         13 ( 5.1)
+Nasopharyngitis                     2 ( 2.3)        4 ( 4.2)             6 ( 8.3)         12 ( 4.7)
+Nausea                              3 ( 3.5)        3 ( 3.1)             6 ( 8.3)         12 ( 4.7)
+Application site vesicles           1 ( 1.2)        5 ( 5.2)             5 ( 6.9)         11 ( 4.3)
+Cough                               1 ( 1.2)        5 ( 5.2)             5 ( 6.9)         11 ( 4.3)
+Fatigue                             1 ( 1.2)        5 ( 5.2)             5 ( 6.9)         11 ( 4.3)
+Headache                            3 ( 3.5)        3 ( 3.1)             5 ( 6.9)         11 ( 4.3)
+Myocardial infarction               4 ( 4.7)        2 ( 2.1)             4 ( 5.6)         10 ( 3.9)
+Upper respiratory tract infection   6 ( 7.0)        1 ( 1.0)             3 ( 4.2)         10 ( 3.9)
+Syncope                             0               5 ( 5.2)             2 ( 2.8)          7 ( 2.8)
+Blister                             0               5 ( 5.2)             1 ( 1.4)          6 ( 2.4)
+Salivary hypersecretion             0               0                    4 ( 5.6)          4 ( 1.6)
+───────────────────────────────────────────────────────────────────────────────────────────────────
 Rows with at least 5% in any group are shown.
 Each subject is counted once in each row and can be in more than one row.

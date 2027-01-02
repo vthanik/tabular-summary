@@ -19,42 +19,42 @@ combination | Only Itching, Redness and Rash | Placebo | 1
 combination | Only Itching and Nausea | Placebo | 1
 combination | Only Redness and Rash | Placebo | 1
 combination | Only Dizziness and Nausea | Placebo | 0
-combination | Only Itching and Redness | Low Dose | 21
-combination | Only Itching | Low Dose | 13
-combination | Only Itching and Rash | Low Dose | 6
-combination | Only Redness | Low Dose | 2
-combination | Only Dizziness | Low Dose | 6
-combination | Only Itching and Dizziness | Low Dose | 2
-combination | Only Rash | Low Dose | 4
-combination | Only Nausea | Low Dose | 1
-combination | Only Itching, Redness and Rash | Low Dose | 2
-combination | Only Itching and Nausea | Low Dose | 0
-combination | Only Redness and Rash | Low Dose | 0
-combination | Only Dizziness and Nausea | Low Dose | 0
-combination | Only Itching and Redness | High Dose | 20
-combination | Only Itching | High Dose | 11
-combination | Only Itching and Rash | High Dose | 5
-combination | Only Redness | High Dose | 1
-combination | Only Dizziness | High Dose | 0
-combination | Only Itching and Dizziness | High Dose | 4
-combination | Only Rash | High Dose | 0
-combination | Only Nausea | High Dose | 2
-combination | Only Itching, Redness and Rash | High Dose | 1
-combination | Only Itching and Nausea | High Dose | 1
-combination | Only Redness and Rash | High Dose | 1
-combination | Only Dizziness and Nausea | High Dose | 2
+combination | Only Itching and Redness | Xanomeline Low Dose | 21
+combination | Only Itching | Xanomeline Low Dose | 13
+combination | Only Itching and Rash | Xanomeline Low Dose | 6
+combination | Only Redness | Xanomeline Low Dose | 2
+combination | Only Dizziness | Xanomeline Low Dose | 6
+combination | Only Itching and Dizziness | Xanomeline Low Dose | 2
+combination | Only Rash | Xanomeline Low Dose | 4
+combination | Only Nausea | Xanomeline Low Dose | 1
+combination | Only Itching, Redness and Rash | Xanomeline Low Dose | 2
+combination | Only Itching and Nausea | Xanomeline Low Dose | 0
+combination | Only Redness and Rash | Xanomeline Low Dose | 0
+combination | Only Dizziness and Nausea | Xanomeline Low Dose | 0
+combination | Only Itching and Redness | Xanomeline High Dose | 20
+combination | Only Itching | Xanomeline High Dose | 11
+combination | Only Itching and Rash | Xanomeline High Dose | 5
+combination | Only Redness | Xanomeline High Dose | 1
+combination | Only Dizziness | Xanomeline High Dose | 0
+combination | Only Itching and Dizziness | Xanomeline High Dose | 4
+combination | Only Rash | Xanomeline High Dose | 0
+combination | Only Nausea | Xanomeline High Dose | 2
+combination | Only Itching, Redness and Rash | Xanomeline High Dose | 1
+combination | Only Itching and Nausea | Xanomeline High Dose | 1
+combination | Only Redness and Rash | Xanomeline High Dose | 1
+combination | Only Dizziness and Nausea | Xanomeline High Dose | 2
 set | Itching | Placebo | 14
 set | Redness | Placebo | 11
 set | Rash | Placebo | 5
 set | Dizziness | Placebo | 2
 set | Nausea | Placebo | 3
-set | Itching | Low Dose | 44
-set | Redness | Low Dose | 26
-set | Rash | Low Dose | 13
-set | Dizziness | Low Dose | 9
-set | Nausea | Low Dose | 3
-set | Itching | High Dose | 46
-set | Redness | High Dose | 27
-set | Rash | High Dose | 8
-set | Dizziness | High Dose | 10
-set | Nausea | High Dose | 6
+set | Itching | Xanomeline Low Dose | 44
+set | Redness | Xanomeline Low Dose | 26
+set | Rash | Xanomeline Low Dose | 13
+set | Dizziness | Xanomeline Low Dose | 9
+set | Nausea | Xanomeline Low Dose | 3
+set | Itching | Xanomeline High Dose | 46
+set | Redness | Xanomeline High Dose | 27
+set | Rash | Xanomeline High Dose | 8
+set | Dizziness | Xanomeline High Dose | 10
+set | Nausea | Xanomeline High Dose | 6

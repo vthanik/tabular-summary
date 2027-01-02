@@ -1,0 +1,50 @@
+Table 39. Listing of subjects with severe adverse events, safety population
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                      Unique subject              AE day     Study day of
+Treatment arm         identifier      Age  Sex  of onset  last study drug  MedDRA PT                        Serious  Severity
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Xanomeline Low Dose   01-701-1211      76  F          61               59  Sudden death                     N        Severe
+Xanomeline Low Dose   01-703-1086      71  M          12               94  Application site irritation      N        Severe
+Xanomeline Low Dose   01-703-1119      81  F          25              114  Application site irritation      N        Severe
+Xanomeline Low Dose   01-703-1119      81  F          74              114  Pruritus                         N        Severe
+Xanomeline High Dose  01-704-1008      76  F          40               40  Transient ischaemic attack       N        Severe
+Xanomeline Low Dose   01-704-1135      74  F          39              198  Rash                             N        Severe
+Placebo               01-704-1445      75  M         174              175  Completed suicide                N        Severe
+Xanomeline Low Dose   01-705-1393      84  F         137              148  Colon cancer                     N        Severe
+Xanomeline High Dose  01-706-1049      60  F          36               36  Syncope                          N        Severe
+Xanomeline Low Dose   01-708-1019      68  M          12               13  Headache                         N        Severe
+Xanomeline Low Dose   01-708-1019      68  M          13               13  Stupor                           N        Severe
+Xanomeline Low Dose   01-708-1019      68  M          13               13  Transient ischaemic attack       N        Severe
+Xanomeline High Dose  01-708-1178      77  F          86               99  Dizziness                        N        Severe
+Xanomeline High Dose  01-708-1178      77  F          86               99  Atrial fibrillation              N        Severe
+Xanomeline Low Dose   01-708-1272      82  M          13               45  Muscle spasms                    N        Severe
+Xanomeline Low Dose   01-708-1428      84  F          32               36  Application site pruritus        N        Severe
+Xanomeline Low Dose   01-708-1428      84  F          32               36  Application site erythema        N        Severe
+Xanomeline Low Dose   01-708-1428      84  F          32               36  Application site warmth          N        Severe
+Xanomeline Low Dose   01-709-1007      54  F          22               29  Application site dermatitis      N        Severe
+Placebo               01-709-1259      82  M          51              139  Benign prostatic hyperplasia     N        Severe
+Xanomeline High Dose  01-710-1070      85  F         137              137  Hip fracture                     N        Severe
+Xanomeline High Dose  01-710-1070      85  F         151              137  Gastrointestinal haemorrhage     N        Severe
+Placebo               01-710-1083      89  F          12               11  Myocardial infarction            N        Severe
+Xanomeline Low Dose   01-710-1154      84  M          21               30  Skin irritation                  N        Severe
+Placebo               01-710-1271      86  F          56               56  Myocardial infarction            N        Severe
+Placebo               01-710-1368      88  F          64              184  Hip fracture                     N        Severe
+Placebo               01-710-1368      88  F          64              184  Hip fracture                     N        Severe
+Xanomeline Low Dose   01-711-1143      76  F          26               58  Nasopharyngitis                  N        Severe
+Xanomeline Low Dose   01-714-1195      75  M          18              181  Application site erythema        N        Severe
+Xanomeline Low Dose   01-714-1195      75  M          18              181  Application site erythema        N        Severe
+Xanomeline Low Dose   01-716-1103      79  M         151              185  Blister                          N        Severe
+Xanomeline Low Dose   01-716-1103      79  M         151              185  Blister                          N        Severe
+Xanomeline High Dose  01-716-1189      81  M         122              142  Prostate cancer                  N        Severe
+Xanomeline High Dose  01-717-1174      73  M          94              184  Rash                             N        Severe
+Xanomeline Low Dose   01-718-1066      79  F          10               10  Syncope                          N        Severe
+Xanomeline Low Dose   01-718-1066      79  F          24               10  Syncope                          N        Severe
+Xanomeline Low Dose   01-718-1079      67  F          17               43  Application site irritation      N        Severe
+Xanomeline Low Dose   01-718-1170      80  F          27               27  Syncope                          Y        Severe
+Xanomeline Low Dose   01-718-1170      80  F          31               27  Agitation                        N        Severe
+Xanomeline High Dose  01-718-1371      69  F          38               98  Partial seizures with secondary  Y        Severe
+                                                                           generalisation
+Xanomeline High Dose  01-718-1427      74  F          36               57  Nausea                           N        Severe
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Source: ADSL and ADAE.
+Abbreviations: AE, adverse event; PT, preferred term.

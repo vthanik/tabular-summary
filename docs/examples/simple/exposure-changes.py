@@ -14,7 +14,7 @@ each = delays.groupby("USUBJID", as_index=False).agg(
 people = adsl.merge(each, how="left")
 people["TIMES"] = people["TIMES"].fillna(0)  # no delay
 reasons = ["Adverse event", "Not compliant", "Scheduling conflict", "Other"]
-safety = ts.subject_data(people, id="USUBJID", by="TRT01P")
+safety = ts.subject_data(people, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
 (
     safety.table(
         delays,

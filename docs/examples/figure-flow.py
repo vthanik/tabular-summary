@@ -15,7 +15,7 @@ figure = ts.plot.flow(
     adsl,
     id="USUBJID",
     by="TRT01P",
-    levels={"TRT01P": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     assessed=306,
     excluded={"Screening failure": 52},
     received={"SAFFL": "Y"},

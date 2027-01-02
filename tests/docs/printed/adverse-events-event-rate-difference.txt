@@ -1,18 +1,18 @@
-                                                    Table 14.3.1.54
-                            Four skin events per 100 patient-years, repeated events included
-                                    Treated patients with a known time on treatment
-────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                            Placebo           Low Dose         High Dose            Low Dose             High Dose
-                             (N=85)            (N=95)            (N=72)          minus Placebo         minus Placebo
-Preferred term          n, events (rate)  n, events (rate)  n, events (rate)        (95% CI)              (95% CI)
-────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-Any of the four events   18, 36 (103.4)    33, 84 (372.0)    31, 79 (357.1)   268.6 (187.6, 362.2)  253.7 (173.5, 346.7)
+                                                        Table 14.3.1.54
+                               Four skin events per 100 patient-years, repeated events included
+                                        Treated patients with a known time on treatment
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                            Placebo       Xanomeline Low Dose  Xanomeline High Dose  Xanomeline Low Dose   Xanomeline High Dose
+                              N=85               N=95                  N=72             minus Placebo         minus Placebo
+Preferred term          n, events (rate)   n, events (rate)      n, events (rate)          (95% CI)              (95% CI)
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Any of the four events   18, 36 (103.4)     33, 84 (372.0)        31, 79 (357.1)     268.6 (187.6, 362.2)  253.7 (173.5, 346.7)
 
-Pruritus                  8, 11 ( 31.6)    21, 31 (137.3)    25, 36 (162.7)   105.7 ( 59.1, 165.4)  131.1 ( 80.6, 195.7)
-Erythema                  8, 12 ( 34.5)    14, 22 ( 97.4)    14, 22 ( 99.4)    63.0 ( 21.8, 115.5)   65.0 ( 23.3, 118.5)
-Rash                      5,  9 ( 25.9)    13, 18 ( 79.7)     8, 13 ( 58.8)    53.9 ( 17.3, 102.1)   32.9 ( -0.2,  76.7)
-Skin irritation           3,  4 ( 11.5)     6, 13 ( 57.6)     5,  8 ( 36.2)    46.1 ( 17.4,  87.9)   24.7 (  0.2,  60.8)
-────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Pruritus                  8, 11 ( 31.6)     21, 31 (137.3)        25, 36 (162.7)     105.7 ( 59.1, 165.4)  131.1 ( 80.6, 195.7)
+Erythema                  8, 12 ( 34.5)     14, 22 ( 97.4)        14, 22 ( 99.4)      63.0 ( 21.8, 115.5)   65.0 ( 23.3, 118.5)
+Rash                      5,  9 ( 25.9)     13, 18 ( 79.7)         8, 13 ( 58.8)      53.9 ( 17.3, 102.1)   32.9 ( -0.2,  76.7)
+Skin irritation           3,  4 ( 11.5)      6, 13 ( 57.6)         5,  8 ( 36.2)      46.1 ( 17.4,  87.9)   24.7 (  0.2,  60.8)
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Rate difference: Miettinen-Nurminen interval.
 Rate = all events, including repeated events, per 100 subject-years at risk.
 1 year = 365.25 days.

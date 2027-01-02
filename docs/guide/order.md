@@ -22,7 +22,10 @@ Write a list. The table prints these values, in this order:
 
 ```python
 patients.table(
-    levels={"TRT01A": ["High Dose", "Low Dose", "Placebo"], "SEX": ["M", "F"]}
+    levels={
+        "TRT01A": ["Xanomeline High Dose", "Xanomeline Low Dose", "Placebo"],
+        "SEX": ["M", "F"],
+    }
 ).add_count("SEX")
 ```
 
@@ -38,7 +41,7 @@ If the numbers are in a variable with another name, write that name: `levels={"V
 variable `DAY`. This works in `.table()` and in `ts.subject_data`.
 
 **The most frequent value first.** This belongs to one step, so it is written there. `"frequency"` counts the
-subjects of all treatments together. A label, such as `sort_by="High Dose"`, sorts by that column only:
+subjects of all treatments together. A label, such as `sort_by="Xanomeline High Dose"`, sorts by that column only:
 
 ```python
 patients.table(adae).add_count("AEDECOD", sort="frequency", at_least="15%")
@@ -60,7 +63,15 @@ A list of values combines them under one name:
 
 ```python
 patients.table(
-    levels={"RACE": {"White": "White", "Another": ["Black", "American Indian"]}},
+    levels={
+        "RACE": {
+            "White": "White",
+            "Another": [
+                "Black or African American",
+                "American Indian or Alaska Native",
+            ],
+        }
+    },
     labels={"RACE": "Race"},
 ).add_count("RACE")
 ```
@@ -72,9 +83,9 @@ patients.table(
     levels={
         "TRT01A": {
             "Placebo": "Placebo",
-            "Low dose": "Low Dose",
-            "High dose": "High Dose",
-            "Any dose": ["Low Dose", "High Dose"],
+            "Low dose": "Xanomeline Low Dose",
+            "High dose": "Xanomeline High Dose",
+            "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
         }
     },
     total=True,
@@ -106,7 +117,14 @@ Every value in `levels` is printed, with 0 if no subject has it:
 
 ```python
 patients.table(
-    levels={"RACE": ["White", "Black", "American Indian", "Asian"]}
+    levels={
+        "RACE": [
+            "White",
+            "Black or African American",
+            "American Indian or Alaska Native",
+            "Asian",
+        ]
+    }
 ).add_count("RACE")
 ```
 
@@ -144,7 +162,7 @@ The same conditions work in `ts.subject_data`, in `.table()` and in every step w
 | Condition | Meaning |
 |---|---|
 | `{"SEX": "F"}` | Equal to this value |
-| `{"RACE": ["White", "Black"]}` | One of these values |
+| `{"RACE": ["White", "Black or African American"]}` | One of these values |
 | `{"AGE": ">=65"}` | At least 65 |
 | `{"AGE": ">=18, <65"}` | Both comparisons are true |
 | `{"AGE": range(18, 65)}` | The same: from 18 to below 65 |
@@ -233,7 +251,7 @@ patients.table().add_count("SEX", where={"RACE": "white"})
 ```
 
 If the value is right and nobody has it yet, name it in `levels`, for example
-`levels={"RACE": ["White", "Black", "American Indian", "Asian"]}`. The count is then 0.
+`levels={"RACE": ["White", "Black or African American", "American Indian or Alaska Native", "Asian"]}`. The count is then 0.
 
 ### Select dates and times
 

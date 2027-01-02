@@ -20,6 +20,7 @@ from numbers import Real
 from typing import Any, cast
 
 import numpy as np
+from tabreport._resolve import is_number
 
 from .. import _abbreviations
 from .._ask import listed
@@ -780,7 +781,7 @@ class Layout:
         return out
 
     def _titles(self, out: _Block) -> bool:
-        """Writes the lines of the title. In an article the first two are one."""
+        """Writes the lines of the title. In an article and for the FDA two are one."""
         words = self.looks.words("title")
         title = title_lines(words.get("lines", ()), self.spec)
         if not title or not self.looks.visible("title"):
@@ -789,11 +790,12 @@ class Layout:
         lines: list[Line] = []
         if words.get("below"):
             out.high = 7
-            if len(title) > 1:
-                number, text, *title = title
-                number = self.own(number).rstrip(" .:")
-                number += "" if number.endswith(("?", "!", "…")) else "."
-                lines = _measure.numbered(number, self.own(text), font, room)
+        joined = len(title) > 1 and words.get("in_line") and is_number(title[0])
+        if joined or (len(title) > 1 and words.get("below")):
+            number, text, *title = title
+            number = self.own(number).rstrip(" .:")
+            number += "" if number.endswith(("?", "!", "…")) else "."
+            lines = _measure.numbered(number, self.own(text), font, room)
         lines += [line for text in title for line in self.lines(text, font, room)]
         for line in lines:
             out.text(0, out.high + font.line / 2, line, font, "title")

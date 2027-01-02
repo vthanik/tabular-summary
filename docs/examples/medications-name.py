@@ -20,9 +20,9 @@ safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
         levels={
             "TRT01A": {
                 "Placebo": "Placebo",
-                "Low Dose": "Low Dose",
-                "High Dose": "High Dose",
-                "Any dose": ["Low Dose", "High Dose"],
+                "Xanomeline Low Dose": "Xanomeline Low Dose",
+                "Xanomeline High Dose": "Xanomeline High Dose",
+                "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
             }
         },
         labels={"CMDECOD": "Medication"},

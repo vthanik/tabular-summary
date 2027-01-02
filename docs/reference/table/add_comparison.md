@@ -41,7 +41,7 @@ lower than the reference in `reference`. A note below the table names every meth
     `reference=["Placebo", "5 mg"]`. Without it, a p-value compares all treatments at once. Differences and ratios need it.
 
 `groups`
-:   Compares only these treatments with the reference, for example `groups="High Dose"` or a list. The others stay in
+:   Compares only these treatments with the reference, for example `groups="Xanomeline High Dose"` or a list. The others stay in
     the table without a comparison. Default: all treatments. A column that combines several treatments is compared
     only if you name it here. A total is never compared.
 
@@ -140,7 +140,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AGE": "Age (years)", "WEIGHTBL": "Weight (kg)", "SEX": "Sex"},
 )
 cancer = ts.subject_data(
@@ -176,10 +176,10 @@ Each pair stands once, and each column names both treatments. Here the high dose
 low dose:
 
 ```python
-table.add_comparison("difference (ci)", reference=["Placebo", "Low Dose"])
+table.add_comparison("difference (ci)", reference=["Placebo", "Xanomeline Low Dose"])
 ```
 
-Times to an event have a block of rows for each reference, "Compared with Placebo" and "Compared with Low Dose". The
+Times to an event have a block of rows for each reference, "Compared with Placebo" and "Compared with Xanomeline Low Dose". The
 p-values are not corrected for the number of comparisons. `p_adjust="holm"` corrects those of each row together.
 `"dunnett"` needs one reference.
 
@@ -198,10 +198,10 @@ table.add_comparison("difference (ci)", reference="Placebo").column_headers(
 The low dose stays in the table, but only the high dose is compared with placebo:
 
 ```python
-table.add_comparison("difference (ci)", "p-value", reference="Placebo", groups="High Dose")
+table.add_comparison("difference (ci)", "p-value", reference="Placebo", groups="Xanomeline High Dose")
 ```
 
-The column of the p-value says "High Dose against Placebo", and so does its note, because nobody should take it for a
+The column of the p-value says "Xanomeline High Dose against Placebo", and so does its note, because nobody should take it for a
 test of all treatments. In a table with two treatments it is only "p-value".
 
 ### Both doses together against placebo
@@ -213,13 +213,13 @@ doses = safety.table(
     levels={
         "TRT01A": {
             "Placebo": "Placebo",
-            "High Dose": "High Dose",
-            "Any dose": ["Low Dose", "High Dose"],
+            "Xanomeline High Dose": "Xanomeline High Dose",
+            "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
         }
     }
 )
 doses.add_summary("AGE", stats="mean (sd)").add_comparison(
-    "difference (ci)", reference="Placebo", groups=["High Dose", "Any dose"]
+    "difference (ci)", reference="Placebo", groups=["Xanomeline High Dose", "Any dose"]
 )
 ```
 
@@ -253,7 +253,7 @@ so one step with both words compares a table that holds both:
     .add_count(rows="Completed the study", where={"EOSSTT": "COMPLETED"})
     .add_comparison(
         "difference (ci)", "odds ratio (ci)",
-        reference="Placebo", groups="High Dose", covariates=["AGE"],
+        reference="Placebo", groups="Xanomeline High Dose", covariates=["AGE"],
     )
 )
 ```
@@ -352,7 +352,10 @@ rate = safety.table(adae).add_rate(
     stats="rate",
 )
 rate.add_comparison(
-    "rate ratio (exact ci)", "p-value", reference="Placebo", groups="High Dose"
+    "rate ratio (exact ci)",
+    "p-value",
+    reference="Placebo",
+    groups="Xanomeline High Dose",
 )
 ```
 
@@ -489,7 +492,7 @@ efficacy = ts.subject_data(
     id="USUBJID",
     by="TRT01P",
     where={"EFFFL": "Y"},
-    levels={"TRT01P": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 adqs = pd.read_csv("data/adqs.csv")
 change = efficacy.table(

@@ -4,7 +4,7 @@ import tabsummary as ts
 
 adsl = pl.read_csv("data/cancer_adsl.csv")
 adae = pl.read_csv("data/cancer_adae.csv")
-safety = ts.subject_data(adsl, id="USUBJID", by="TRT01P")
+safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
 outcomes = [
     "Recovered",
     "Recovering",

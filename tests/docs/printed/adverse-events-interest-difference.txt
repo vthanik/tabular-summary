@@ -3,7 +3,7 @@
                             Safety population
 ──────────────────────────────────────────────────────────────────────────
                                New drug   Chemotherapy       New drug
-                                (N=80)       (N=80)     minus Chemotherapy
+                                 N=80         N=80      minus Chemotherapy
                                  n (%)       n (%)           (95% CI)
 ──────────────────────────────────────────────────────────────────────────
 Immune-mediated adverse event  14 (17.5)   15 (18.8)    -1.3 (-13.3, 10.8)

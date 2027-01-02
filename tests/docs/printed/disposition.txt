@@ -1,21 +1,21 @@
-                         Table 14.1.2
-                   Disposition of patients
-                      Safety population
-──────────────────────────────────────────────────────────────
-                                Placebo   Low Dose   High Dose
-                                (N=86)     (N=96)     (N=72)
-                                 n (%)      n (%)      n (%)
-──────────────────────────────────────────────────────────────
-Completed                      58 (67.4)  25 (26.0)  27 (37.5)
-Discontinued                   28 (32.6)  71 (74.0)  45 (62.5)
+                                   Table 14.1.2
+                              Disposition of patients
+                                 Safety population
+───────────────────────────────────────────────────────────────────────────────────
+                                Placebo   Xanomeline Low Dose  Xanomeline High Dose
+                                 N=86            N=96                  N=72
+                                 n (%)           n (%)                n (%)
+───────────────────────────────────────────────────────────────────────────────────
+Completed                      58 (67.4)       25 (26.0)            27 (37.5)
+Discontinued                   28 (32.6)       71 (74.0)            45 (62.5)
 
 Reason for discontinuation
-  Adverse event                 8 ( 9.3)  49 (51.0)  35 (48.6)
-  Withdrawal by subject         9 (10.5)  13 (13.5)   5 ( 6.9)
-  Study terminated by sponsor   2 ( 2.3)   3 ( 3.1)   2 ( 2.8)
-  Protocol violation            2 ( 2.3)   3 ( 3.1)   1 ( 1.4)
-  Lack of efficacy              3 ( 3.5)   0          1 ( 1.4)
-  Death                         2 ( 2.3)   1 ( 1.0)   0
-  Physician decision            1 ( 1.2)   1 ( 1.0)   1 ( 1.4)
-  Lost to follow-up             1 ( 1.2)   1 ( 1.0)   0
-──────────────────────────────────────────────────────────────
+  Adverse event                 8 ( 9.3)       49 (51.0)            35 (48.6)
+  Withdrawal by subject         9 (10.5)       13 (13.5)             5 ( 6.9)
+  Study terminated by sponsor   2 ( 2.3)        3 ( 3.1)             2 ( 2.8)
+  Protocol violation            2 ( 2.3)        3 ( 3.1)             1 ( 1.4)
+  Lack of efficacy              3 ( 3.5)        0                    1 ( 1.4)
+  Death                         2 ( 2.3)        1 ( 1.0)             0
+  Physician decision            1 ( 1.2)        1 ( 1.0)             1 ( 1.4)
+  Lost to follow-up             1 ( 1.2)        1 ( 1.0)             0
+───────────────────────────────────────────────────────────────────────────────────

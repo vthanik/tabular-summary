@@ -12,7 +12,7 @@ import tabsummary as ts
 adsl = pd.read_csv("data/adsl.csv")
 # one row for each subject and state, with its days
 adice = pd.read_csv("data/adice.csv")
-arms = ["Placebo", "Low Dose", "High Dose"]
+arms = ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]
 randomized = ts.subject_data(
     adsl, id="USUBJID", by="TRT01P", where={"RANDFL": "Y"}, levels={"TRT01P": arms}
 )

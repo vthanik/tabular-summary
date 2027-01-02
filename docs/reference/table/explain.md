@@ -19,7 +19,7 @@ It answers the question of a reviewer: who is counted here, and out of how many?
 
 `column`
 :   The label, for example `"Placebo"`. With labels in two levels, write both: `"F > Placebo"`. A comparison is
-    `"High Dose minus Placebo"`, or the label that prints, `"Risk ratio High Dose / Placebo"`. After
+    `"Xanomeline High Dose minus Placebo"`, or the label that prints, `"Risk ratio Xanomeline High Dose / Placebo"`. After
     [`.column_headers()`](look.md#column_headers) or `.replace_text()`, write what prints, or the label from before. Not
     needed in a table with one column.
 
@@ -35,14 +35,14 @@ safety = ts.subject_data(
     adsl,
     id="USUBJID",
     by="TRT01A",
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AGE": "Age (years)", "SEX": "Sex"},
 )
 table = (
     safety.table()
     .add_summary("AGE", stats=["mean (sd)", "median"])
     .add_count("SEX")
-    .add_comparison("difference (ci)", "p-value", reference="Placebo", groups="High Dose")
+    .add_comparison("difference (ci)", "p-value", reference="Placebo", groups="Xanomeline High Dose")
 )
 table
 ```
@@ -60,7 +60,7 @@ table.explain("F", "Placebo")
 For a statistic, the answer gives the number of values:
 
 ```python
-table.explain("Mean (SD)", "High Dose")
+table.explain("Mean (SD)", "Xanomeline High Dose")
 ```
 
 ### `column=`: a comparison or a p-value
@@ -68,7 +68,7 @@ table.explain("Mean (SD)", "High Dose")
 `column` is the label above the cell. For a comparison, the answer names the method:
 
 ```python
-table.explain("Mean (SD)", column="High Dose minus Placebo")
+table.explain("Mean (SD)", column="Xanomeline High Dose minus Placebo")
 ```
 
 ```python

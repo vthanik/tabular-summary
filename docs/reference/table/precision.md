@@ -76,7 +76,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AGE": "Age (years)", "WEIGHTBL": "Weight (kg)", "SEX": "Sex"},
 )
 ```
@@ -129,7 +129,10 @@ Significant figures suit concentrations, and tables with both large and small nu
 ```python
 adpp = pd.read_csv("data/adpp.csv")
 on_drug = ts.subject_data(
-    adsl, id="USUBJID", by="TRT01A", where={"TRT01A": ["Low Dose", "High Dose"]}
+    adsl,
+    id="USUBJID",
+    by="TRT01A",
+    where={"TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 (
     on_drug.table(
@@ -185,7 +188,7 @@ A difference, its interval and the p-value have names of their own:
 
 ```python
 compared = table.add_comparison(
-    "difference (ci)", "p-value", reference="Placebo", groups="High Dose"
+    "difference (ci)", "p-value", reference="Placebo", groups="Xanomeline High Dose"
 )
 compared.precision(difference=".2f", ci=".1f", p=".4f")
 ```
@@ -196,7 +199,9 @@ compared.precision(difference=".2f", ci=".1f", p=".4f")
 (
     safety.table()
     .add_count("SEX")
-    .add_comparison("risk ratio (ci)", reference="Placebo", groups="High Dose")
+    .add_comparison(
+        "risk ratio (ci)", reference="Placebo", groups="Xanomeline High Dose"
+    )
     .precision(ratio=".3f")
 )
 ```

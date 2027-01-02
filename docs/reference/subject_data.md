@@ -70,7 +70,7 @@ example `safety.plot.waterfall(adtr, "PCHG")`.
     and only their events and visits are used.
 
     - The variable has one value, for example `{"SEX": "F"}`.
-    - It has one of several values, for example `{"RACE": ["White", "Black"]}`.
+    - It has one of several values, for example `{"RACE": ["White", "Black or African American"]}`.
     - A comparison with `>`, `>=`, `<` or `<=`, for example `{"AGE": ">=65, <75"}`. A comma joins two of them.
       The limit can be [a number times another variable](../guide/order.md#limits-that-stand-in-the-data).
     - There is a value, `{"WEIGHTBL": "not missing"}`, or there is none, `{"WEIGHTBL": None}`.
@@ -83,9 +83,9 @@ example `safety.plot.waterfall(adtr, "PCHG")`.
 `levels`
 :   Order and names of the values of a variable, for the groups and for every other variable.
 
-    - A list sets the order, for example `{"TRT01A": ["Placebo", "Low Dose", "High Dose"]}`.
+    - A list sets the order, for example `{"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]}`.
     - A dictionary also renames, the printed text first, for example `{"SEX": {"Women": "F", "Men": "M"}}`.
-    - A list on the right combines values, for example `{"TRT01A": {"Any dose": ["Low Dose", "High Dose"]}}`.
+    - A list on the right combines values, for example `{"TRT01A": {"Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"]}}`.
     - A comparison makes classes of a number, for example `{"AGE": {"Below 65": "<65", "65 or more": ">=65"}}`.
     - The name of another variable sorts by it, for example `{"TRT01A": "TRT01AN"}`.
     - A star in the name of the variable stands for any letters, for example `{"LB*": ["LOW", "NORMAL", "HIGH"]}`, also
@@ -185,7 +185,7 @@ older = ts.subject_data(
     adsl,
     id="USUBJID",
     by="TRT01A",
-    where={"AGE": ">=75", "RACE": ["White", "Black"]},
+    where={"AGE": ">=75", "RACE": ["White", "Black or African American"]},
 )
 older.table().add_count("SEX")
 ```
@@ -201,7 +201,7 @@ efficacy = ts.subject_data(
     id="USUBJID",
     by="TRT01P",
     where={"EFFFL": "Y"},
-    levels={"TRT01P": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01P": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 efficacy.table().add_summary("AGE", stats="mean (sd)")
 ```
@@ -212,7 +212,10 @@ The printed text comes first, then the value in the data:
 
 ```python
 names = {
-    "TRT01A": {"Placebo": "Placebo", "Any dose": ["Low Dose", "High Dose"]},
+    "TRT01A": {
+        "Placebo": "Placebo",
+        "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
+    },
     "SEX": {"Women": "F", "Men": "M"},
 }
 ts.subject_data(adsl, id="USUBJID", by="TRT01A", levels=names).table().add_count("SEX")
@@ -436,8 +439,8 @@ f"Safety population (N = {safety.n})"
 | You want the N of | Write | Result |
 |---|---|---|
 | All subjects | `safety.n` | `254` |
-| Each group in the labels of a table | Nothing, it is always there. [Another text](table/look.md#column_headers) | `(N=86)` |
-| Each page of a table | Nothing, N is counted again on each page if `pages` is a variable of the subjects | `(N=53)` |
+| Each group in the labels of a table | Nothing, it is always there. [Another text](table/look.md#column_headers) | `N=86` |
+| Each page of a table | Nothing, N is counted again on each page if `pages` is a variable of the subjects | `N=53` |
 | Each row group or subgroup of a table | Nothing, it stands beside the name of the row group. If the columns are treatments, each has its own N there | `(N=53)` |
 | One group, as a number | `n` of a second object, as below | `86` |
 

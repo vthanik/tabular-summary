@@ -18,7 +18,9 @@ efficacy = ts.subject_data(adsl, id="USUBJID", by="TRT01P", where={"ITTFL": "Y"}
         labels={"AVAL": "Survival (months)", "STAGE": "stage"},
     )
     .add_survival(time="AVAL", time_unit="months", event={"CNSR": 0}, times=[12, 24])
-    .add_comparison("hazard ratio (ci)", "p-value", reference="Chemotherapy", strata=["STAGE"])
+    .add_comparison(
+        "hazard ratio (ci)", "p-value", reference="Chemotherapy", strata=["STAGE"]
+    )
     .title("Table 14.2.2", "Overall survival", "Full analysis set")
     .save(
         "survival-trial.pdf",

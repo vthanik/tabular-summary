@@ -1,0 +1,23 @@
+Table 52. Subjects with last on-treatment chemistry value beyond level 2,
+safety population
+─────────────────────────────────────────────────────────────────────────────
+                                     Xanomeline
+                                      High Dose     Placebo
+                                           N=72        N=86   Risk difference
+Parameter                               n/N (%)     n/N (%)        % (95% CI)
+─────────────────────────────────────────────────────────────────────────────
+General chemistry
+  Potassium, low (<3.4 mmol/L)             0/52  1/71 (1.4)  -1.4 (-7.6, 5.6)
+  Potassium, high (>6 mmol/L)              0/52        0/71   0.0 (-5.1, 6.9)
+─────────────────────────────────────────────────────────────────────────────
+Kidney function
+  Creatinine, high (≥2.0x baseline)        0/52        0/71   0.0 (-5.1, 6.9)
+─────────────────────────────────────────────────────────────────────────────
+Liver biochemistry
+  ALT, high (>5x ULN)                      0/52        0/71   0.0 (-5.1, 6.9)
+─────────────────────────────────────────────────────────────────────────────
+Difference in proportions (percentage points): Newcombe interval.
+Percentages: 100 % is the subjects with a record for the label above the
+rows.
+Source: ADSL and ADLB.
+Abbreviation: ULN, upper limit of normal.

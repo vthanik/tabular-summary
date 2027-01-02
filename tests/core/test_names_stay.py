@@ -65,7 +65,7 @@ def test_a_level_written_the_wrong_way_round_shows_the_right_way():
 
 def test_a_level_may_hold_the_value_with_its_name_and_others():
     text = str(table(levels={"arm": {"Active": ["Active", "Placebo"]}}))
-    assert "(N=8)" in text
+    assert "N=8" in text
 
 
 def test_numbers_may_be_counted_from_another_start():

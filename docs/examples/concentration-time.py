@@ -15,7 +15,7 @@ treated = ts.subject_data(
     adsl,
     id="USUBJID",
     by="TRT01A",
-    where={"TRT01A": ["Low Dose", "High Dose"]},
+    where={"TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 (
     treated.table(

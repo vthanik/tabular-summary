@@ -22,7 +22,7 @@ from ._layout import PAD, Layout, Page, Text, TooSmall, arrange, middle
 from ._pages import title_lines
 from ._paint import Placed
 from ._parts import Looks, Say
-from ._report import _journal, below_it, smaller, turned
+from ._report import base_of, below_it, page_theme, smaller, turned
 from ._spec import Entry
 from ._theme import on_top, says_of
 from .figure import (
@@ -190,7 +190,9 @@ class Combined(Saved):
         return replace(out, _rows=rows)
 
     @known_words
-    def theme(self, theme: Literal["clinical", "journal"] | Any = None) -> Combined:
+    def theme(
+        self, theme: Literal["clinical", "journal", "fda"] | Any = None
+    ) -> Combined:
         """Give all figures one look. What a figure says itself lies on top.
 
         This is true for its own ``.theme()`` and ``.font()`` too. The title, the
@@ -198,9 +200,9 @@ class Combined(Saved):
         you set none, they have that of the study.
 
         Args:
-            theme: As in ``.theme(...)`` of a figure: ``"clinical"``, ``"journal"`` or
-                a theme of your own. With ``"journal"``, the title of the whole stands
-                below the figures.
+            theme: As in ``.theme(...)`` of a figure: ``"clinical"``, ``"journal"``,
+                ``"fda"`` or a theme of your own. With ``"journal"``, the title of the
+                whole stands below the figures.
         """
         says_of(theme)  # a wrong one stops, also if no figure takes it
         return self._with_look(_theme=theme)
@@ -603,8 +605,8 @@ class Combined(Saved):
         drawing = Sheet(replace(held, _all_notes=False, _title=()))
         said: dict[str, Any] = {"data": drawing, "alt": self.alt}
         words = (looks := self._looks()).words("title")
-        if words.get("below") and (self._title or self._theme is not None):
-            said["theme"] = _journal(looks)
+        if base_of(looks) and (self._title or self._theme is not None):
+            said["theme"] = page_theme(looks)
         if title := [line for line in words.get("lines", ()) if line.strip()]:
             said["title"] = title
         said |= {"add_footnote": [*lines, *short]} if notes else {}

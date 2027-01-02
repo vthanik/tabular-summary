@@ -1,23 +1,22 @@
-                      Table 14.3.1.14
-                  Frequent adverse events
-                     Safety population
-───────────────────────────────────────────────────────────
-                             Placebo   Low Dose   High Dose
-                              (N=86)    (N=96)     (N=72)
-Preferred term                n (%)      n (%)      n (%)
-───────────────────────────────────────────────────────────
-Pruritus                     8 ( 9.3)  21 (21.9)  25 (34.7)
-Application site pruritus    6 ( 7.0)  23 (24.0)  21 (29.2)
-Erythema                     8 ( 9.3)  14 (14.6)  14 (19.4)
-Application site erythema    3 ( 3.5)  13 (13.5)  14 (19.4)
-Rash                         5 ( 5.8)  13 (13.5)   8 (11.1)
-Application site irritation  3 ( 3.5)   9 ( 9.4)   9 (12.5)
-Dizziness                    2 ( 2.3)   9 ( 9.4)  10 (13.9)
-Diarrhoea                    9 (10.5)   5 ( 5.2)   3 ( 4.2)
-Sinus bradycardia            2 ( 2.3)   7 ( 7.3)   8 (11.1)
-Hyperhidrosis                2 ( 2.3)   4 ( 4.2)   8 (11.1)
-───────────────────────────────────────────────────────────
+                                Table 14.3.1.14
+                            Frequent adverse events
+                               Safety population
+────────────────────────────────────────────────────────────────────────────────
+                             Placebo   Xanomeline Low Dose  Xanomeline High Dose
+                               N=86           N=96                  N=72
+Preferred term                n (%)           n (%)                n (%)
+────────────────────────────────────────────────────────────────────────────────
+Pruritus                     8 ( 9.3)       21 (21.9)            25 (34.7)
+Application site pruritus    6 ( 7.0)       23 (24.0)            21 (29.2)
+Erythema                     8 ( 9.3)       14 (14.6)            14 (19.4)
+Application site erythema    3 ( 3.5)       13 (13.5)            14 (19.4)
+Rash                         5 ( 5.8)       13 (13.5)             8 (11.1)
+Application site irritation  3 ( 3.5)        9 ( 9.4)             9 (12.5)
+Dizziness                    2 ( 2.3)        9 ( 9.4)            10 (13.9)
+Diarrhoea                    9 (10.5)        5 ( 5.2)             3 ( 4.2)
+Sinus bradycardia            2 ( 2.3)        7 ( 7.3)             8 (11.1)
+Hyperhidrosis                2 ( 2.3)        4 ( 4.2)             8 (11.1)
+────────────────────────────────────────────────────────────────────────────────
 Rows with at least 10% in any group are shown.
-Each subject is counted once in each row and can be in more than one
-row.
+Each subject is counted once in each row and can be in more than one row.
 Colored: 20% of the group or more.

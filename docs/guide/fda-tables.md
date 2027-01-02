@@ -2,7 +2,8 @@
 
 The FDA has a guide with 60 tables and 22 figures about the safety of a drug: [Standard Safety Tables and
 Figures: Integrated Guide](https://www.fda.gov/media/187065/download), version 2.0, April 2025. Find the number
-of your table on this page, open our example, and replace the variables with your own.
+of your table on this page and open our example. Its second part, "In the layout of the FDA guide", has the
+program, the result and the files. Replace the variables with your own.
 
 The guide says that it exists "to support clinical reviewers in their use of the ST&F outputs during safety
 data review". So it is written for the reviewers at the FDA, and it does not say that a company must use these
@@ -17,10 +18,23 @@ shows many of the same tables, made in R. Neither the FDA nor cardinal has check
 | Level 1, 2, 3 | Limits for a laboratory value. Level 3 is the furthest from normal |
 | Incidence rate | The subjects with an event, divided by the time that all subjects were at risk |
 
-## A complete example
+## What the tables of the guide look like
 
-This is the layout of Table 14: adverse events by system organ class and preferred term, with the risk
-difference. `levels` puts the drug first, and `reference="Placebo"` names the group to subtract:
+`.theme("fda")` sets the look. The words are yours, so you write them:
+
+| In the guide | How you get it |
+|---|---|
+| Name of the drug, dose, N and `n (%)` on lines of their own | `.column_headers({"Xanomeline High Dose": "Xanomeline\nHigh Dose"})`. N and `n (%)` come by themselves |
+| N without brackets, `N=86` | Nothing, every table prints it so. Only `.theme("journal")` has brackets |
+| The drug first, then the control, then all subjects | `levels={"TRT01A": ["Xanomeline High Dose", "Placebo"]}` and `total="Total population"` |
+| A header above the row labels | `.row_labels(header="Characteristic")` |
+| "Risk difference" above the last column | `.column_headers({"difference (ci)": "Risk difference\n% (95% CI)"})` |
+| A line between two blocks of rows | `.theme("fda")` |
+| Numbers at the right of the column | `.theme("fda")` |
+| Number and title in one bold line at the left | `.theme("fda")` |
+| Source, notes and abbreviations in small letters directly below the table | `.theme("fda")` and `.add_footnote()`. If the table has several pages, they stand at the bottom of each. Notes that the table makes itself stand before yours, and abbreviations at the end |
+
+## Table 2: demographics
 
 ```python
 import pandas as pd
@@ -28,25 +42,65 @@ import tabsummary as ts
 
 adsl = pd.read_csv("data/adsl.csv")
 adae = pd.read_csv("data/adae.csv")
-arms = ["High Dose", "Placebo"]
+arms = ["Xanomeline High Dose", "Placebo"]
 
 safety = ts.subject_data(
     adsl,
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y", "TRT01A": arms},
-    levels={"TRT01A": arms},
-    labels={"AEBODSYS": "System organ class", "AEDECOD": "Preferred term"},
+    levels={
+        "TRT01A": arms,
+        "SEX": {"Male": "M", "Female": "F"},
+        "AGEGR1": {"18 to 64": "18-64", "65 or older": ">64"},
+    },
+    labels={
+        "AGE": "Age, years",
+        "AGEGR1": "Age groups (years)",
+        "SEX": "Sex",
+        "RACE": "Race",
+        "ETHNIC": "Ethnicity",
+        "AEBODSYS": "System organ class",
+        "AEDECOD": "Preferred term",
+    },
+).theme("fda")
+drug = {"Xanomeline High Dose": "Xanomeline\nHigh Dose"}
+(
+    safety.table(total="Total population")
+    .add_count("SEX")
+    .add_summary("AGE", stats=["mean (sd)", "median (min, max)"])
+    .add_count("AGEGR1", "RACE", "ETHNIC")
+    .row_labels(header="Characteristic")
+    .column_headers(drug)
+    .title("Table 2", "Demographics and baseline characteristics, safety population")
+    .add_footnote("Source: ADSL.")
+    .add_footnote(
+        {
+            "n": "number of subjects with the characteristic",
+            "N": "number of subjects in the treatment arm",
+            "SD": "standard deviation",
+        }
+    )
 )
+```
+
+The total counts the two groups of this table, not the whole study. A race that nobody has gets no row. To print it
+with 0, name it in `levels`: see [Show a category without
+subjects](order.md#show-a-category-without-subjects).
+
+## Table 14: adverse events
+
+`reference="Placebo"` names the group to subtract:
+
+```python
 (
     safety.table(adae, where={"TRTEMFL": "Y"})
     .add_count(rows="Any adverse event")
     .add_count("AEDECOD", inside="AEBODSYS", at_least="10%")
     .add_comparison("difference (ci)", reference="Placebo")
-    .column_headers(
-        {"High Dose\nminus Placebo\n(95% CI)": "Risk difference\n% (95% CI)"}
-    )
-    .title("Table 14", "Adverse events", "Safety population")
+    .column_headers({**drug, "difference (ci)": "Risk difference\n% (95% CI)"})
+    .title("Table 14", "Subjects with adverse events, safety population")
+    .add_footnote("Source: ADSL and ADAE.")
 )
 ```
 
@@ -72,14 +126,14 @@ each, and do not add the numbers of different OCMQs.
 
 | Table or figure | Content | Our example | What to change |
 |---|---|---|---|
-| Table 1 | List of the trials | [Studies of a review](../examples/review-studies.md) | Your own text in each cell |
-| Table 2 | Demographics and baseline | [Demographics](../examples/demographics.md) | `table(total=True)` adds the total column |
+| Table 1 | List of the trials | [Studies of a review](../examples/review-studies.md) | The text of each cell |
+| Table 2 | Demographics and baseline | [Demographics](../examples/demographics.md) | The variables |
 | Table 3 | Screening and enrollment | [Screening](../examples/screening.md) | `by` a variable with the trial, for a column for each trial |
-| Table 4 | Analysis populations | [Populations](../examples/populations.md) | Nothing |
+| Table 4 | Analysis populations | [Populations](../examples/populations.md) | The populations. The guide also has the intent-to-treat, the modified intent-to-treat and the per-protocol population |
 | Table 5 | Stopped the treatment or the trial, with reasons | [Treatment and trial](../examples/disposition-treatment-trial.md) | Nothing |
-| Table 6 | Duration of treatment, patient-years | [Duration and patient-years](../examples/exposure-patient-years.md) | Nothing |
-| Figure 1 | Time until the treatment is stopped | [Kaplan-Meier curves](../examples/figure-survival.md) | `time` is the days on treatment, `event` says who stopped, and `curve="events"` |
-| Figure 13 | Time to the last follow-up | [Kaplan-Meier curves](../examples/figure-survival.md) | `time` is the day of the last follow-up |
+| Table 6 | Duration of treatment, patient-years | [Duration and patient-years](../examples/exposure-patient-years.md) | The periods, such as 12 months. The row `n` is not in the guide: leave out `"n"` if no duration is missing |
+| Figure 1 | Time until the treatment is stopped | [Kaplan-Meier curves](../examples/figure-survival.md) | The program in the layout of the guide has it. The usual one shows survival |
+| Figure 13 | Time to the last follow-up | [Kaplan-Meier curves](../examples/figure-survival.md) | `time` is the day of the last follow-up, and `event` says who left the study |
 
 ## Adverse events
 
@@ -91,11 +145,11 @@ each, and do not add the numbers of different OCMQs.
 | Table 10 | Serious events | [By risk difference](../examples/adverse-events-risk-difference.md) | `where={"TRTEMFL": "Y", "AESER": "Y"}`, without `at_least` |
 | Table 12 | Events that led to stopping the treatment | [By risk difference](../examples/adverse-events-risk-difference.md) | `where` with the action taken, such as `"AEACN": "Drug withdrawn"`, without `at_least` |
 | Table 14 | All events by class and term | [By risk difference](../examples/adverse-events-risk-difference.md) | The value of `at_least` |
-| Table 15 | Common events | [More frequent than with placebo](../examples/adverse-events-more-frequent.md) | Leave out the second condition |
+| Table 15 | Common events | [More frequent than with placebo](../examples/adverse-events-more-frequent.md) | Leave out the second condition, the difference from placebo |
 | Table 16 | Incidence rates and their difference | [Rate differences](../examples/adverse-events-rate-difference.md) | The value of `at_least` |
 | Table 18 | One event of interest | [Event of interest with risk differences](../examples/adverse-events-interest-difference.md) | `where` with your event |
-| Tables 19, 50, 51 | Events by sex, age, race and ethnicity | [By demographic subgroup](../examples/adverse-events-demographics.md) | Table 19: `where` with one event. Table 50: `"AESER": "Y"` |
-| Tables 23 to 28 | Rates with an open-label extension | [Rates in two periods](../examples/adverse-events-rate-periods.md) | See [One rate for each period](#one-rate-for-each-period) |
+| Tables 19, 50, 51 | Events by sex, age, race and ethnicity | [By demographic subgroup](../examples/adverse-events-demographics.md) | The example is Table 51. Table 19: `where` with one event. Table 50: `"AESER": "Y"` |
+| Tables 23 to 28 | Rates with an open-label extension | [Rates in two periods](../examples/adverse-events-rate-periods.md) | The example is Table 28, with two columns. Tables 23, 24, 26 and 27 have one: keep one period. Tables 23 to 25 have the terms that the review team chose. See [One rate for each period](#one-rate-for-each-period) |
 | Table 39 | Listing of events that led to stopping | [Listing](../examples/listing.md) | `where` and the columns |
 | Table 40 | More frequent than with the control | [More frequent than with placebo](../examples/adverse-events-more-frequent.md) | The two limits |
 | Figure 2 | System organ classes | [Dot plot](../examples/figure-dots.md) | `"AEBODSYS"` in place of `"AEDECOD"` |
@@ -120,8 +174,8 @@ each, and do not add the numbers of different OCMQs.
 | Table or figure | Content | Our example | What to change |
 |---|---|---|---|
 | Table 20 | Kidney tests beyond the limits | [Values beyond three levels](../examples/lab-levels.md) | The tests and the limits |
-| Tables 21, 22 | Liver tests by quadrant | [Liver tests by quadrant](../examples/liver-quadrants.md) | Nothing |
-| Table 35 | Mean change over time | [Laboratory values by visit](../examples/lab-by-visit.md) | Two treatments and `.add_comparison("difference (ci)", reference="Placebo")` |
+| Tables 21, 22 | Liver tests by quadrant | [Liver tests by quadrant](../examples/liver-quadrants.md) | The example is Table 21. Table 22: `ALKPH` with the limit 2 in place of ALT and AST with the limit 3 |
+| Table 35 | Mean change over time | [Laboratory values by visit](../examples/lab-by-visit.md) | The tests and the visits. The mean at each visit is in the usual layout only |
 | Tables 36 to 38 | Blood pressure by category, low blood pressure | [Blood pressure](../examples/vital-blood-pressure.md) | The limits |
 | Tables 52, 53 | Last value on treatment, beyond the limits | [Last value beyond limits](../examples/lab-last-value.md) | The tests and the limits. See [The last value on treatment](#the-last-value-on-treatment) |
 | Tables 54, 55 | Listings of values beyond the limits | [Listing of laboratory values](../examples/lab-listing.md) | The tests and the limits |
@@ -144,13 +198,15 @@ program is in [Narrow and broad terms beside each other](../examples/adverse-eve
 
 ### The last value on treatment
 
-Keep one row for each subject and test first, then count:
+Your analysis plan says how many days after the last dose a value still counts. Here it must be from the day of the last
+dose or earlier. Keep one row for each subject and test first, then count:
 
 === "pandas"
 
     ```python
-    adlb = pd.read_csv("data/adlb.csv")
-    after = adlb[(adlb["AVISITN"] > 1) & adlb["AVAL"].notna()]
+    adlb = pd.read_csv("data/adlb.csv").merge(adsl[["USUBJID", "TRTDURD"]])
+    on_treatment = (adlb["AVISITN"] > 1) & (adlb["ADY"] <= adlb["TRTDURD"])
+    after = adlb[on_treatment & adlb["AVAL"].notna()]
     last = after.sort_values("AVISITN").groupby(["USUBJID", "PARAMCD"]).tail(1)
     ```
 
@@ -158,7 +214,11 @@ Keep one row for each subject and test first, then count:
 
     ```python
     adlb = pl.read_csv("data/adlb.csv")
-    after = adlb.filter(pl.col("AVISITN") > 1, pl.col("AVAL").is_not_null())
+    after = adlb.join(adsl.select("USUBJID", "TRTDURD"), on="USUBJID").filter(
+        pl.col("AVISITN") > 1,
+        pl.col("ADY") <= pl.col("TRTDURD"),
+        pl.col("AVAL").is_not_null(),
+    )
     last = after.sort("AVISITN").unique(["USUBJID", "PARAMCD"], keep="last")
     ```
 
@@ -183,7 +243,8 @@ periods](../examples/adverse-events-rate-periods.md) uses the first 84 days as t
   once to print.
 - **Keep the rows above a rate.** `at_least` in `add_rate` looks at subjects and percentages. For "incidence rate
   of at least X" (Tables 26 to 28), take the terms from `.numbers` first, then filter the events.
-- **Put the mean, the change and the difference side by side**, as in Table 35. They stand below each other.
+- **Put the mean at each visit beside the mean change and the difference**, as in Table 35. The mean change and the
+  difference stand side by side, and the mean needs a table of its own.
 - **Draw a regression line in a shift plot** (Figures 15 and 22).
   [`plot.scatter`](../reference/plot/scatter.md) with `fit="linear"` draws one for each treatment.
 

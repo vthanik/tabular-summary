@@ -170,7 +170,7 @@ def test_columns_below_the_treatment_count_n_of_each_combination():
     assert cell(page, "Headache", "Drug", "III") == "1 (50.0)"  # S05
     assert cell(page, "Headache", "Drug", "IV") == "2 (66.7)"  # S06 S07
     # N stands below the last subject column only
-    assert page.columns[place(page, "Drug", "IV")] == ("Drug", "IV\n(N=3)")
+    assert page.columns[place(page, "Drug", "IV")] == ("Drug", "IV\nN=3")
 
 
 def test_columns_can_be_any_column_of_the_subjects():
@@ -182,7 +182,7 @@ def test_columns_can_be_any_column_of_the_subjects():
 
 def test_n_stands_on_its_own_line_below_the_treatment():
     page = only_page(safety().table(EVENTS).add_count("term"))
-    assert list(page.columns) == [("Placebo\n(N=4)",), ("Drug\n(N=5)",)]
+    assert list(page.columns) == [("Placebo\nN=4",), ("Drug\nN=5",)]
     assert page.label is None
 
 
@@ -191,7 +191,7 @@ def test_n_stands_below_the_treatment_and_not_below_a_grade():
                            per_subject={"grade": "highest"})  # fmt: skip
     page = only_page(table.add_count("term"))
     assert list(page.columns) == [
-        (f"{arm}\n(N={n})", grade) for arm, n in [("Placebo", 4), ("Drug", 5)]
+        (f"{arm}\nN={n}", grade) for arm, n in [("Placebo", 4), ("Drug", 5)]
         for grade in GRADES
     ]  # fmt: skip
 
@@ -210,9 +210,13 @@ def test_without_by_all_subjects_are_one_column():
 
 def test_n_of_the_pilot_study():
     page = only_page(pilot_safety().table(pilot("adae")).add_count("AEDECOD"))
-    assert n_of(page) == {"Placebo": 86, "Low Dose": 96, "High Dose": 72}
+    assert n_of(page) == {
+        "Placebo": 86, "Xanomeline Low Dose": 96, "Xanomeline High Dose": 72,
+    }
     page = only_page(pilot_safety(by="TRT01P").table().add_count("SEX"))
-    assert n_of(page) == {"Placebo": 86, "Low Dose": 84, "High Dose": 84}
+    assert n_of(page) == {
+        "Placebo": 86, "Xanomeline Low Dose": 84, "Xanomeline High Dose": 84,
+    }
 
 
 def test_n_of_the_pilot_study_for_each_sex():
@@ -220,8 +224,12 @@ def test_n_of_the_pilot_study_for_each_sex():
     table = pilot_safety().table(pilot("adae"), pages="SEX", labels=said)
     table = table.add_count(rows="Any")
     assert {p.label: n_of(p) for p in table.pages} == {
-        "Sex: F": {"Placebo": 53, "Low Dose": 55, "High Dose": 35},
-        "Sex: M": {"Placebo": 33, "Low Dose": 41, "High Dose": 37},
+        "Sex: F": {
+            "Placebo": 53, "Xanomeline Low Dose": 55, "Xanomeline High Dose": 35,
+        },
+        "Sex: M": {
+            "Placebo": 33, "Xanomeline Low Dose": 41, "Xanomeline High Dose": 37,
+        },
     }
     adsl = pilot("adsl")
     ill = adsl[adsl["USUBJID"].isin(pilot("adae")["USUBJID"])]

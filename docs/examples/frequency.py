@@ -17,7 +17,11 @@ stats = ["n", "%", "cumulative n", "cumulative %"]
         stats_in_columns=True,
         denominator="with_value",
         levels={
-            "RACE": {"White": "White", "Black": "Black", "Other": "American Indian"},
+            "RACE": {
+                "White": "White",
+                "Black or African American": "Black or African American",
+                "Other": "American Indian or Alaska Native",
+            },
             "DCSREAS": {
                 "Adverse event": "Adverse event",
                 "Withdrawal by subject": "Withdrawal by subject",

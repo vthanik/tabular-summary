@@ -2578,7 +2578,7 @@ class Figure(Saved):
 
     # ---- the whole figure
 
-    def theme(self, theme: Literal["clinical", "journal"] | Any = None) -> Self:
+    def theme(self, theme: Literal["clinical", "journal", "fda"] | Any = None) -> Self:
         """Give the figure a look as a whole. It never changes what is calculated.
 
         What the figure itself says lies on top, wherever ``.theme()`` stands. To give
@@ -2589,7 +2589,8 @@ class Figure(Saved):
         Args:
             theme: ``"clinical"``, the default, or ``"journal"``: Times New Roman, and
                 the title below the figure on one line,
-                ``Figure 1. Survival by sex``.
+                ``Figure 1. Survival by sex``. ``"fda"``: this line in bold above the
+                figure, as in the safety guide of the FDA.
                 Or your own: a ``tabreport.Theme``, or any object that has some of the
                 attributes ``font``, ``fontsize``, ``color``, ``colors``,
                 ``linestyles``, ``markers`` and ``hatches``. The last four are lists in

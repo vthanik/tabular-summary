@@ -1,16 +1,16 @@
-                                                   Table 14.3.4.27
-                                             Overview of liver findings
-                                                  Safety population
-─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                  Placebo  Low Dose  High Dose      Low Dose          High Dose         High Dose
-                                  (N=86)    (N=96)    (N=72)      minus Placebo     minus Placebo     minus Low Dose
-                                   n (%)    n (%)      n (%)        (95% CI)           (95% CI)          (95% CI)
-─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-Any liver finding                 4 (4.7)  1 (1.0)    3 (4.2)   -3.6 (-10.4, 1.8)  -0.5 (-7.7, 7.4)  3.1 (-2.3, 10.6)
-Any adverse event of the liver    2 (2.3)  0          0         -2.3 ( -8.1, 1.9)  -2.3 (-8.1, 3.0)  0.0 (-3.8,  5.1)
-Any liver test above its limit    4 (4.7)  1 (1.0)    3 (4.2)   -3.6 (-10.4, 1.8)  -0.5 (-7.7, 7.4)  3.1 (-2.3, 10.6)
-Both an adverse event and a test  2 (2.3)  0          0         -2.3 ( -8.1, 1.9)  -2.3 (-8.1, 3.0)  0.0 (-3.8,  5.1)
-─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                     Table 14.3.4.27
+                                                                Overview of liver findings
+                                                                    Safety population
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                  Placebo  Xanomeline Low Dose  Xanomeline High Dose  Xanomeline Low Dose  Xanomeline High Dose    Xanomeline High Dose
+                                   N=86           N=96                  N=72             minus Placebo        minus Placebo      minus Xanomeline Low Dose
+                                   n (%)          n (%)                n (%)               (95% CI)              (95% CI)                (95% CI)
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Any liver finding                 4 (4.7)        1 (1.0)              3 (4.2)          -3.6 (-10.4, 1.8)     -0.5 (-7.7, 7.4)        3.1 (-2.3, 10.6)
+Any adverse event of the liver    2 (2.3)        0                    0                -2.3 ( -8.1, 1.9)     -2.3 (-8.1, 3.0)        0.0 (-3.8,  5.1)
+Any liver test above its limit    4 (4.7)        1 (1.0)              3 (4.2)          -3.6 (-10.4, 1.8)     -0.5 (-7.7, 7.4)        3.1 (-2.3, 10.6)
+Both an adverse event and a test  2 (2.3)        0                    0                -2.3 ( -8.1, 1.9)     -2.3 (-8.1, 3.0)        0.0 (-3.8,  5.1)
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Difference in proportions (percentage points): Newcombe interval.
 Limits: ALT and AST above 3 x ULN, bilirubin and alkaline phosphatase above 2 x ULN.
 Abbreviation: ULN, upper limit of normal.

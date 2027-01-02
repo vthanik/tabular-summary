@@ -11,8 +11,9 @@ part stands.
  title          ->                  Table 1
                          Adverse events by organ system
                     ─────────────────────────────────────────
+                                                   Xanomeline
                                            Placebo  High Dose  <- column_headers
-                                           (N=86)    (N=72)
+                                            N=86      N=72
  row_labels     ->  Preferred term          n (%)     n (%)    <- stat_labels
  (header=)          ─────────────────────────────────────────
  row_groups     ->  Nervous system
@@ -34,8 +35,8 @@ safety = ts.subject_data(
     adsl,
     id="USUBJID",
     by="TRT01A",
-    where={"SAFFL": "Y", "TRT01A": ["Placebo", "High Dose"]},
-    levels={"TRT01A": ["Placebo", "High Dose"]},
+    where={"SAFFL": "Y", "TRT01A": ["Placebo", "Xanomeline High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline High Dose"]},
     labels={"AGE": "Age", "SEX": "Sex"},
 )
 table = (

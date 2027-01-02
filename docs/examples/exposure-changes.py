@@ -22,7 +22,7 @@ def table_of(kind, name):
         TIMES=("CYCLE", "size"), LONGEST=("DELAY", "max")
     )
     people = adsl.merge(each, how="left").fillna({"TIMES": 0})
-    safety = ts.subject_data(people, id="USUBJID", by="TRT01P")
+    safety = ts.subject_data(people, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
     table = (
         safety.table(
             changes,

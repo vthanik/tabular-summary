@@ -34,7 +34,7 @@ website, or Python reports an error with `CERTIFICATE_VERIFY_FAILED`, use the do
   received placebo, a low dose or a high dose. The files are an extract of the R packages
   `pharmaverseadam` 1.3.0 and `pharmaversesdtm`, under the [Apache License
   2.0](https://www.apache.org/licenses/LICENSE-2.0). They have fewer variables and visits than the
-  original, and shorter treatment names. In this version, 12 patients were randomized to the high dose
+  original. In this version, 12 patients were randomized to the high dose
   but received the low dose. `admh` is the medical history. `adlbhy` has four liver tests with
   their grades, for all values after the first day of treatment. `adlbgr` has the worst
   post-baseline grade of ten tests, with the grade at baseline. `adscreen` also includes the 52
@@ -74,10 +74,17 @@ website, or Python reports an error with `CERTIFICATE_VERIFY_FAILED`, use the do
 - **`intensive_care`**: 1,000 stays in an intensive care unit, an extract of the data of the [PhysioNet
   challenge 2012](https://physionet.org/content/challenge-2012/). The file comes from the Python package
   [tableone](https://github.com/tompollard/tableone) (MIT licence). Pollard and others, JAMIA Open 2018, 1(1): 26-31.
+- **`trial`**: simulated, 200 patients of two treatments. The file comes from the R package
+  [gtsummary](https://github.com/ddsjoberg/gtsummary) (MIT licence). Sjoberg and others, The R Journal 2021, 13(1):
+  570-580.
+- **`pizzas`** and **`cars`**: the pizzas of a made-up restaurant in January 2015 (simulated), and 47 cars of the years 2014
+  to 2017. They are extracts of `pizzaplace` and `gtcars` in the Python package [great_tables](https://github.com/posit-dev/great-tables) (MIT
+  licence).
 - **`cancer_...`, `crossover`, `dose_adsl`, `inj_...`, `pk_...`, `twodoses`, `vax_...`, `players`, `injuries`**:
   simulated. They contain no real patients, volunteers or players.
 
-The script `tools/make_data.R` in the repository creates all files except `intensive_care`, which is a copy.
+The script `tools/make_data.R` in the repository creates all files except `intensive_care`, `trial`, `pizzas` and `cars`, which are
+copies.
 
 ## Where the layouts come from
 

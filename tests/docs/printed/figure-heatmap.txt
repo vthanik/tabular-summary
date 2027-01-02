@@ -8,29 +8,29 @@ Each subject is counted once in each row and can be in more than one row.
 Rows with at least 10% in any group are shown.
 panel | row | column | value | n
  | General disorders and administration site conditions | Placebo | 24.419 | 21
- | General disorders and administration site conditions | Low Dose | 53.125 | 51
- | General disorders and administration site conditions | High Dose | 50 | 36
+ | General disorders and administration site conditions | Xanomeline Low Dose | 53.125 | 51
+ | General disorders and administration site conditions | Xanomeline High Dose | 50 | 36
  | Skin and subcutaneous tissue disorders | Placebo | 23.256 | 20
- | Skin and subcutaneous tissue disorders | Low Dose | 40.625 | 39
- | Skin and subcutaneous tissue disorders | High Dose | 54.167 | 39
+ | Skin and subcutaneous tissue disorders | Xanomeline Low Dose | 40.625 | 39
+ | Skin and subcutaneous tissue disorders | Xanomeline High Dose | 54.167 | 39
  | Nervous system disorders | Placebo | 9.3023 | 8
- | Nervous system disorders | Low Dose | 22.917 | 22
- | Nervous system disorders | High Dose | 31.944 | 23
+ | Nervous system disorders | Xanomeline Low Dose | 22.917 | 22
+ | Nervous system disorders | Xanomeline High Dose | 31.944 | 23
  | Gastrointestinal disorders | Placebo | 19.767 | 17
- | Gastrointestinal disorders | Low Dose | 15.625 | 15
- | Gastrointestinal disorders | High Dose | 26.389 | 19
+ | Gastrointestinal disorders | Xanomeline Low Dose | 15.625 | 15
+ | Gastrointestinal disorders | Xanomeline High Dose | 26.389 | 19
  | Cardiac disorders | Placebo | 13.953 | 12
- | Cardiac disorders | Low Dose | 14.583 | 14
- | Cardiac disorders | High Dose | 19.444 | 14
+ | Cardiac disorders | Xanomeline Low Dose | 14.583 | 14
+ | Cardiac disorders | Xanomeline High Dose | 19.444 | 14
  | Infections and infestations | Placebo | 18.605 | 16
- | Infections and infestations | Low Dose | 9.375 | 9
- | Infections and infestations | High Dose | 18.056 | 13
+ | Infections and infestations | Xanomeline Low Dose | 9.375 | 9
+ | Infections and infestations | Xanomeline High Dose | 18.056 | 13
  | Psychiatric disorders | Placebo | 11.628 | 10
- | Psychiatric disorders | Low Dose | 11.458 | 11
- | Psychiatric disorders | High Dose | 9.7222 | 7
+ | Psychiatric disorders | Xanomeline Low Dose | 11.458 | 11
+ | Psychiatric disorders | Xanomeline High Dose | 9.7222 | 7
  | Respiratory, thoracic and mediastinal disorders | Placebo | 9.3023 | 8
- | Respiratory, thoracic and mediastinal disorders | Low Dose | 9.375 | 9
- | Respiratory, thoracic and mediastinal disorders | High Dose | 13.889 | 10
+ | Respiratory, thoracic and mediastinal disorders | Xanomeline Low Dose | 9.375 | 9
+ | Respiratory, thoracic and mediastinal disorders | Xanomeline High Dose | 13.889 | 10
  | Investigations | Placebo | 11.628 | 10
- | Investigations | Low Dose | 7.2917 | 7
- | Investigations | High Dose | 6.9444 | 5
+ | Investigations | Xanomeline Low Dose | 7.2917 | 7
+ | Investigations | Xanomeline High Dose | 6.9444 | 5

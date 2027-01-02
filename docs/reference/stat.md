@@ -8,7 +8,7 @@ import pandas as pd
 import tabsummary as ts
 
 adsl = pd.read_csv("data/adsl.csv")
-high = adsl.query("TRT01A == 'High Dose'")["WEIGHTBL"]
+high = adsl.query("TRT01A == 'Xanomeline High Dose'")["WEIGHTBL"]
 placebo = adsl.query("TRT01A == 'Placebo'")["WEIGHTBL"]
 
 ts.stat.t_test(high, placebo)
@@ -63,8 +63,8 @@ says why.
 `as_dict()` gives all parts but `more`. Several answers make a data frame:
 
 ```python
-answers = [ts.stat.t_test(groups[name], placebo) for name in ["Low Dose", "High Dose"]]
-pd.DataFrame(answers, index=["Low Dose", "High Dose"])[["estimate", "conf_low", "p_value"]]
+answers = [ts.stat.t_test(groups[name], placebo) for name in ["Xanomeline Low Dose", "Xanomeline High Dose"]]
+pd.DataFrame(answers, index=["Xanomeline Low Dose", "Xanomeline High Dose"])[["estimate", "conf_low", "p_value"]]
 ```
 
 **Methods.** `help(ts.stat.risk_difference)` lists the methods of a function, with the option of SAS

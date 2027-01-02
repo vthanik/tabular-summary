@@ -1,31 +1,31 @@
-                                                   Table 14.2.5
-                                        ADAS-Cog (11): change from baseline
-                                                Efficacy population
-───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                                                   Low Dose                  High Dose
-Visit                     Placebo     Low Dose     High Dose    minus Placebo              minus Placebo
-  Change from baseline    (N=79)       (N=81)       (N=74)         (95% CI)      p-value      (95% CI)      p-value
-───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                               Table 14.2.5
+                                                    ADAS-Cog (11): change from baseline
+                                                            Efficacy population
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                Xanomeline Low Dose           Xanomeline High Dose
+Visit                     Placebo    Xanomeline Low Dose  Xanomeline High Dose     minus Placebo                 minus Placebo
+  Change from baseline     N=79             N=81                  N=74               (95% CI)        p-value        (95% CI)        p-value
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Week 8
-  n                     79           81           74
-  Mean                   0.8          1.8          1.0
-  SD                     4.81         4.14         3.62
-  Median                 1.0          2.0          1.0
-  Adjusted mean (SE)     0.5 (0.48)   1.6 (0.47)   0.7 (0.50)   1.1 (-0.2, 2.4)   0.099    0.2 (-1.1, 1.5)   0.751
+  n                     79               81                   74
+  Mean                   0.8              1.8                  1.0
+  SD                     4.81             4.14                 3.62
+  Median                 1.0              2.0                  1.0
+  Adjusted mean (SE)     0.5 (0.48)       1.6 (0.47)           0.7 (0.50)         1.1 (-0.2, 2.4)     0.099      0.2 (-1.1, 1.5)     0.751
 
 Week 16
-  n                     79           81           74
-  Mean                   2.0          1.6          1.2
-  SD                     5.89         4.10         4.33
-  Median                 2.0          2.0          1.0
-  Adjusted mean (SE)     1.8 (0.57)   1.5 (0.56)   1.1 (0.59)  -0.3 (-1.8, 1.2)   0.724   -0.7 (-2.2, 0.9)   0.392
+  n                     79               81                   74
+  Mean                   2.0              1.6                  1.2
+  SD                     5.89             4.10                 4.33
+  Median                 2.0              2.0                  1.0
+  Adjusted mean (SE)     1.8 (0.57)       1.5 (0.56)           1.1 (0.59)        -0.3 (-1.8, 1.2)     0.724     -0.7 (-2.2, 0.9)     0.392
 
 Week 24
-  n                     79           81           74
-  Mean                   2.5          2.0          1.5
-  SD                     5.80         5.55         4.26
-  Median                 2.0          2.0          1.0
-  Adjusted mean (SE)     2.5 (0.60)   2.0 (0.59)   1.5 (0.62)  -0.5 (-2.1, 1.1)   0.569   -1.0 (-2.7, 0.7)   0.233
-───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  n                     79               81                   74
+  Mean                   2.5              2.0                  1.5
+  SD                     5.80             5.55                 4.26
+  Median                 2.0              2.0                  1.0
+  Adjusted mean (SE)     2.5 (0.60)       2.0 (0.59)           1.5 (0.62)        -0.5 (-2.1, 1.1)     0.569     -1.0 (-2.7, 0.7)     0.233
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Difference in means: analysis of covariance with baseline score and site group, all groups in one model.
 p-value: analysis of covariance, adjusted for baseline score and site group.

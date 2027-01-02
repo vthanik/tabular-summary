@@ -3,37 +3,37 @@
   Adverse events compared with placebo
   Safety population
 
-Percent of subjects with each of 14 events, Adverse event, by group: Placebo, High Dose, with the difference to Placebo, 158 subjects, 7.2 x 4.45 inches
+Percent of subjects with each of 14 events, Adverse event, by group: Placebo, Xanomeline High Dose, with the difference to Placebo, 158 subjects, 7.2 x 4.45 inches
 Excluded: 96 subjects in other groups.
 Each subject is counted once in each row and can be in more than one row.
 Rows with at least 8% in any group are shown.
 95% CI for the difference: Newcombe interval.
 row_group | name | group | n | N | percent | estimate | conf_low | conf_high
  | Pruritus | Placebo | 8 | 86 | 9.3023 | nan | nan | nan
- | Pruritus | High Dose | 25 | 72 | 34.722 | 25.42 | 12.642 | 37.789
+ | Pruritus | Xanomeline High Dose | 25 | 72 | 34.722 | 25.42 | 12.642 | 37.789
  | Application site pruritus | Placebo | 6 | 86 | 6.9767 | nan | nan | nan
- | Application site pruritus | High Dose | 21 | 72 | 29.167 | 22.19 | 10.349 | 34.13
+ | Application site pruritus | Xanomeline High Dose | 21 | 72 | 29.167 | 22.19 | 10.349 | 34.13
  | Application site erythema | Placebo | 3 | 86 | 3.4884 | nan | nan | nan
- | Application site erythema | High Dose | 14 | 72 | 19.444 | 15.956 | 6.1842 | 26.79
+ | Application site erythema | Xanomeline High Dose | 14 | 72 | 19.444 | 15.956 | 6.1842 | 26.79
  | Dizziness | Placebo | 2 | 86 | 2.3256 | nan | nan | nan
- | Dizziness | High Dose | 10 | 72 | 13.889 | 11.563 | 3.1237 | 21.531
+ | Dizziness | Xanomeline High Dose | 10 | 72 | 13.889 | 11.563 | 3.1237 | 21.531
  | Erythema | Placebo | 8 | 86 | 9.3023 | nan | nan | nan
- | Erythema | High Dose | 14 | 72 | 19.444 | 10.142 | -0.81412 | 21.652
+ | Erythema | Xanomeline High Dose | 14 | 72 | 19.444 | 10.142 | -0.81412 | 21.652
  | Application site irritation | Placebo | 3 | 86 | 3.4884 | nan | nan | nan
- | Application site irritation | High Dose | 9 | 72 | 12.5 | 9.0116 | 0.48061 | 18.864
+ | Application site irritation | Xanomeline High Dose | 9 | 72 | 12.5 | 9.0116 | 0.48061 | 18.864
  | Hyperhidrosis | Placebo | 2 | 86 | 2.3256 | nan | nan | nan
- | Hyperhidrosis | High Dose | 8 | 72 | 11.111 | 8.7855 | 0.90726 | 18.249
+ | Hyperhidrosis | Xanomeline High Dose | 8 | 72 | 11.111 | 8.7855 | 0.90726 | 18.249
  | Sinus bradycardia | Placebo | 2 | 86 | 2.3256 | nan | nan | nan
- | Sinus bradycardia | High Dose | 8 | 72 | 11.111 | 8.7855 | 0.90726 | 18.249
+ | Sinus bradycardia | Xanomeline High Dose | 8 | 72 | 11.111 | 8.7855 | 0.90726 | 18.249
  | Nasopharyngitis | Placebo | 2 | 86 | 2.3256 | nan | nan | nan
- | Nasopharyngitis | High Dose | 6 | 72 | 8.3333 | 6.0078 | -1.2779 | 14.849
+ | Nasopharyngitis | Xanomeline High Dose | 6 | 72 | 8.3333 | 6.0078 | -1.2779 | 14.849
  | Rash | Placebo | 5 | 86 | 5.814 | nan | nan | nan
- | Rash | High Dose | 8 | 72 | 11.111 | 5.2972 | -3.5935 | 15.178
+ | Rash | Xanomeline High Dose | 8 | 72 | 11.111 | 5.2972 | -3.5935 | 15.178
  | Nausea | Placebo | 3 | 86 | 3.4884 | nan | nan | nan
- | Nausea | High Dose | 6 | 72 | 8.3333 | 4.845 | -2.8504 | 13.822
+ | Nausea | Xanomeline High Dose | 6 | 72 | 8.3333 | 4.845 | -2.8504 | 13.822
  | Vomiting | Placebo | 3 | 86 | 3.4884 | nan | nan | nan
- | Vomiting | High Dose | 6 | 72 | 8.3333 | 4.845 | -2.8504 | 13.822
+ | Vomiting | Xanomeline High Dose | 6 | 72 | 8.3333 | 4.845 | -2.8504 | 13.822
  | Application site dermatitis | Placebo | 5 | 86 | 5.814 | nan | nan | nan
- | Application site dermatitis | High Dose | 7 | 72 | 9.7222 | 3.9083 | -4.7238 | 13.508
+ | Application site dermatitis | Xanomeline High Dose | 7 | 72 | 9.7222 | 3.9083 | -4.7238 | 13.508
  | Diarrhoea | Placebo | 9 | 86 | 10.465 | nan | nan | nan
- | Diarrhoea | High Dose | 3 | 72 | 4.1667 | -6.2984 | -14.984 | 2.5408
+ | Diarrhoea | Xanomeline High Dose | 3 | 72 | 4.1667 | -6.2984 | -14.984 | 2.5408

@@ -40,7 +40,7 @@ def test_one_empty_page_looks_as_a_table_without_data() -> None:
     # its label and its own number of subjects stay
     assert men.header[0].cells[0].plain.startswith("sex: M")
     assert [c.plain for c in men.header[-1].cells][1:] == [
-        "Placebo\n(N=2)\nn (%)", "Drug\n(N=2)\nn (%)",
+        "Placebo\nN=2\nn (%)", "Drug\nN=2\nn (%)",
     ]  # fmt: skip
     assert len(women.body) > 1
 

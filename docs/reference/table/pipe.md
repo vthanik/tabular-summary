@@ -33,7 +33,7 @@ safety = ts.subject_data(
     adsl,
     id="USUBJID",
     by="TRT01A",
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AGE": "Age (years)", "WEIGHTBL": "Weight (kg)", "SEX": "Sex"},
 )
 table = safety.table().add_summary("AGE", stats="mean (sd)").add_count("SEX")

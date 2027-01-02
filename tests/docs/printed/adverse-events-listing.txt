@@ -1,60 +1,60 @@
-                                               Listing 16.2.7.3
-                              All adverse events of patients with a serious event
-                                               Safety population
-───────────────────────────────────────────────────────────────────────────────────────────────────────────────
-              Age/                                            First day/
-Patient/      Sex/   System organ class/                      Last day/   Severity/  Related/
-Treatment     Race   Preferred term                           Days        Serious    Outcome
-───────────────────────────────────────────────────────────────────────────────────────────────────────────────
-01-709-1424/  77/    Nervous system disorders/                5/          MODERATE/  POSSIBLE/
-Low Dose      M/     Syncope                                  5/          Y          RECOVERED/RESOLVED
-              White                                           1
+                                                   Listing 16.2.7.3
+                                  All adverse events of patients with a serious event
+                                                   Safety population
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                      Age/                                            First day/
+Patient/              Sex/   System organ class/                      Last day/   Severity/  Related/
+Treatment             Race   Preferred term                           Days        Serious    Outcome
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+01-709-1424/          77/    Nervous system disorders/                5/          MODERATE/  POSSIBLE/
+Xanomeline Low Dose   M/     Syncope                                  5/          Y          RECOVERED/RESOLVED
+                      White                                           1
 
-01-718-1170/  80/    Nervous system disorders/                22/         MODERATE/  POSSIBLE/
-Low Dose      F/     Dizziness                                22/         N          RECOVERED/RESOLVED
-              White                                           1
+01-718-1170/          80/    Nervous system disorders/                22/         MODERATE/  POSSIBLE/
+Xanomeline Low Dose   F/     Dizziness                                22/         N          RECOVERED/RESOLVED
+                      White                                           1
 
-                     Skin and subcutaneous tissue disorders/  26/         MODERATE/  POSSIBLE/
-                     Hyperhidrosis                            27/         N          RECOVERED/RESOLVED
-                                                              2
+                             Skin and subcutaneous tissue disorders/  26/         MODERATE/  POSSIBLE/
+                             Hyperhidrosis                            27/         N          RECOVERED/RESOLVED
+                                                                      2
 
-                     Investigations/                          26/         MILD/      POSSIBLE/
-                     Body temperature increased               27/         N          RECOVERED/RESOLVED
-                                                              2
+                             Investigations/                          26/         MILD/      POSSIBLE/
+                             Body temperature increased               27/         N          RECOVERED/RESOLVED
+                                                                      2
 
-                     Vascular disorders/                      26/         MILD/      POSSIBLE/
-                     Hypertension                             27/         N          RECOVERED/RESOLVED
-                                                              2
+                             Vascular disorders/                      26/         MILD/      POSSIBLE/
+                             Hypertension                             27/         N          RECOVERED/RESOLVED
+                                                                      2
 
-                     Nervous system disorders/                27/         SEVERE/    PROBABLE/
-                     Syncope                                  28/         Y          RECOVERED/RESOLVED
-                                                              2
+                             Nervous system disorders/                27/         SEVERE/    PROBABLE/
+                             Syncope                                  28/         Y          RECOVERED/RESOLVED
+                                                                      2
 
-                     Psychiatric disorders/                   31/         SEVERE/    POSSIBLE/
-                     Agitation                                Ongoing/    N          NOT RECOVERED/NOT RESOLVED
+                             Psychiatric disorders/                   31/         SEVERE/    POSSIBLE/
+                             Agitation                                Ongoing/    N          NOT RECOVERED/NOT RESOLVED
 
-01-718-1371/  69/    General disorders and administration     14/         MILD/      POSSIBLE/
-High Dose     F/     site conditions/                         16/         N          RECOVERED/RESOLVED
-              White  Fatigue                                  3
+01-718-1371/          69/    General disorders and administration     14/         MILD/      POSSIBLE/
+Xanomeline High Dose  F/     site conditions/                         16/         N          RECOVERED/RESOLVED
+                      White  Fatigue                                  3
 
-                     Gastrointestinal disorders/              14/         MILD/      POSSIBLE/
-                     Nausea                                   16/         N          RECOVERED/RESOLVED
-                                                              3
+                             Gastrointestinal disorders/              14/         MILD/      POSSIBLE/
+                             Nausea                                   16/         N          RECOVERED/RESOLVED
+                                                                      3
 
-                     General disorders and administration     29/         MODERATE/  PROBABLE/
-                     site conditions/                         Ongoing/    N          NOT RECOVERED/NOT RESOLVED
-                     Application site irritation
+                             General disorders and administration     29/         MODERATE/  PROBABLE/
+                             site conditions/                         Ongoing/    N          NOT RECOVERED/NOT RESOLVED
+                             Application site irritation
 
-                     General disorders and administration     29/         MILD/      PROBABLE/
-                     site conditions/                         Ongoing/    N          NOT RECOVERED/NOT RESOLVED
-                     Application site irritation
+                             General disorders and administration     29/         MILD/      PROBABLE/
+                             site conditions/                         Ongoing/    N          NOT RECOVERED/NOT RESOLVED
+                             Application site irritation
 
-                     Nervous system disorders/                38/         SEVERE/    NONE/
-                     Partial seizures with secondary          41/         Y          RECOVERED/RESOLVED
-                     generalisation                           4
+                             Nervous system disorders/                38/         SEVERE/    NONE/
+                             Partial seizures with secondary          41/         Y          RECOVERED/RESOLVED
+                             generalisation                           4
 
-                     Psychiatric disorders/                   38/         MODERATE/  POSSIBLE/
-                     Hallucination, visual                    39/         N          RECOVERED/RESOLVED
-                                                              2
-───────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                             Psychiatric disorders/                   38/         MODERATE/  POSSIBLE/
+                             Hallucination, visual                    39/         N          RECOVERED/RESOLVED
+                                                                      2
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 Day 1 is the day of the first dose.

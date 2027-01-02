@@ -30,13 +30,14 @@ start <- function(test) {
   round(rows$AVAL[match(people$USUBJID, rows$USUBJID)], 1)
 }
 reason <- subset(ds, DSCAT == "DISPOSITION EVENT")
+races <- c(
+  WHITE = "White", "BLACK OR AFRICAN AMERICAN" = "Black or African American",
+  "AMERICAN INDIAN OR ALASKA NATIVE" = "American Indian or Alaska Native"
+)
 people <- transform(
   people,
-  TRT01P = arm(TRT01P), TRT01A = arm(TRT01A),
   TRT01AN = match(arm(TRT01A), c("Placebo", "Low Dose", "High Dose")),
-  RACE = ifelse(
-    grepl("INDIAN", RACE), "American Indian", words(sub(" OR .*", "", RACE))
-  ),
+  RACE = unname(races[RACE]),
   ETHNIC = ifelse(grepl("^NOT", ETHNIC), "Not Hispanic or Latino", "Hispanic or Latino"),
   HEIGHTBL = start("HEIGHT"), WEIGHTBL = start("WEIGHT"),
   DCSREAS = words(reason$DSDECOD[match(USUBJID, reason$USUBJID)])
@@ -238,9 +239,9 @@ new <- drug_arm == "New drug"
 id <- sprintf("C-%03d", seq_len(n))
 stage <- sample(c("III", "IV"), n, TRUE, c(.4, .6))
 cancer <- data.frame(
-  USUBJID = id, TRT01P = drug_arm, AGE = pmin(84, pmax(34, round(rnorm(n, 63, 9)))),
+  USUBJID = id, TRT01P = drug_arm, TRT01A = drug_arm, AGE = pmin(84, pmax(34, round(rnorm(n, 63, 9)))),
   SEX = sample(c("F", "M"), n, TRUE), ECOG = sample(0:2, n, TRUE, c(.45, .42, .13)),
-  STAGE = stage, ITTFL = "Y"
+  STAGE = stage, ITTFL = "Y", SAFFL = "Y"
 )
 draw <- runif(n)
 response <- ifelse(

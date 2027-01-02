@@ -26,7 +26,11 @@ safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
     .page(fontsize=10)
     .column_headers(color="white", background="navy")
     .cells(rows="Any adverse event", bold=True)
-    .cells(rows="Any serious adverse event", columns="Low Dose", color="firebrick")
+    .cells(
+        rows="Any serious adverse event",
+        columns="Xanomeline Low Dose",
+        color="firebrick",
+    )
     .cells(columns="Total", background="#F2F2F2")
     .borders("below", rows="Any adverse event", linestyle="dotted")
     .title("Table 14.3.1.15", "Overview of adverse events", "Safety population")

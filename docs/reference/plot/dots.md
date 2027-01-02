@@ -57,16 +57,16 @@
 `sort_by`
 :   Order of the events, by something that you name. Write it in place of `sort`, not beside it.
 
-    - The name of a group, for example `"High Dose"`: the highest percent in this group first.
+    - The name of a group, for example `"Xanomeline High Dose"`: the highest percent in this group first.
     - The name of a variable of your data: the smallest value first, and texts by the alphabet.
-    - A list of these, for example `["High Dose", "AEDECOD"]`: first by the group, and equal events by their name.
+    - A list of these, for example `["Xanomeline High Dose", "AEDECOD"]`: first by the group, and equal events by their name.
 
 `ascending`
 :   Direction of `sort` or `sort_by`, as in pandas. Without it, each rule has the direction described above.
 
     - `True`: smallest number first, or A to Z.
     - `False`: largest number first, or Z to A.
-    - A list with one value for each name, if `sort_by` is a list: `sort_by=["Placebo", "High Dose"],
+    - A list with one value for each name, if `sort_by` is a list: `sort_by=["Placebo", "Xanomeline High Dose"],
       ascending=[False, True]`.
     - A dictionary with the same variables, if `sort` is a dictionary, for example
       `{"AEBODSYS": False}`.
@@ -103,7 +103,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AEDECOD": "Adverse event"},
 )
 ```
@@ -155,7 +155,7 @@ events.add_comparison("difference (ci)", reference="Placebo")
 A figure of two groups is easier to read. `levels` selects them:
 
 ```python
-two = {**frequent, "levels": {"TRT01A": ["Placebo", "High Dose"]}}
+two = {**frequent, "levels": {"TRT01A": ["Placebo", "Xanomeline High Dose"]}}
 events = safety.plot.dots(adae, "AEDECOD", **two)
 events.add_comparison("difference (ci)", reference="Placebo")
 ```
@@ -207,7 +207,7 @@ safety.plot.dots(
     admh,
     "MHDECOD",
     labels={"MHDECOD": "Disease"},
-    levels={"TRT01A": ["Placebo", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline High Dose"]},
     at_least=10,
 )
 ```
@@ -264,7 +264,7 @@ safety.plot.dots(addv, "DVTERM", sort="alphabetical", labels={"DVTERM": "Deviati
 The name of a group sorts by the percent of this group:
 
 ```python
-safety.plot.dots(adae, "AEDECOD", sort_by="High Dose", **two)
+safety.plot.dots(adae, "AEDECOD", sort_by="Xanomeline High Dose", **two)
 ```
 
 The second value of a list is used for ties. A dictionary sets the order for each variable, here
@@ -289,7 +289,7 @@ safety.plot.dots(
     "AEDECOD",
     where={"TRTEMFL": "Y"},
     levels={
-        "TRT01A": ["Placebo", "High Dose"],
+        "TRT01A": ["Placebo", "Xanomeline High Dose"],
         "AEDECOD": ["Nausea", "Vomiting", "Diarrhoea"],
     },
 ).add_comparison("difference (ci)", reference="Placebo")
@@ -312,7 +312,7 @@ safety.plot.dots(
     adae,
     "AEDECOD",
     levels={
-        "TRT01A": ["Placebo", "High Dose"],
+        "TRT01A": ["Placebo", "Xanomeline High Dose"],
         "AEDECOD": ["Benign prostatic hyperplasia", "Vaginal mycosis", "Dizziness"],
     },
     at_risk={
@@ -335,7 +335,7 @@ Or name the groups in [`text_columns`](../figure/legend-and-texts.md#text_column
 and the percent. `"estimate"` is the column with the differences:
 
 ```python
-plot.text_columns("Placebo", "High Dose", "estimate")
+plot.text_columns("Placebo", "Xanomeline High Dose", "estimate")
 ```
 
 ### Remove the printed differences
@@ -363,7 +363,7 @@ The figure has two x axes. `panel="percent"` is the left one, `panel="effect"` t
 `group` changes the dots, the intervals and the legend together:
 
 ```python
-plot.group("Placebo", color="gray", marker="diamond").group("High Dose", color="#C0392B")
+plot.group("Placebo", color="gray", marker="diamond").group("Xanomeline High Dose", color="#C0392B")
 ```
 
 ### `per_page=`: several pictures

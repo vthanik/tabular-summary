@@ -17,6 +17,7 @@ from typing import TYPE_CHECKING, Any, NoReturn, ParamSpec, TypeVar
 import narwhals.stable.v2 as nw
 import numpy as np
 from narwhals.stable.v2.typing import IntoDataFrame
+from tabreport import Report
 from tabreport._build import decimal_mark, theme_decimals, theme_of
 from tabreport._build import stat_labels as said_stats
 from tabreport._look import LookSteps
@@ -698,8 +699,9 @@ class Table(LookSteps):
     ) -> Table:
         """Add the number of subjects: one row, or one row for each value of a variable.
 
-        A row without a variable counts each subject (``id=``) with at least one record
-        in the data of the step that meets ``where``, and each of them once.
+        Without a variable, ``add_count(rows="Any adverse event")`` counts the unique
+        subjects (``id=``) in the data of the step: each subject with at least one
+        record that meets ``where``, and each of them once.
 
         Args:
             *variables: Variables to count, for example ``"SEX", "RACE"``. They stand
@@ -788,7 +790,7 @@ class Table(LookSteps):
             >>> table.add_count("sex")
             ──────────────────────
                     A         B
-                  (N=2)     (N=1)
+                   N=2       N=1
             sex   n (%)     n (%)
             ──────────────────────
             F    1 (50.0)  1 (100)
@@ -1043,7 +1045,7 @@ class Table(LookSteps):
             >>> table.add_summary("age", stats=["n", "mean (sd)"])
             ─────────────────────────────────
                             A           B
-            age           (N=2)       (N=1)
+            age            N=2         N=1
             ─────────────────────────────────
             n           2            1
             Mean (SD)  65.5 (6.36)  58.0 (NE)
@@ -1189,7 +1191,7 @@ class Table(LookSteps):
             >>> people = pd.DataFrame({"age": [61, 70, 58], "sex": ["F", "M", "F"]})
             >>> ts.table(people, one_row_per_subject=True).add_all(stats="mean (sd)")
             ───────────────────────────
-                               (N=3)
+                                N=3
             ───────────────────────────
             age, mean (SD)  63.0 (6.24)
             <BLANKLINE>
@@ -1362,7 +1364,7 @@ class Table(LookSteps):
             ...     until="day", stats=["n", "years", "rate (ci)"],
             ... )
             ───────────────────────────────────────
-                                      (N=3)
+                                       N=3
             ───────────────────────────────────────
             term
               Rash
@@ -1472,14 +1474,14 @@ class Table(LookSteps):
             >>> table.add_summary("age", stats="mean").add_numbers(
             ...     own, rows="label", columns="arm", stats="{auc:.1f}"
             ... )
-            ───────────────────────
-                         A      B
-                       (N=2)  (N=1)
-            ───────────────────────
-            age, mean  65.5   58.0
+            ─────────────────────
+                        A     B
+                       N=2   N=1
+            ─────────────────────
+            age, mean  65.5  58.0
             <BLANKLINE>
-            AUC         9.6    7.0
-            ───────────────────────
+            AUC         9.6   7.0
+            ─────────────────────
             Calculated outside this table: AUC.
 
             Alone, in a table without data:
@@ -1601,7 +1603,7 @@ class Table(LookSteps):
             ...     stats=["events (%)", "median", "event-free"],
             ... )
             ────────────────────────
-                             (N=4)
+                              N=4
             ────────────────────────
             Events, n (%)   3 (75.0)
             <BLANKLINE>
@@ -1915,7 +1917,7 @@ class Table(LookSteps):
             >>> table.add_comparison("difference (ci)", "p-value", reference="Placebo")
             ───────────────────────────────────────────────────────
                     Drug        Placebo         Drug
-                    (N=4)        (N=4)      minus Placebo
+                     N=4          N=4       minus Placebo
                   Mean (SD)    Mean (SD)      (95% CI)      p-value
             ───────────────────────────────────────────────────────
             age  63.8 (5.32)  54.0 (4.69)  9.8 (1.0, 18.5)   0.034
@@ -1963,7 +1965,7 @@ class Table(LookSteps):
             >>> table.add_summary("age", stats="mean").add_count("sex").add_missing()
             ─────────────────────────────────────
                                      A        B
-                        Missing    (N=2)    (N=2)
+                        Missing     N=2      N=2
             ─────────────────────────────────────
             age, mean      1     61.0       64.0
             <BLANKLINE>
@@ -2015,7 +2017,7 @@ class Table(LookSteps):
             >>> table.add_count("term").add_denominator()
             ─────────────────────────────
                        A           B
-                     (N=2)       (N=2)
+                      N=2         N=2
                    ──────────  ──────────
             term   N   n (%)   N   n (%)
             ─────────────────────────────
@@ -2085,7 +2087,7 @@ class Table(LookSteps):
             >>> table.pipe(our_ages, ".2f")
             ─────────────────
                    A      B
-                 (N=2)  (N=1)
+                  N=2    N=1
                  Mean   Mean
             ─────────────────
             age  65.50  58.00
@@ -2208,7 +2210,7 @@ class Table(LookSteps):
             >>> table.add_summary("age", stats="mean").precision(mean=".2f")
             ─────────────────
                    A      B
-                 (N=2)  (N=1)
+                  N=2    N=1
                  Mean   Mean
             ─────────────────
             age  65.50  58.00
@@ -2373,7 +2375,7 @@ class Table(LookSteps):
             n = 1
             percent = 50
         """
-        row = re.sub(r" \(N=\d+\)(?= > )", "", row)  # as the label of a page prints
+        row = re.sub(r" \(N ?= ?\d+\)(?= > )", "", row)  # as the label of a page prints
         return explain(self._boards, row, column, self._printed, self._in_words)
 
     @property
@@ -2385,6 +2387,11 @@ class Table(LookSteps):
     def _boards(self) -> list[tuple[list[str], Board]]:
         """The names of each page, and its table."""
         return [(self._names_of(page), page.board) for page in self._result]
+
+    @property
+    def frame(self) -> Any:
+        """The finished table as a data frame: every row and cell as it prints."""
+        return Report(self).frame
 
     @property
     def numbers(self) -> Any:
@@ -2882,7 +2889,7 @@ def table(
         >>> table.add_summary("age", stats="median")
         ───────────────────
                A       B
-             (N=2)   (N=1)
+              N=2     N=1
              Median  Median
         ───────────────────
         age   65.5    58.0

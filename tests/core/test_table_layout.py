@@ -71,7 +71,7 @@ def grid(made: Any, folder: Path) -> list[list[str]]:
 def test_each_variable_and_its_rows_have_a_column(tmp_path: Path) -> None:
     made = table(layout="tabular").add_summary("age", stats=["n", "mean"])
     assert lines(made.add_count("sex"), tmp_path) == [
-        ["", "", "A/(N=3)", "B/(N=3)"],
+        ["", "", "A/N=3", "B/N=3"],
         ["age", "n", "2", "3"],
         ["", "Mean", "55.0", "64.7"],
         ["sex, n (%)", "F", "2 (66.7)", "1 (33.3)"],
@@ -93,7 +93,7 @@ def test_classes_and_terms_have_a_column_each(tmp_path: Path) -> None:
     made = events(layout="tabular").add_count(rows="Any")
     made = made.add_count("term", inside="soc")
     assert lines(made, tmp_path) == [
-        ["soc", "term", "A/(N=3)/n (%)", "B/(N=3)/n (%)"],
+        ["soc", "term", "A/N=3/n (%)", "B/N=3/n (%)"],
         ["Any", "", "2 (66.7)", "2 (66.7)"],
         ["GI", "", "1 (33.3)", "1 (33.3)"],
         ["", "Nausea", "1 (33.3)", "0"],
@@ -108,7 +108,7 @@ def test_row_groups_variables_and_rows(tmp_path: Path) -> None:
     made = events(row_groups="visit", layout="tabular").add_count("soc")
     made = made.add_summary("value", stats=["n", "mean"])
     assert lines(made, tmp_path) == [
-        ["visit", "", "", "A/(N=3)", "B/(N=3)"],
+        ["visit", "", "", "A/N=3", "B/N=3"],
         ["1", "soc, n (%)", "GI", "1 (33.3)", "0"],
         ["", "", "Skin", "1 (33.3)", "1 (33.3)"],
         ["", "value", "n", "2", "1"],
@@ -125,7 +125,7 @@ def test_row_groups_of_one_variable_need_two_columns(tmp_path: Path) -> None:
         "value", stats=["n", "mean"]
     )
     assert lines(made, tmp_path) == [
-        ["visit", "value", "A/(N=3)", "B/(N=3)"],
+        ["visit", "value", "A/N=3", "B/N=3"],
         ["1", "n", "2", "1"],
         ["", "Mean", "2.0", "4.0"],
         ["2", "n", "1", "1"],
@@ -138,7 +138,7 @@ def test_n_of_each_treatment_has_a_line_of_its_own(tmp_path: Path) -> None:
     made = table(row_groups="site", layout="tabular").add_summary("age", stats="n")
     found = lines(made.add_count("sex"), tmp_path)
     assert [[re.sub(r"\(\s+", "(", cell) for cell in row] for row in found] == [
-        ["site", "", "", "A/(N=3)", "B/(N=3)"],
+        ["site", "", "", "A/N=3", "B/N=3"],
         ["X", "", "", "(N=2)", "(N=1)"],
         ["", "age", "n", "1", "1"],
         ["", "sex, n (%)", "F", "1 (50.0)", "0"],
