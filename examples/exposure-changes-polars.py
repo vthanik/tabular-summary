@@ -17,7 +17,7 @@ def table_of(kind, name):
     people = adsl.join(each, on="USUBJID", how="left").with_columns(
         pl.col("TIMES").fill_null(0)
     )
-    safety = ts.subject_data(people, id="USUBJID", by="TRT01P")
+    safety = ts.subject_data(people, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
     table = (
         safety.table(
             changes,

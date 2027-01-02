@@ -1,7 +1,7 @@
 """Adverse events by descending frequency
 
 The term that most patients had, over all treatments, comes first: this is `sort="frequency"`. With the
-name of a treatment, such as `sort_by="High Dose"`, its most frequent term comes first. 100% is N. More
+name of a treatment, such as `sort_by="Xanomeline High Dose"`, its most frequent term comes first. 100% is N. More
 about the order: [Sort the rows](../guide/events.md#sort-the-rows-by-descending-frequency).
 """
 

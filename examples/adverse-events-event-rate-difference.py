@@ -18,7 +18,7 @@ safety = ts.subject_data(
     id="USUBJID",
     by="TRT01A",
     where={"SAFFL": "Y", "TRTDURD": ">0"},
-    levels={"TRT01A": ["Placebo", "Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]},
     labels={"AEDECOD": "Preferred term", "TRTDURD": "time on treatment"},
 )
 words = {
@@ -34,6 +34,7 @@ words = {
     .add_rate("AEDECOD", sort="frequency", **words)
     .add_comparison("rate difference (ci)", reference="Placebo")
     .precision(difference=".1f")
+    .page(fontsize=8)
     .title(
         "Table 14.3.1.54",
         "Four skin events per 100 patient-years, repeated events included",

@@ -27,9 +27,9 @@ stopped = {"EOSSTT": "DISCONTINUED"}
         levels={
             "TRT01A": {
                 "Placebo": "Placebo",
-                "Low Dose": "Low Dose",
-                "High Dose": "High Dose",
-                "Any dose": ["Low Dose", "High Dose"],
+                "Xanomeline Low Dose": "Xanomeline Low Dose",
+                "Xanomeline High Dose": "Xanomeline High Dose",
+                "Any dose": ["Xanomeline Low Dose", "Xanomeline High Dose"],
             },
             "GROUP": ["Death or adverse event", "Related to efficacy", "Other reasons"],
         },

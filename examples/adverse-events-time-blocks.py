@@ -22,7 +22,7 @@ events = pd.concat(
     adae[adae["ASTDY"].between(first, first + 59)].assign(BLOCK=block)
     for block, first in first_days.items()
 )
-arms = ["Placebo", "High Dose"]
+arms = ["Placebo", "Xanomeline High Dose"]
 safety = ts.subject_data(
     entered,
     id="USUBJID",

@@ -10,7 +10,7 @@ scopes = {
 }
 scope_of = {term: scope for scope, terms in scopes.items() for term in terms}
 adae = adae.with_columns(SCOPE=pl.col("AEDECOD").replace_strict(scope_of, default=None))
-arms = ["Placebo", "Low Dose", "High Dose"]
+arms = ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]
 safety = ts.subject_data(
     adsl,
     id="USUBJID",

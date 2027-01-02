@@ -21,7 +21,7 @@ low = later.filter(pl.col("BNRIND") != "LOW").with_columns(
     SHIFT=pl.lit("Normal or high, later low"), BECAME=pl.col("ANRIND") == "LOW"
 )
 
-arms = ["Low Dose", "High Dose", "Placebo"]
+arms = ["Xanomeline Low Dose", "Xanomeline High Dose", "Placebo"]
 safety = ts.subject_data(
     adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"}, levels={"TRT01A": arms}
 )

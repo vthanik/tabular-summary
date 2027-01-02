@@ -27,7 +27,9 @@ measured = some["AVAL"].map("{:#.3g}".format)
 some = some.assign(TEXT=some["AVALC"].where(some["AVALC"].notna(), measured))
 values = some.pivot(index=["TRT01A", "USUBJID"], columns="HOUR", values="TEXT")
 values = (
-    values.loc[["Low Dose", "High Dose"]].rename(columns="{:g}".format).reset_index()
+    values.loc[["Xanomeline Low Dose", "Xanomeline High Dose"]]
+    .rename(columns="{:g}".format)
+    .reset_index()
 )
 hours = [name for name in values.columns if name not in ("TRT01A", "USUBJID")]
 listing = (
@@ -51,7 +53,7 @@ treated = ts.subject_data(
     some.drop_duplicates("USUBJID")[["USUBJID", "TRT01A"]],
     id="USUBJID",
     by="TRT01A",
-    levels={"TRT01A": ["Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 statistics = (
     treated.table(

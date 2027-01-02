@@ -34,7 +34,7 @@ events = pd.concat(
     adae.assign(SCOPE=scope, TOPIC=adae["AEDECOD"].map(terms))
     for scope, terms in scopes.items()
 )
-arms = ["High Dose", "Placebo"]
+arms = ["Xanomeline High Dose", "Placebo"]
 safety = ts.subject_data(
     adsl,
     id="USUBJID",

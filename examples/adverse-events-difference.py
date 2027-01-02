@@ -17,7 +17,11 @@ safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
     safety.table(adae, where={"TRTEMFL": "Y"}, labels={"AEDECOD": "Preferred term"})
     .add_count("AEDECOD", at_least="10%", sort="frequency")
     .add_comparison(
-        "difference (ci)", "p-value", reference="Placebo", groups="High Dose", tests="fisher"
+        "difference (ci)",
+        "p-value",
+        reference="Placebo",
+        groups="Xanomeline High Dose",
+        tests="fisher",
     )
     .title(
         "Table 14.3.1.6",

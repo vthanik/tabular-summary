@@ -151,6 +151,9 @@
         <loc>https://vthanik.github.io/tabsummary/examples/by-outcome.html</loc>
       </url>
       <url>
+        <loc>https://vthanik.github.io/tabsummary/examples/cars.html</loc>
+      </url>
+      <url>
         <loc>https://vthanik.github.io/tabsummary/examples/coloured-cells.html</loc>
       </url>
       <url>
@@ -637,6 +640,9 @@
         <loc>https://vthanik.github.io/tabsummary/examples/review-studies.html</loc>
       </url>
       <url>
+        <loc>https://vthanik.github.io/tabsummary/examples/sales.html</loc>
+      </url>
+      <url>
         <loc>https://vthanik.github.io/tabsummary/examples/screening.html</loc>
       </url>
       <url>
@@ -677,6 +683,24 @@
       </url>
       <url>
         <loc>https://vthanik.github.io/tabsummary/examples/table-one.html</loc>
+      </url>
+      <url>
+        <loc>https://vthanik.github.io/tabsummary/examples/trial-characteristics.html</loc>
+      </url>
+      <url>
+        <loc>https://vthanik.github.io/tabsummary/examples/trial-cross.html</loc>
+      </url>
+      <url>
+        <loc>https://vthanik.github.io/tabsummary/examples/trial-death.html</loc>
+      </url>
+      <url>
+        <loc>https://vthanik.github.io/tabsummary/examples/trial-difference.html</loc>
+      </url>
+      <url>
+        <loc>https://vthanik.github.io/tabsummary/examples/trial-response.html</loc>
+      </url>
+      <url>
+        <loc>https://vthanik.github.io/tabsummary/examples/trial-survival.html</loc>
       </url>
       <url>
         <loc>https://vthanik.github.io/tabsummary/examples/urinalysis.html</loc>
@@ -1109,6 +1133,9 @@
       </url>
       <url>
         <loc>https://vthanik.github.io/tabsummary/reference/table/explain.html</loc>
+      </url>
+      <url>
+        <loc>https://vthanik.github.io/tabsummary/reference/table/frame.html</loc>
       </url>
       <url>
         <loc>https://vthanik.github.io/tabsummary/reference/table/look.html</loc>

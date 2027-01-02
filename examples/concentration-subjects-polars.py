@@ -20,7 +20,7 @@ text = pl.when(pl.col("AVALC") == "").then(measured).otherwise(pl.col("AVALC"))
 some = some.with_columns(TEXT=text)
 values = some.sort("HOUR").pivot("HOUR", index=["TRT01A", "USUBJID"], values="TEXT")
 values = values.rename({name: f"{float(name):g}" for name in values.columns[2:]})
-doses = pl.Enum(["Low Dose", "High Dose"])
+doses = pl.Enum(["Xanomeline Low Dose", "Xanomeline High Dose"])
 values = values.sort(pl.col("TRT01A").cast(doses), "USUBJID")
 hours = values.columns[2:]
 listing = (
@@ -44,7 +44,7 @@ treated = ts.subject_data(
     first,
     id="USUBJID",
     by="TRT01A",
-    levels={"TRT01A": ["Low Dose", "High Dose"]},
+    levels={"TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 statistics = (
     treated.table(

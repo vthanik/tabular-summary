@@ -16,7 +16,7 @@ treated = ts.subject_data(
     adsl,
     id="USUBJID",
     by="AGE",
-    where={"SAFFL": "Y", "TRT01A": ["Low Dose", "High Dose"]},
+    where={"SAFFL": "Y", "TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
     levels={
         "AGE": {
             "Below 65 years": "<65",

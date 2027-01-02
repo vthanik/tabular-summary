@@ -27,7 +27,7 @@ low = later[later["BNRIND"] != "LOW"].assign(SHIFT="Normal or high, later low")
 high["BECAME"] = high["ANRIND"] == "HIGH"
 low["BECAME"] = low["ANRIND"] == "LOW"
 
-arms = ["Low Dose", "High Dose", "Placebo"]
+arms = ["Xanomeline Low Dose", "Xanomeline High Dose", "Placebo"]
 safety = ts.subject_data(
     adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"}, levels={"TRT01A": arms}
 )

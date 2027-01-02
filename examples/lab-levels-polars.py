@@ -4,7 +4,7 @@ import tabsummary as ts
 
 adsl = pl.read_csv("data/adsl.csv")
 adlb = pl.read_csv("data/adlb.csv")
-arms = ["High Dose", "Placebo"]
+arms = ["Xanomeline High Dose", "Placebo"]
 safety = ts.subject_data(
     adsl,
     id="USUBJID",

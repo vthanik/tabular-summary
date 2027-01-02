@@ -15,9 +15,9 @@ screened["TRT01A"] = screened["TRT01A"].fillna("Not treated")
 columns = {
     "Not treated": "Not treated",
     "Placebo": "Placebo",
-    "Low Dose": "Low Dose",
-    "High Dose": "High Dose",
-    "All treated": ["Placebo", "Low Dose", "High Dose"],
+    "Xanomeline Low Dose": "Xanomeline Low Dose",
+    "Xanomeline High Dose": "Xanomeline High Dose",
+    "All treated": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
 }
 everybody = ts.subject_data(
     screened, id="USUBJID", by="TRT01A", levels={"TRT01A": columns}

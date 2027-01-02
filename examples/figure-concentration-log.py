@@ -12,7 +12,7 @@ import tabsummary as ts
 
 adsl = pd.read_csv("data/adsl.csv")
 adpc = pd.read_csv("data/adpc.csv")
-doses = ["Low Dose", "High Dose"]
+doses = ["Xanomeline Low Dose", "Xanomeline High Dose"]
 treated = ts.subject_data(
     adsl,
     id="USUBJID",

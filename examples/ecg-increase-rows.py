@@ -19,7 +19,7 @@ safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
         where={"AVISITN": ">1", "CHG": "not missing"},
         denominator="row_total",
         levels={
-            "TRT01A": ["Placebo", "Low Dose", "High Dose"],
+            "TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
             "AVISIT": "AVISITN",
             "CHG": {
                 "30 ms or less": "<=30",

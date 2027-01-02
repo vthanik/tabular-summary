@@ -19,7 +19,7 @@ rash["LAST"] = rash["AENDY"].fillna(rash[["TRTDURD", "ASTDY"]].max(axis=1))
 adsl["ONSET"] = adsl["USUBJID"].map(rash.groupby("USUBJID")["ASTDY"].min())
 adsl["LANE"] = "Time on treatment"
 arms = {}
-for arm in ["Placebo", "Low Dose", "High Dose"]:
+for arm in ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]:
     had = adsl.loc[adsl["TRT01A"] == arm, "ONSET"].notna()
     arms[f"{arm}\n{had.sum()} of {len(had)} ({had.mean():.1%})"] = arm
 safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})

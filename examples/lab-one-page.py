@@ -26,7 +26,7 @@ safety = ts.subject_data(
     by="TRT01A",
     where={"SAFFL": "Y"},
     levels={
-        "TRT01A": ["Placebo", "Low Dose", "High Dose"],
+        "TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
         "START": ranges,
         "LOWEST": ranges,
     },
@@ -37,7 +37,9 @@ safety = ts.subject_data(
         "AVAL": "Calcium (mmol/L)",
     },
 )
-figure = safety.plot.shift(later, "AVAL", baseline="BASE", per_subject="lowest", lln=2.1)
+figure = safety.plot.shift(
+    later, "AVAL", baseline="BASE", per_subject="lowest", lln=2.1
+)
 shift = (
     safety.table(columns="LOWEST")
     .add_count("START", inside="TRT01A", stats="n")
@@ -56,7 +58,7 @@ became_low = (
 )
 (
     tr.one_page([figure, shift, became_low])
-    .page(orientation="portrait")
+    .page(orientation="portrait", fontsize=8)
     .title("Figure 14.3.4.14", "Calcium: shift to low", "Safety population")
     .save(
         "lab-one-page.pdf", "lab-one-page.docx", "lab-one-page.rtf", "lab-one-page.xlsx"

@@ -36,7 +36,7 @@ grades = {f"Grade {i}": i for i in range(5)}
         where={"PARAMCD": [*times_uln], "AVISITN": ">1"},
         denominator_by="START",
         levels={
-            "TRT01A": ["Placebo", "Low Dose", "High Dose"],
+            "TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
             "AVISIT": "AVISITN",
             "START": {"Grade 0": 0, "Grade 1": 1, "Grade 2": 2, "Any grade": [0, 1, 2]},
             "GRADE": grades,

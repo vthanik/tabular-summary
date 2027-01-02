@@ -13,7 +13,7 @@ import tabsummary as ts
 
 adsl = pd.read_csv("data/adsl.csv")
 adpp = pd.read_csv("data/adpp.csv").merge(adsl[["USUBJID", "TRT01A"]])
-doses = ["Low Dose", "High Dose"]
+doses = ["Xanomeline Low Dose", "Xanomeline High Dose"]
 parameters = {
     "AUCLST": "AUC (h*ug/mL)",
     "CMAX": "Cmax (ug/mL)",

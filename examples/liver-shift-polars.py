@@ -26,7 +26,7 @@ safety = ts.subject_data(
     by="TRT01A",
     where={"SAFFL": "Y"},
     levels={
-        "TRT01A": ["Placebo", "Low Dose", "High Dose"],
+        "TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
         "START": classes,
         "HIGHEST": classes,
     },

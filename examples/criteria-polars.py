@@ -15,7 +15,14 @@ screened = ts.subject_data(
     everybody,
     id="USUBJID",
     by="TRT01P",
-    levels={"TRT01P": ["Not randomized", "Placebo", "Low Dose", "High Dose"]},
+    levels={
+        "TRT01P": [
+            "Not randomized",
+            "Placebo",
+            "Xanomeline Low Dose",
+            "Xanomeline High Dose",
+        ]
+    },
 )
 (
     screened.table(

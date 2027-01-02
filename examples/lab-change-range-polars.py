@@ -20,7 +20,7 @@ adlb = adlb.with_columns(CHANGE=pl.when(same).then(pl.lit("SAME")).otherwise(now
         },
         denominator="row_total",
         levels={
-            "TRT01A": ["Placebo", "Low Dose", "High Dose"],
+            "TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
             "AVISIT": "AVISITN",
             "CHANGE": {
                 "To low": "LOW",

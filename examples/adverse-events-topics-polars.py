@@ -14,7 +14,7 @@ members = pl.DataFrame(
     schema=["TOPIC", "AEDECOD"],
     orient="row",
 )
-arms = ["High Dose", "Placebo"]
+arms = ["Xanomeline High Dose", "Placebo"]
 safety = ts.subject_data(
     adsl,
     id="USUBJID",

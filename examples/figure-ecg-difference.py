@@ -36,7 +36,7 @@ figure = (
         estimates,
         x="WEEK",
         by="level",
-        levels={"level": ["Low Dose", "High Dose"]},
+        levels={"level": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
         labels={"level": "Treatment"},
     )
     .add_points(y="difference", low="difference ci low", high="difference ci high")

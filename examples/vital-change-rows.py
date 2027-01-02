@@ -41,6 +41,7 @@ safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
     )
     .add_count("TRT01A")
     .column_headers(n=False)
+    .page(fontsize=8)
     .title(
         "Table 14.3.6.6", "Change in blood pressure by category", "Safety population"
     )

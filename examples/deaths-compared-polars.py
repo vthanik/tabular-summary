@@ -13,8 +13,9 @@ adsl = adsl.with_columns(
 safety = ts.subject_data(
     adsl,
     id="USUBJID",
-    by="TRT01P",
-    levels={"TRT01P": ["New drug", "Chemotherapy"]},
+    by="TRT01A",
+    where={"SAFFL": "Y"},
+    levels={"TRT01A": ["New drug", "Chemotherapy"]},
     labels={"AEDECOD": "Preferred term"},
 )
 deaths = (

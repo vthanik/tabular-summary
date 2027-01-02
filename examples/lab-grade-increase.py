@@ -22,7 +22,7 @@ known["INCREASE"] = known["ATOXGR"].where(known["ATOXGR"] > known["BTOXGR"], 0)
         where={"PARAMCD": ["WBC", "LYMPH", "PLAT", "ALT", "AST", "BILI"]},
         denominator="row_total",
         levels={
-            "TRT01A": ["Placebo", "Low Dose", "High Dose"],
+            "TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
             "INCREASE": {
                 "No increase": 0,
                 "Any increase": ">0",
@@ -40,6 +40,7 @@ known["INCREASE"] = known["ATOXGR"].where(known["ATOXGR"] > known["BTOXGR"], 0)
     )
     .add_count("TRT01A")
     .column_headers(n=False)
+    .page(fontsize=8)
     .title("Table 14.3.4.11", "Laboratory: increase of the grade", "Safety population")
     .save(
         "lab-grade-increase.pdf",

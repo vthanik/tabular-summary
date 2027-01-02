@@ -22,7 +22,7 @@ members = pd.DataFrame(
     [(topic, term) for topic, terms in topics.items() for term in terms],
     columns=["TOPIC", "AEDECOD"],
 )
-arms = ["High Dose", "Placebo"]
+arms = ["Xanomeline High Dose", "Placebo"]
 safety = ts.subject_data(
     adsl,
     id="USUBJID",

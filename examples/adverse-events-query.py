@@ -18,7 +18,7 @@ scopes = {
 }
 scope_of = {term: scope for scope, terms in scopes.items() for term in terms}
 adae["SCOPE"] = adae["AEDECOD"].map(scope_of)
-arms = ["Placebo", "Low Dose", "High Dose"]
+arms = ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"]
 safety = ts.subject_data(
     adsl,
     id="USUBJID",

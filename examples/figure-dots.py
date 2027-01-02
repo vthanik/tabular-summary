@@ -17,7 +17,7 @@ figure = safety.plot.dots(
     adae,
     "AEDECOD",
     where={"TRTEMFL": "Y"},
-    levels={"TRT01A": ["Placebo", "High Dose"]},
+    levels={"TRT01A": ["Placebo", "Xanomeline High Dose"]},
     at_least="8%",
     labels={"AEDECOD": "Adverse event"},
 ).add_comparison("difference (ci)", reference="Placebo")

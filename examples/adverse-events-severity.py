@@ -22,9 +22,7 @@ safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"})
         labels={"AEDECOD": "Preferred term", "AESEV": "Maximum severity"},
     )
     .add_count("AESEV", rows="Any adverse event")
-    .add_count(
-        "AESEV", inside="AEDECOD", label=False, at_least="12%", sort="frequency"
-    )
+    .add_count("AESEV", inside="AEDECOD", label=False, at_least="12%", sort="frequency")
     .title("Table 14.3.1.4", "Adverse events by maximum severity", "Safety population")
     .save(
         "adverse-events-severity.pdf",

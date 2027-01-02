@@ -19,7 +19,7 @@ adae = adae[adae["ASTDY"] <= last_day]
 safety = ts.subject_data(
     adsl,
     id="USUBJID",
-    where={"TRT01P": "New drug"},
+    where={"SAFFL": "Y", "TRT01A": "New drug"},
 )
 rate = {
     "count": "subjects",

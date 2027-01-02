@@ -12,7 +12,7 @@ both = pl.concat(
         each.head(1).with_columns(TAKE=pl.lit("Lowest value after baseline")),
     ]
 )
-arms = ["Low Dose", "High Dose", "Placebo"]
+arms = ["Xanomeline Low Dose", "Xanomeline High Dose", "Placebo"]
 safety = ts.subject_data(
     adsl, id="USUBJID", by="TRT01A", where={"SAFFL": "Y"}, levels={"TRT01A": arms}
 )
@@ -33,6 +33,7 @@ safety = ts.subject_data(
     .add_summary("BASE", "AVAL", "CHG", stats="mean (sd)")
     .add_comparison("difference (ci)", reference="Placebo", covariates="BASE")
     .page_breaks(keep_together="PARAM")
+    .page(fontsize=8)
     .title(
         "Table 14.3.4.25",
         "Highest and lowest laboratory values after baseline",

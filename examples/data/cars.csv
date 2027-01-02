@@ -1,0 +1,48 @@
+maker,model,year,country,price,power,drive
+Ford,GT,2017,United States,447000.0,647.0,rwd
+Ferrari,458 Speciale,2015,Italy,291744.0,597.0,rwd
+Ferrari,458 Spider,2015,Italy,263553.0,562.0,rwd
+Ferrari,458 Italia,2014,Italy,233509.0,562.0,rwd
+Ferrari,488 GTB,2016,Italy,245400.0,661.0,rwd
+Ferrari,California,2015,Italy,198973.0,553.0,rwd
+Ferrari,GTC4Lusso,2017,Italy,298000.0,680.0,awd
+Ferrari,FF,2015,Italy,295000.0,652.0,awd
+Ferrari,F12Berlinetta,2015,Italy,319995.0,731.0,rwd
+Ferrari,LaFerrari,2015,Italy,1416362.0,949.0,rwd
+Acura,NSX,2017,Japan,156000.0,573.0,awd
+Nissan,GT-R,2016,Japan,101770.0,545.0,awd
+Lamborghini,Aventador,2015,Italy,397500.0,700.0,awd
+Lamborghini,Huracan,2015,Italy,237250.0,610.0,rwd
+Lamborghini,Gallardo,2014,Italy,191900.0,550.0,rwd
+Bentley,Continental GT,2016,United Kingdom,198500.0,500.0,awd
+Maserati,Granturismo,2016,Italy,132825.0,454.0,rwd
+Maserati,Quattroporte,2016,Italy,99900.0,404.0,rwd
+Maserati,Ghibli,2016,Italy,70600.0,345.0,rwd
+BMW,6-Series,2016,Germany,77300.0,315.0,rwd
+BMW,i8,2016,Germany,140700.0,357.0,awd
+BMW,M4,2016,Germany,65700.0,425.0,rwd
+BMW,M5,2016,Germany,94100.0,560.0,rwd
+BMW,M6,2016,Germany,113400.0,560.0,rwd
+Aston Martin,DB11,2017,United Kingdom,211195.0,608.0,rwd
+Aston Martin,Rapide S,2016,United Kingdom,205300.0,552.0,rwd
+Aston Martin,Vanquish,2016,United Kingdom,287250.0,568.0,rwd
+Aston Martin,Vantage,2016,United Kingdom,103300.0,430.0,rwd
+Chevrolet,Corvette,2016,United States,88345.0,650.0,rwd
+Dodge,Viper,2017,United States,95895.0,645.0,rwd
+Audi,R8,2015,Germany,115900.0,430.0,awd
+Audi,RS 7,2016,Germany,108900.0,560.0,awd
+Audi,S6,2016,Germany,70900.0,450.0,awd
+Audi,S7,2016,Germany,82900.0,450.0,awd
+Audi,S8,2016,Germany,114900.0,520.0,awd
+Lotus,Evora,2017,United Kingdom,91900.0,400.0,rwd
+Jaguar,F-Type,2016,United Kingdom,65000.0,340.0,rwd
+Mercedes-Benz,AMG GT,2016,Germany,129900.0,503.0,rwd
+Mercedes-Benz,SL-Class,2016,Germany,85050.0,329.0,rwd
+Tesla,Model S,2017,United States,74500.0,259.0,awd
+Porsche,718 Boxster,2017,Germany,56000.0,300.0,rwd
+Porsche,718 Cayman,2017,Germany,53900.0,300.0,rwd
+Porsche,911,2016,Germany,84300.0,350.0,rwd
+Porsche,Panamera,2016,Germany,78100.0,310.0,rwd
+McLaren,570,2016,United Kingdom,184900.0,570.0,rwd
+Rolls-Royce,Dawn,2016,United Kingdom,335000.0,563.0,rwd
+Rolls-Royce,Wraith,2016,United Kingdom,304350.0,624.0,rwd

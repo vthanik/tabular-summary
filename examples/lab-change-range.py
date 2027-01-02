@@ -26,7 +26,7 @@ adlb["CHANGE"] = adlb["ANRIND"].mask(same | (adlb["ANRIND"] == "NORMAL"), "SAME"
         },
         denominator="row_total",
         levels={
-            "TRT01A": ["Placebo", "Low Dose", "High Dose"],
+            "TRT01A": ["Placebo", "Xanomeline Low Dose", "Xanomeline High Dose"],
             "AVISIT": "AVISITN",
             "CHANGE": {
                 "To low": "LOW",

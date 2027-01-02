@@ -30,7 +30,7 @@ safety = ts.subject_data(adsl, id="USUBJID", by="TRT01A")
             "AEOUT": "Outcome",
         },
     )
-    .page(width="100%")
+    .page(width="100%", fontsize=8)
     .page_breaks(keep_together="USUBJID")
     .title("Listing 16.2.7.1", "Severe adverse events", "Safety population")
     .save("listing.pdf", "listing.docx", "listing.rtf", "listing.xlsx")

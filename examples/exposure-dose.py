@@ -15,13 +15,16 @@ adsl["YEARS"] = adsl["TRTDURD"] / 365.25
 # In the high dose group, the first two weeks and all days after week 24 have 54 mg,
 # the others 81 mg.
 adsl["DAILY"] = 54.0
-high = adsl["TRT01A"] == "High Dose"
+high = adsl["TRT01A"] == "Xanomeline High Dose"
 days = adsl["TRTDURD"]
 at_81 = days.clip(upper=168) - days.clip(upper=14)
 adsl.loc[high, "DAILY"] = 54 + 27 * at_81[high] / days[high]
 adsl["TOTALDOSE"] = adsl["DAILY"] * days
 treated = ts.subject_data(
-    adsl, id="USUBJID", by="TRT01A", where={"TRT01A": ["Low Dose", "High Dose"]}
+    adsl,
+    id="USUBJID",
+    by="TRT01A",
+    where={"TRT01A": ["Xanomeline Low Dose", "Xanomeline High Dose"]},
 )
 (
     treated.table(
